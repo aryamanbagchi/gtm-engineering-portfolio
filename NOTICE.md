@@ -1,5 +1,7 @@
 # Notices and credits
 
+**No affiliation.** This portfolio is independent work. lemlist, n8n and the other companies and products it names are used only as public demo targets or examples; none of them is affiliated with it or has sponsored or endorsed it. Names and trademarks belong to their owners.
+
 The MIT licence in `LICENSE` covers the code and documentation written for this portfolio. It does not cover the third-party material below, which keeps its own terms.
 
 ## Data
