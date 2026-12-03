@@ -1,0 +1,1 @@
+Buyer: Who fixes the workflow when an API changes after delivery? We have no technical owner. Seller: We provide documentation at handover. Buyer: I need to understand what happens after that before signing.

@@ -1,0 +1,40 @@
+{
+ "_fixture_note": "FIXTURE: the real credit counts spent on 16 Nov 2026 to fetch these rows and pages (feasibility files named). ANONYMISED for the public repo: company names, domains, posting URLs/IDs and page wording replaced with consistent fictional ones; structure, dates and counts kept so the tests check the same behaviour.",
+ "costs": [
+  {
+   "step": "hiring_outbound titles (feasibility 01)",
+   "credits": 32,
+   "calls": 1,
+   "model_calls": 0,
+   "note": "5 more pending"
+  },
+  {
+   "step": "posting URL checks (feasibility 05)",
+   "credits": 20,
+   "calls": 1,
+   "model_calls": 0,
+   "note": ""
+  },
+  {
+   "step": "sales_leader_hiring titles (feasibility 11)",
+   "credits": 36,
+   "calls": 1,
+   "model_calls": 0,
+   "note": ""
+  },
+  {
+   "step": "funding, Fireround 1 page (feasibility 10)",
+   "credits": 5,
+   "calls": 1,
+   "model_calls": 0,
+   "note": ""
+  },
+  {
+   "step": "page snapshots for pre-ranked accounts (13-16)",
+   "credits": 4,
+   "calls": 4,
+   "model_calls": 0,
+   "note": "fixture: extraction written by hand, not by a model"
+  }
+ ]
+}

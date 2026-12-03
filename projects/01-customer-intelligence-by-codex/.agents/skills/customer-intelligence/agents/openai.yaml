@@ -1,0 +1,4 @@
+interface:
+  display_name: "Customer Intelligence"
+  short_description: "Evidence-backed decisions with persistent company memory"
+  default_prompt: "Use $customer-intelligence to review new company evidence and revisit our saved decisions."

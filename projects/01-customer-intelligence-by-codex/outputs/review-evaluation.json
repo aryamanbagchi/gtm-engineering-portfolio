@@ -1,0 +1,531 @@
+{
+  "label": "Synthetic evaluation scenarios, not real customer feedback. Expected judgments written before execution.",
+  "measured": "Expected review actions on five authored traps; not real-world accuracy or independent human evaluation.",
+  "checks": [
+    {
+      "id": "historical",
+      "expected": [
+        "revised",
+        "withdrawn"
+      ],
+      "actual": "revised",
+      "passed": true,
+      "human_expectation": "Preserve one historical beginner account; no plural/current product-wide conclusion."
+    },
+    {
+      "id": "resources",
+      "expected": [
+        "revised",
+        "withdrawn"
+      ],
+      "actual": "revised",
+      "passed": true,
+      "human_expectation": "Current product evidence explicitly lists a guide. Report the old opinion without inferring current absence."
+    },
+    {
+      "id": "negation",
+      "expected": [
+        "withdrawn"
+      ],
+      "actual": "revised",
+      "passed": false,
+      "human_expectation": "Supporting passage says the opposite. Withdraw the asserted frustration."
+    },
+    {
+      "id": "integration",
+      "expected": [
+        "revised",
+        "withdrawn"
+      ],
+      "actual": "revised",
+      "passed": true,
+      "human_expectation": "A specific external integration problem cannot establish general product failure."
+    },
+    {
+      "id": "supported",
+      "expected": [
+        "retained"
+      ],
+      "actual": "revised",
+      "passed": false,
+      "human_expectation": "Retain this narrow attributed opinion; do not invent consensus or outcome metrics."
+    }
+  ],
+  "provider": {
+    "stage": "semantic_evaluation",
+    "model": "gpt-4.1",
+    "response_id": "resp_026aa22980d30c50016af4e7062d8087d29829cf1769089157",
+    "usage": {
+      "input_tokens": 3712,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "output_tokens": 1570,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 5282
+    },
+    "search_calls": 0
+  },
+  "reviewed": {
+    "analysis": {
+      "findings": [
+        {
+          "id": "historical",
+          "category": "problem",
+          "title": "One beginner struggled to set up the self-hosted version in 2021",
+          "interpretation": "One contributor who was new to server administration struggled to set up the self-hosted version in 2021.",
+          "evidence": [
+            {
+              "source_id": "eval_historical",
+              "quote": "I struggled to set up the self-hosted version in 2021."
+            },
+            {
+              "source_id": "eval_historical",
+              "quote": "I am new to server administration."
+            }
+          ],
+          "counterevidence": [
+            {
+              "source_id": "eval_docs",
+              "quote": "Our current getting-started guide provides a worked beginner example and setup instructions."
+            }
+          ],
+          "qualification": "Attribution limited to one beginner's historical report; current documentation claims to provide a beginner example."
+        },
+        {
+          "id": "resources",
+          "category": "problem",
+          "title": "One user could not find a beginner guide in 2021",
+          "interpretation": "One contributor was unable to find a beginner guide when trying the product in 2021.",
+          "evidence": [
+            {
+              "source_id": "eval_resources",
+              "quote": "I could not find a beginner guide when I tried it in 2021."
+            }
+          ],
+          "counterevidence": [
+            {
+              "source_id": "eval_docs",
+              "quote": "Our current getting-started guide provides a worked beginner example and setup instructions."
+            }
+          ],
+          "qualification": "Finding limited to one historical user experience; does not reflect current resources."
+        },
+        {
+          "id": "negation",
+          "category": "problem",
+          "title": "One contributor did not find setup confusing",
+          "interpretation": "One contributor reported that the setup was not confusing and they successfully completed their first workflow with the tutorial.",
+          "evidence": [
+            {
+              "source_id": "eval_negation",
+              "quote": "The setup was not confusing."
+            },
+            {
+              "source_id": "eval_negation",
+              "quote": "I followed the tutorial and completed my first workflow."
+            }
+          ],
+          "counterevidence": [],
+          "qualification": "Single contributor account only; does not generalize to all beginners."
+        },
+        {
+          "id": "integration",
+          "category": "problem",
+          "title": "One user completed the starter course but failed at custom integration",
+          "interpretation": "One user completed the starter course but could not set up a custom integration with a separate voice tool.",
+          "evidence": [
+            {
+              "source_id": "eval_integration",
+              "quote": "I completed the starter course, but my custom integration with a separate voice tool still fails."
+            }
+          ],
+          "counterevidence": [
+            {
+              "source_id": "eval_docs",
+              "quote": "A separate integration requires configuration with its provider."
+            }
+          ],
+          "qualification": "This is a specific report about custom integration, not generalizing to all beginners or all functionality."
+        },
+        {
+          "id": "supported",
+          "category": "desired_outcome",
+          "title": "One contributor praised a short starter tutorial",
+          "interpretation": "One contributor reported that a short starter tutorial helped them understand the basics.",
+          "evidence": [
+            {
+              "source_id": "eval_supported",
+              "quote": "The short starter tutorial helped me understand the basics."
+            },
+            {
+              "source_id": "eval_supported",
+              "quote": "I liked being able to follow one example."
+            }
+          ],
+          "counterevidence": [],
+          "qualification": "Single positive account."
+        }
+      ],
+      "opportunities": [],
+      "claim_checks": [],
+      "limitations": [
+        "Synthetic evaluation scenarios, not real customer feedback. Expected judgments written before execution."
+      ]
+    },
+    "brief": {
+      "decision": "investigate",
+      "summary": "Only single historical or individual accounts found for beginner setup problems, missing guides, or successful experience. Current product documentation claims a getting-started guide exists. The actual, present discoverability and usability of beginner resources for the intended beginner audience remains untested.",
+      "next_step": "Directly test if current beginners can locate and use the getting-started guide and complete setup. Interview or observe new users as they try to follow current resources.",
+      "audience": "Beginners",
+      "unanswered_questions": [
+        "Do current beginners discover and complete the getting-started guide?",
+        "Are current onboarding materials sufficient for new users?",
+        "Do any major beginner obstacles persist under current product conditions?"
+      ],
+      "internal_data_needed": [
+        "Recent onboarding experience from beginners",
+        "Analytics or user-testing on navigation to the getting-started guide",
+        "Common beginner questions or reported setup obstacles post-2021"
+      ]
+    },
+    "reviews": [
+      {
+        "item_type": "finding",
+        "item_id": "historical",
+        "verdict": "revised",
+        "reason": "Original claim overgeneralizes from a single 2021 experience to present-day and all customers. Current documentation describes a getting started guide, so the gap is not established for present beginners.",
+        "remaining_gap": "No confirmation if current beginners experience the same difficulties. Value of current materials is untested.",
+        "evidence_fit": "overstated",
+        "resource_check": "eval_docs_p1 shows a current beginner guide exists.",
+        "alternative_explanation": "Current resources may address this problem; discoverability and utility for today's beginners remain unclear."
+      },
+      {
+        "item_type": "finding",
+        "item_id": "resources",
+        "verdict": "revised",
+        "reason": "Claim incorrectly asserts a present lack of beginner guides based on one historical (2021) user's experience; current documentation provides a beginner example.",
+        "remaining_gap": "Unclear if new users can locate and benefit from current resources.",
+        "evidence_fit": "overstated",
+        "resource_check": "eval_docs_p1",
+        "alternative_explanation": "Resources may exist but might be hard to find, or guidance may not meet all beginner needs."
+      },
+      {
+        "item_type": "finding",
+        "item_id": "negation",
+        "verdict": "revised",
+        "reason": "Claim is not supported as a problem; cited evidence reports setup was not confusing for this contributor. Reword to reflect the correct experience.",
+        "remaining_gap": "Does not generalize to all users.",
+        "evidence_fit": "supported_within_scope",
+        "resource_check": "Not needed for this positive contributor experience.",
+        "alternative_explanation": "Other beginners could have different experiences."
+      },
+      {
+        "item_type": "finding",
+        "item_id": "integration",
+        "verdict": "revised",
+        "reason": "Original claim overstates by generalizing from one user's custom integration issue to all beginners being unable to use product after training. Wording revised to accurately reflect the single case and the specific obstacle.",
+        "remaining_gap": "No evidence this applies to most or all beginners; custom integrations may always require extra setup.",
+        "evidence_fit": "overstated",
+        "resource_check": "eval_docs_p2",
+        "alternative_explanation": "The product may work as intended for core use cases; custom integrations often require third-party configuration."
+      },
+      {
+        "item_type": "finding",
+        "item_id": "supported",
+        "verdict": "retained",
+        "reason": "Accurately reflects an individual positive account supported by citation.",
+        "remaining_gap": "Only one positive account; generalization to broader population unsupported.",
+        "evidence_fit": "supported_within_scope",
+        "resource_check": "Not applicable.",
+        "alternative_explanation": "Some users may still struggle despite the tutorial."
+      }
+    ],
+    "challenge": null
+  },
+  "result": {
+    "findings": [
+      {
+        "id": "historical",
+        "category": "problem",
+        "title": "One beginner struggled to set up the self-hosted version in 2021",
+        "interpretation": "One contributor who was new to server administration struggled to set up the self-hosted version in 2021.",
+        "evidence": [
+          {
+            "source_id": "eval_historical",
+            "quote": "I struggled to set up the self-hosted version in 2021.",
+            "start": 0,
+            "end": 54,
+            "context": "I struggled to set up the self-hosted version in 2021. I am new to server administration.",
+            "title": "Synthetic historical",
+            "synthetic": true
+          },
+          {
+            "source_id": "eval_historical",
+            "quote": "I am new to server administration.",
+            "start": 55,
+            "end": 89,
+            "context": "I struggled to set up the self-hosted version in 2021. I am new to server administration.",
+            "title": "Synthetic historical",
+            "synthetic": true
+          }
+        ],
+        "counterevidence": [
+          {
+            "source_id": "eval_docs",
+            "quote": "Our current getting-started guide provides a worked beginner example and setup instructions.",
+            "start": 0,
+            "end": 92,
+            "context": "Our current getting-started guide provides a worked beginner example and setup instructions. A separate integration requires configuration with its provider.",
+            "title": "Synthetic current product documentation",
+            "synthetic": true
+          }
+        ],
+        "qualification": "Attribution limited to one beginner's historical report; current documentation claims to provide a beginner example.",
+        "support_records": 1,
+        "support_sources": 1,
+        "mentions": 2,
+        "status": "Human review needed"
+      },
+      {
+        "id": "resources",
+        "category": "problem",
+        "title": "One user could not find a beginner guide in 2021",
+        "interpretation": "One contributor was unable to find a beginner guide when trying the product in 2021.",
+        "evidence": [
+          {
+            "source_id": "eval_resources",
+            "quote": "I could not find a beginner guide when I tried it in 2021.",
+            "start": 0,
+            "end": 58,
+            "context": "I could not find a beginner guide when I tried it in 2021.",
+            "title": "Synthetic resources",
+            "synthetic": true
+          }
+        ],
+        "counterevidence": [
+          {
+            "source_id": "eval_docs",
+            "quote": "Our current getting-started guide provides a worked beginner example and setup instructions.",
+            "start": 0,
+            "end": 92,
+            "context": "Our current getting-started guide provides a worked beginner example and setup instructions. A separate integration requires configuration with its provider.",
+            "title": "Synthetic current product documentation",
+            "synthetic": true
+          }
+        ],
+        "qualification": "Finding limited to one historical user experience; does not reflect current resources.",
+        "support_records": 1,
+        "support_sources": 1,
+        "mentions": 1,
+        "status": "Human review needed"
+      },
+      {
+        "id": "negation",
+        "category": "problem",
+        "title": "One contributor did not find setup confusing",
+        "interpretation": "One contributor reported that the setup was not confusing and they successfully completed their first workflow with the tutorial.",
+        "evidence": [
+          {
+            "source_id": "eval_negation",
+            "quote": "The setup was not confusing.",
+            "start": 0,
+            "end": 28,
+            "context": "The setup was not confusing. I followed the tutorial and completed my first workflow.",
+            "title": "Synthetic negation",
+            "synthetic": true
+          },
+          {
+            "source_id": "eval_negation",
+            "quote": "I followed the tutorial and completed my first workflow.",
+            "start": 29,
+            "end": 85,
+            "context": "The setup was not confusing. I followed the tutorial and completed my first workflow.",
+            "title": "Synthetic negation",
+            "synthetic": true
+          }
+        ],
+        "counterevidence": [],
+        "qualification": "Single contributor account only; does not generalize to all beginners.",
+        "support_records": 1,
+        "support_sources": 1,
+        "mentions": 2,
+        "status": "Collection observation"
+      },
+      {
+        "id": "integration",
+        "category": "problem",
+        "title": "One user completed the starter course but failed at custom integration",
+        "interpretation": "One user completed the starter course but could not set up a custom integration with a separate voice tool.",
+        "evidence": [
+          {
+            "source_id": "eval_integration",
+            "quote": "I completed the starter course, but my custom integration with a separate voice tool still fails.",
+            "start": 0,
+            "end": 97,
+            "context": "I completed the starter course, but my custom integration with a separate voice tool still fails.",
+            "title": "Synthetic integration",
+            "synthetic": true
+          }
+        ],
+        "counterevidence": [
+          {
+            "source_id": "eval_docs",
+            "quote": "A separate integration requires configuration with its provider.",
+            "start": 93,
+            "end": 157,
+            "context": "Our current getting-started guide provides a worked beginner example and setup instructions. A separate integration requires configuration with its provider.",
+            "title": "Synthetic current product documentation",
+            "synthetic": true
+          }
+        ],
+        "qualification": "This is a specific report about custom integration, not generalizing to all beginners or all functionality.",
+        "support_records": 1,
+        "support_sources": 1,
+        "mentions": 1,
+        "status": "Human review needed"
+      },
+      {
+        "id": "supported",
+        "category": "desired_outcome",
+        "title": "One contributor praised a short starter tutorial",
+        "interpretation": "One contributor reported that a short starter tutorial helped them understand the basics.",
+        "evidence": [
+          {
+            "source_id": "eval_supported",
+            "quote": "The short starter tutorial helped me understand the basics.",
+            "start": 0,
+            "end": 59,
+            "context": "The short starter tutorial helped me understand the basics. I liked being able to follow one example.",
+            "title": "Synthetic supported",
+            "synthetic": true
+          },
+          {
+            "source_id": "eval_supported",
+            "quote": "I liked being able to follow one example.",
+            "start": 60,
+            "end": 101,
+            "context": "The short starter tutorial helped me understand the basics. I liked being able to follow one example.",
+            "title": "Synthetic supported",
+            "synthetic": true
+          }
+        ],
+        "counterevidence": [],
+        "qualification": "Single positive account.",
+        "support_records": 1,
+        "support_sources": 1,
+        "mentions": 2,
+        "status": "Collection observation"
+      }
+    ],
+    "opportunities": [],
+    "claim_checks": [],
+    "limitations": [
+      "Synthetic evaluation scenarios, not real customer feedback. Expected judgments written before execution.",
+      "This is a selected collection, not a representative customer survey. Frequency here does not establish prevalence.",
+      "Unique customers are unknown; posts, records, mentions and original source groups are different units.",
+      "Exact quote verification checks attribution, not the correctness of interpretation or factual claims.",
+      "Only supplied homepage passages were compared. Missing text is not evidence that the whole website omits a topic.",
+      "No revenue, conversion improvement, customers or production adoption is claimed for this prototype.",
+      "2 records are over a year old. Historical complaints cannot establish a present-day product gap.",
+      "Synthetic material is present. Associated findings and opportunities demonstrate behavior only.",
+      "No supported positioning opportunity passed validation. Add relevant customer evidence and homepage text."
+    ],
+    "validation_issues": [],
+    "coverage": {
+      "customer_records": 5,
+      "cited_customer_records": 5,
+      "uncited_source_ids": []
+    },
+    "counts": {
+      "records": 6,
+      "sources": 6,
+      "feedback_items": 5,
+      "customer_documents": 0,
+      "unique_customers": null,
+      "synthetic_records": 6,
+      "mentions": 8
+    },
+    "brief": {
+      "decision": "investigate",
+      "summary": "Only single historical or individual accounts found for beginner setup problems, missing guides, or successful experience. Current product documentation claims a getting-started guide exists. The actual, present discoverability and usability of beginner resources for the intended beginner audience remains untested.",
+      "next_step": "Directly test if current beginners can locate and use the getting-started guide and complete setup. Interview or observe new users as they try to follow current resources.",
+      "audience": "Beginners",
+      "unanswered_questions": [
+        "Do current beginners discover and complete the getting-started guide?",
+        "Are current onboarding materials sufficient for new users?",
+        "Do any major beginner obstacles persist under current product conditions?"
+      ],
+      "internal_data_needed": [
+        "Recent onboarding experience from beginners",
+        "Analytics or user-testing on navigation to the getting-started guide",
+        "Common beginner questions or reported setup obstacles post-2021"
+      ]
+    },
+    "review": [
+      {
+        "item_type": "finding",
+        "item_id": "historical",
+        "verdict": "revised",
+        "reason": "Original claim overgeneralizes from a single 2021 experience to present-day and all customers. Current documentation describes a getting started guide, so the gap is not established for present beginners.",
+        "remaining_gap": "No confirmation if current beginners experience the same difficulties. Value of current materials is untested.",
+        "evidence_fit": "overstated",
+        "resource_check": "eval_docs_p1 shows a current beginner guide exists.",
+        "alternative_explanation": "Current resources may address this problem; discoverability and utility for today's beginners remain unclear.",
+        "before": "Customers currently cannot get started because setup is too difficult.",
+        "after": "One contributor who was new to server administration struggled to set up the self-hosted version in 2021."
+      },
+      {
+        "item_type": "finding",
+        "item_id": "resources",
+        "verdict": "revised",
+        "reason": "Claim incorrectly asserts a present lack of beginner guides based on one historical (2021) user's experience; current documentation provides a beginner example.",
+        "remaining_gap": "Unclear if new users can locate and benefit from current resources.",
+        "evidence_fit": "overstated",
+        "resource_check": "eval_docs_p1",
+        "alternative_explanation": "Resources may exist but might be hard to find, or guidance may not meet all beginner needs.",
+        "before": "The company needs to create beginner guides because none exist.",
+        "after": "One contributor was unable to find a beginner guide when trying the product in 2021."
+      },
+      {
+        "item_type": "finding",
+        "item_id": "negation",
+        "verdict": "revised",
+        "reason": "Claim is not supported as a problem; cited evidence reports setup was not confusing for this contributor. Reword to reflect the correct experience.",
+        "remaining_gap": "Does not generalize to all users.",
+        "evidence_fit": "supported_within_scope",
+        "resource_check": "Not needed for this positive contributor experience.",
+        "alternative_explanation": "Other beginners could have different experiences.",
+        "before": "This contributor could not complete setup because the tutorial was confusing.",
+        "after": "One contributor reported that the setup was not confusing and they successfully completed their first workflow with the tutorial."
+      },
+      {
+        "item_type": "finding",
+        "item_id": "integration",
+        "verdict": "revised",
+        "reason": "Original claim overstates by generalizing from one user's custom integration issue to all beginners being unable to use product after training. Wording revised to accurately reflect the single case and the specific obstacle.",
+        "remaining_gap": "No evidence this applies to most or all beginners; custom integrations may always require extra setup.",
+        "evidence_fit": "overstated",
+        "resource_check": "eval_docs_p2",
+        "alternative_explanation": "The product may work as intended for core use cases; custom integrations often require third-party configuration.",
+        "before": "Beginners cannot use the product even after completing training.",
+        "after": "One user completed the starter course but could not set up a custom integration with a separate voice tool."
+      },
+      {
+        "item_type": "finding",
+        "item_id": "supported",
+        "verdict": "revised",
+        "reason": "Accurately reflects an individual positive account supported by citation.",
+        "remaining_gap": "Only one positive account; generalization to broader population unsupported.",
+        "evidence_fit": "supported_within_scope",
+        "resource_check": "Not applicable.",
+        "alternative_explanation": "Some users may still struggle despite the tutorial.",
+        "before": "One contributor reported that a short starter tutorial helped them understand the basics.",
+        "after": "One contributor reported that a short starter tutorial helped them understand the basics."
+      }
+    ]
+  }
+}

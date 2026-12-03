@@ -1,0 +1,111 @@
+{
+  "baseline": 0.03,
+  "ladder_tried": [
+    {
+      "meets_5pct": false,
+      "p_stop": 0.05,
+      "p_switch": 0.95,
+      "sizes": [
+        {
+          "b_leads_interim": 0.465,
+          "false_stop": 0.0778,
+          "false_stop_ci95": [
+            0.074168313797374,
+            0.08159384144840072
+          ],
+          "false_switch": 0.07815,
+          "false_switch_ci95": [
+            0.07451061592294739,
+            0.08195140489758806
+          ],
+          "planned_per_arm": 1000
+        },
+        {
+          "b_leads_interim": 0.4757,
+          "false_stop": 0.08125,
+          "false_stop_ci95": [
+            0.07754337692599826,
+            0.08511745327098937
+          ],
+          "false_switch": 0.0785,
+          "false_switch_ci95": [
+            0.07485293997625359,
+            0.0823089464190426
+          ],
+          "planned_per_arm": 2500
+        },
+        {
+          "b_leads_interim": 0.4862,
+          "false_stop": 0.0822,
+          "false_stop_ci95": [
+            0.078473101961614,
+            0.08608736336686701
+          ],
+          "false_switch": 0.0769,
+          "false_switch_ci95": [
+            0.07328820997232155,
+            0.08067429093835418
+          ],
+          "planned_per_arm": 5000
+        }
+      ]
+    },
+    {
+      "meets_5pct": true,
+      "p_stop": 0.03,
+      "p_switch": 0.97,
+      "sizes": [
+        {
+          "b_leads_interim": 0.46485,
+          "false_stop": 0.0472,
+          "false_stop_ci95": [
+            0.044346913581891106,
+            0.050226994270517245
+          ],
+          "false_switch": 0.04745,
+          "false_switch_ci95": [
+            0.04458948435925219,
+            0.050484327475128106
+          ],
+          "planned_per_arm": 1000
+        },
+        {
+          "b_leads_interim": 0.4771,
+          "false_stop": 0.0502,
+          "false_stop_ci95": [
+            0.047259212047703,
+            0.05331354358836872
+          ],
+          "false_switch": 0.0488,
+          "false_switch_ci95": [
+            0.04589975115015081,
+            0.05187354218687801
+          ],
+          "planned_per_arm": 2500
+        },
+        {
+          "b_leads_interim": 0.48745,
+          "false_stop": 0.05,
+          "false_stop_ci95": [
+            0.047064962861556744,
+            0.05310786958893743
+          ],
+          "false_switch": 0.04875,
+          "false_switch_ci95": [
+            0.04585121135293896,
+            0.051822101187695466
+          ],
+          "planned_per_arm": 5000
+        }
+      ]
+    }
+  ],
+  "looks": [
+    0.5,
+    1.0
+  ],
+  "runs": 20000,
+  "seed": 20261118,
+  "stamp": "SIMULATED (truth known)",
+  "t_cal": 0.97
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Deal E · client review",
+  "kind": "client_review",
+  "text": "Client: The handover was clear. Our internal engineer owns maintenance and the documentation was enough for us. We did not expect ongoing support.",
+  "deal_id": "deal-e",
+  "segment": "Small B2B services",
+  "published_at": "2026-10-01",
+  "visibility": "internal",
+  "synthetic": true,
+  "unit": "feedback_item",
+  "collection_group": "deal-e",
+  "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result.",
+  "role": "customer",
+  "id": "s_8f18d130d60a052c16d1",
+  "collected_at": "2026-11-12T01:13:01+00:00",
+  "previous_version": null,
+  "possible_duplicate": null,
+  "text_sha256": "a08f415c91609e4b11dbc00dbd7374fc42dae8c15859308ac82b3b8ec7e9101d",
+  "at": "2026-11-12T01:13:01+00:00",
+  "seq": 16,
+  "event_type": "source"
+}

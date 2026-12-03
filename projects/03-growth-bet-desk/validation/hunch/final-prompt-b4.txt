@@ -1,0 +1,60 @@
+You are taking part in a measured test. Do not use any tools: no web search, no file reads, no code. Answer from your own judgement only.
+
+Below are pairs of headlines. In each pair, both headlines were shown, at random, to readers of the same US media website for the same story with the same image, and the site counted how many readers clicked each one.
+
+Which headline got more clicks from website readers? Answer with 1 or 2 for each item.
+
+Reply with one line per item and nothing else, in exactly this format:
+<item>: <1 or 2>
+
+Items:
+151. (1) A 17 Year Old Was Tired Of Hearing That Being Gay Is A Choice, So She Responded With This Skit | (2) A 17 Year Old Came Up With A Creative Way To Explain How Being Gay Isn't A Choice
+152. (1) Hanging Out With These Stoner Dudes Looks Like Fun. The End Of The Hang — WHOA | (2) I Laughed At These Stoner Dudes Snapchatting. The End Was *Not* Funny.
+153. (1) If Men Don't Speak Up, Some Things Will Never Change | (2) The Horrible Truth About What It Means When Men Are Silent
+154. (1) Despite Her Ominous Message About Climate Change, Not All Hope Is Lost. Not Yet. | (2) A Little Girl Describes A Gift From Her Grandfather — And It's One Of The Saddest Gifts On Earth
+155. (1) Jane Fonda Starts This Interview With How She Used To Wonder If She Should Have Been A Man | (2) One Of The Most Famous Women In Film Blew The Lid Off Of Her Past Without A Drop Of Shame
+156. (1) Jon Stewart's Most Famous Rant Is 10 Years Old, And Still 100% True. | (2) Jon Stewart Told CNN It Was Hurting America. 10 Years Later, Little Has Changed.
+157. (1) It Used To Be Only The So Called 'Nerds' Who Got Bullied, Now It's Happening To The Popular People | (2) Since When Does Being Popular Mean Having To Put Up With This Kind Of Bullying
+158. (1) This Kid's Skin Rips Off If He Hugs People Incorrectly, And He Still Knows How To Joke About It | (2) The Smiles On These Sick Kids Are Precious But "Bless Your Heart" Isn't What They're Looking For
+159. (1) Do You Know What Is Actually Terrifying About Ebola? You Should Probably Learn Before Freaking Out. | (2) The Panic In America Over Ebola Is Completely Irrational. The Panic Over Ebola Globally However...
+160. (1) You Might Run To Help After You Hear What This Celebrity Has To Say. Put On A Hazmat Suit First. | (2) This Famous Actress Has A Little Something To Tell You About Ebola
+161. (1) Hold On Before You Respond To A Friend Who Tells You About This Trauma | (2) The Next Time A Friend Opens Up About This Trauma, Remember You Could Be Causing More Harm Than Good
+162. (1) A Friend Reveals A Horrible Trauma. This Psychologist Tells You How To React. | (2) Your Friend Reveals A Horrible Trauma. This Psychologist Tells You How To React.
+163. (1) They're Called 'Dollarmites,' But Don't Be Fooled By The Cute Name. They Are Not To Be Messed With. | (2) They Found A Bunch Of Kids And Told Them What The Banks Are Doing. They. Weren't. Happy.
+164. (1) It Was A Typical Morning, But 12 Hours Later She Was Staring At Her Bald Daughter In The Hospital | (2) When She Saw Her Daughters Facebook Page Asking For Someone To Please Be Her Friend, She Broke Down
+165. (1) A Woman Hears From Her Mother The 3 Words She Always Wanted To Hear. | (2) The Matriarch Of A Family Passes The Baton To Her Daughter And Tells Her How She Feels About It
+166. (1) The Crucial Thing Kids Need To Know That Is So Painful To Tell Them: Until Now | (2) How To Make The Most Awkward Kid Conversation Less Awkward
+167. (1) These Guys Just Invented An App That'll Change The Way Bosses Watch Our Workers | (2) Watch How Your Employees Are Doing Right Now (Yeah, You Have People That Work For You)
+168. (1) He's A Young Veteran Who Felt Like A Unicorn When Civilians Talked To Him. So He Started Something. | (2) A Young Veteran's Fix For Having A Hard Time Connecting With People? Talk To More People.
+169. (1) She Got Asked A Question That No Male Co-worker Of Her Got Asked. So Her Response Was One-of-a-kind. | (2) She Got Asked A Question That No Male Co-Worker Of Her Got Asked. So Her Response Was One-Of-A-Kind.
+170. (1) She Wasn't Too Upset About Her Son Being Suspended Until She Heard What His Classmates Had Done | (2) She Thought Her Son Was A Troublemaker Like She Was. These Statistics Made Her Question Everything.
+171. (1) Seeing So Much Nudity Might Be Shocking, But Not When You Hear The Message In The Song | (2) Seeing People Take Off Their Clothes Might Be Shocking At First, But Then It Will Make You Smile
+172. (1) They Knew This Video Wouldn't Do Well Online. They Made It Anyway. | (2) 1 In 4 Is A Shocking Statistic. Shocking. They Don't Mince Words.
+173. (1) Pro-Tips On Not Letting Life 'Randomly Kick You Into The Adult You Don't Want To Become' | (2) Short, Inspirational Cartoon On Working Your Butt Off To Become An Astronaut. Or Anything, Really.
+174. (1) 8 Things His Mother Taught Him — And The Sad Moment He Finally Thanked Her For It | (2) The Doctor Gave Him 2 Choices. It Ended In Tears. But It's A Story We Can All Learn Something From.
+175. (1) These Are The Stories About Abortion I've Never Heard Before Because No One Talks About This Part | (2) Think Roe v. Wade Is All The Help Women Need? Think Again.
+176. (1) The Research Police Departments Need To Immediately Start Teaching To All Their Officers | (2) How People Can Be Racist Without Even Realizing It
+177. (1) 'It Takes Cars And Washes Them Down The Hill With People Trapped Inside. That Never Used To Happen.' | (2) He Came Back, Ready To Clean. But After He Walked In, He Realized: There Was Nothing To Clean.
+178. (1) She Made One Simple Change And Suddenly, Her Garden Was Full Of Butterflies | (2) Want A Garden Full Of Butterflies? Go Native.
+179. (1) When A Girl Looks At Pencils And Sees Windshield Wipers, You May Want To Pay Attention | (2) It's Time We Get Serious About Teaching Girls These Skills. The Next Big Thing Depends On It.
+180. (1) 'Big Girls Are My Thing' Isn't The Comforting Pre-Sex Comment Some Guys Think It Is | (2) What Not To Do In The Bedroom When You're Dating A Bigger Woman
+181. (1) An Outrageous Year In Review For 50% Of The World’s Population | (2) How The Year 2014 Went For People With Ladyparts
+182. (1) She's Not Just Wandering Into Her Future. It's A Full-Scale D-Day Invasion. | (2) You Think You've Heard Her Dream Before. You Haven't.
+183. (1) When People Get Weird About Feminism, Just Show Them These Drawings | (2) Her Colorful Drawings On Feminism Had Me Raising My Hand At The End. And Smiling.
+184. (1) 1 Man Wanted Our Government To Just Give Away Money To The Poor. Try To Guess His Political Party... | (2) A Conservative Icon Smashes A Republican Stereotype With 1 Idea, And I'm Totally On Board
+185. (1) Here’s The Best Thing About Ignorance | (2) What Really Matters
+186. (1) You Know Those Towns Who Are Hostile To Abortion Rights? There's A Good Chance You're Living There. | (2) You Know Those Far Away Places Restricting Women's Reproductive Rights? Turns Out, Not So Far.
+187. (1) One Of The Best Parts Of The Golden Globes Was Maggie Gyllenhaal's Speech About Women's Roles | (2) We Join Maggie Gyllenhaal In Her Joyous Observation. More Of This, Please!
+188. (1) How One Actress Is Helping Women Reclaim Their Bodies In Such A Raw And Honest Way | (2) An Actress Had A Bunch Of Women Take Their Clothes Off And She Is Being Wildly Praised
+189. (1) The First Thing She Says About Vladimir Putin And Pussy Riot Made Me Gasp. The Rest Made Me Furious. | (2) They Arrested 5 Men At Her Show For Being Gay. Here's Her Furious, NSFW Response.
+190. (1) Aziz Ansari Makes A Great Point About Lumping All People Of One Race Together For Any Reason | (2) An Argument Happens Between A Comedian And A Billionaire. You Have One Guess Who Won.
+191. (1) What Happens When You Mix Black People And Alcohol? Don't Answer That, And Watch This. | (2) Watch How This Woman Plans On Turning Black History Month Into A Drinking Game
+192. (1) I Don't Want To Freak You Out, But There's Something Going On In The Forest Between The Trees | (2) Every Been In A Forest And Thought You Heard Whispering? Maybe It Wasn't Your Head.
+193. (1) 3 men try to win her heart. But she's got eyes for someone else. | (2) It looks like a love triangle at first. Then comes the twist — and it's adorable.
+194. (1) In case you forgot, this is a pretty good explanation as to why there's a Black History Month. | (2) This hilarious skit about race from SNL last season should be shown every year.
+195. (1) Watch an interviewer stop adorable kids in their tracks by making them think about education | (2) These kids were having fun until they realized the answer to 1 question, and it's adorable
+196. (1) I expected a cute performance, but what it revealed was something much more serious. | (2) Despite the cringeworthy beginning, these kids totally nail this cute musical number.
+197. (1) President Obama gives a shout-out to a small town in Iowa which is doing something groundbreaking. | (2) It's not what's in the chart that matters, it's how long it takes Obama to load it.
+198. (1) #askhermore isn't just for the red carpet. | (2) They're just trying to make conversation, but these are some terrible questions.
+199. (1) They compared Wall Street bonuses to the total earnings of every minimum wage worker. Oh, it's sad. | (2) When you're standing on a pile of money as big as these guys have, it'd be easy to miss the point
+200. (1) This guy was the first comedian to use a word in his act that, up until then, nobody had ever used. | (2) Comedians probe the edge of our culture, sometimes at great peril. Meet Lenny Bruce.

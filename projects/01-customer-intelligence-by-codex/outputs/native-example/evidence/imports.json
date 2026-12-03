@@ -1,0 +1,106 @@
+[
+  {
+    "status": "processed",
+    "source_id": "s_242d5fd97ee0ec6a94fc",
+    "title": "Synthetic homepage",
+    "at": "2026-11-12T01:13:01+00:00",
+    "seq": 3,
+    "event_type": "import"
+  },
+  {
+    "status": "processed",
+    "source_id": "s_c817f42c4008befd2d61",
+    "title": "Synthetic approved service brief",
+    "at": "2026-11-12T01:13:01+00:00",
+    "seq": 5,
+    "event_type": "import"
+  },
+  {
+    "status": "processed",
+    "source_id": "s_f6e385095215e60f2af7",
+    "title": "Synthetic proposal scope",
+    "at": "2026-11-12T01:13:01+00:00",
+    "seq": 7,
+    "event_type": "import"
+  },
+  {
+    "status": "processed",
+    "source_id": "s_db76b657f3d58cd8ef19",
+    "title": "Deal A · sales call",
+    "at": "2026-11-12T01:13:01+00:00",
+    "seq": 9,
+    "event_type": "import"
+  },
+  {
+    "status": "processed",
+    "source_id": "s_33924c9ba721014337d0",
+    "title": "Deal B · sales call",
+    "at": "2026-11-12T01:13:01+00:00",
+    "seq": 11,
+    "event_type": "import"
+  },
+  {
+    "status": "processed",
+    "source_id": "s_931f30809f6b35a337f9",
+    "title": "Deal C · price objection",
+    "at": "2026-11-12T01:13:01+00:00",
+    "seq": 13,
+    "event_type": "import"
+  },
+  {
+    "status": "processed",
+    "source_id": "s_02e9c73b31ef9b885132",
+    "title": "Deal D · timing objection",
+    "at": "2026-11-12T01:13:01+00:00",
+    "seq": 15,
+    "event_type": "import"
+  },
+  {
+    "status": "processed",
+    "source_id": "s_8f18d130d60a052c16d1",
+    "title": "Deal E · client review",
+    "at": "2026-11-12T01:13:01+00:00",
+    "seq": 17,
+    "event_type": "import"
+  },
+  {
+    "status": "processed",
+    "source_id": "s_fa989287d916cf3254b6",
+    "title": "Deal F · known status",
+    "at": "2026-11-12T01:13:01+00:00",
+    "seq": 19,
+    "event_type": "import"
+  },
+  {
+    "status": "processed",
+    "source_id": "s_de35ac6f13cd82081a30",
+    "title": "Deal A · follow-up after scope clarification",
+    "at": "2026-11-12T01:13:01+00:00",
+    "seq": 23,
+    "event_type": "import"
+  },
+  {
+    "status": "processed",
+    "source_id": "s_e54e82dd3e8b46710551",
+    "title": "Deal B · follow-up after scope clarification",
+    "at": "2026-11-12T01:13:01+00:00",
+    "seq": 25,
+    "event_type": "import"
+  },
+  {
+    "status": "processed",
+    "source_id": "s_f2063125d62c7660187b",
+    "title": "Deal B · observed outcome",
+    "at": "2026-11-12T01:13:01+00:00",
+    "seq": 27,
+    "event_type": "import"
+  },
+  {
+    "status": "processed",
+    "source_id": "s_2d06df0d8b5a46b3e39f",
+    "title": "Deal F · contradictory follow-up",
+    "at": "2026-11-12T01:13:01+00:00",
+    "seq": 29,
+    "event_type": "import"
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "title": "Deal A · sales call",
+  "kind": "sales_call",
+  "text": "Buyer: Who fixes the workflow when an API changes after delivery? We have no technical owner. Seller: We provide documentation at handover. Buyer: I need to understand what happens after that before signing.",
+  "deal_id": "deal-a",
+  "segment": "Small B2B services",
+  "published_at": "2026-10-01",
+  "visibility": "internal",
+  "synthetic": true,
+  "unit": "feedback_item",
+  "collection_group": "deal-a",
+  "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result.",
+  "role": "customer",
+  "id": "s_db76b657f3d58cd8ef19",
+  "collected_at": "2026-11-12T01:13:01+00:00",
+  "previous_version": null,
+  "possible_duplicate": null,
+  "text_sha256": "535bebd81b9e0bcbd7eece7050c9c77aa80379f875848ff54dd551e9d0ae0f7c",
+  "at": "2026-11-12T01:13:01+00:00",
+  "seq": 8,
+  "event_type": "source"
+}

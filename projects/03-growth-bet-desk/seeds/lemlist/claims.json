@@ -1,0 +1,25 @@
+{
+ "note": "Product facts a variant may state, each with its public source (from Project 1's evidence). Aryaman approves additions.",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "The Email plan lists unlimited users and senders.",
+   "source": "lemlist pricing page (P1 brief, finding 2)"
+  },
+  {
+   "id": "C2",
+   "text": "lemlist sequences combine email, LinkedIn and calls, with conditions.",
+   "source": "lemlist Multichannel Sequences page (P1 brief, finding 1)"
+  },
+  {
+   "id": "C3",
+   "text": "You can book a personalized demo with the lemlist team.",
+   "source": "lemlist homepage (P1 brief, finding 3)"
+  },
+  {
+   "id": "C4",
+   "text": "lemlist includes a lead database.",
+   "source": "lemlist database page, quoted in the P1 brief finding 1 ('650M+ leads'); added at CP4b on the reviewer's instruction"
+  }
+ ]
+}

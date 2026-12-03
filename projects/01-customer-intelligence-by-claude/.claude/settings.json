@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 tools/ci.py:*)",
+      "Bash(python3 -m unittest:*)",
+      "Bash(python3 -c:*)",
+      "WebSearch",
+      "WebFetch",
+      "Edit(./workspace/**)",
+      "Edit(./examples/**)"
+    ],
+    "deny": [
+      "Read(./.env)",
+      "Read(./.env.*)"
+    ]
+  }
+}

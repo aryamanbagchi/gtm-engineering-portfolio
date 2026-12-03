@@ -1,0 +1,3327 @@
+{
+ "erratum": {
+  "dropped_buffered_window": 4937,
+  "dropped_exact_window": 4910,
+  "kept": 17806,
+  "tests": 22743
+ },
+ "fake_winner": {
+  "primary": [
+   {
+    "decisive": 1910,
+    "events_per_arm_median": 1,
+    "headline": "On tests where the true winner is known (about 1 click per arm), naive picking was wrong 35% (33\u201335% across seeds). The desk gave a verdict on 4% of those (3\u20134% across seeds) and was wrong on 9 of 72 verdicts (12%; 95% CI 7\u201322%; 2\u201314% across seeds). On tests with no clear winner, the desk still declared one 2% of the time (2% across seeds); the naive rule always does.",
+    "judge_declares_no_clear": 0.021785618818497728,
+    "judge_declares_no_clear_at_truth095": 0.02141434262948207,
+    "judge_declares_no_clear_ci95": [
+     0.018714961864404214,
+     0.025347079876011796
+    ],
+    "judge_speaks_decisive": 0.03769633507853403,
+    "judge_speaks_decisive_ci95": [
+     0.030040982995007133,
+     0.047207557180203495
+    ],
+    "judge_verdicts_decisive": 72,
+    "judge_wrong_when_speaks": 0.125,
+    "judge_wrong_when_speaks_ci95": [
+     0.06717784220573504,
+     0.22081053724160832
+    ],
+    "n": 100,
+    "naive_wrong": 0.34764397905759165,
+    "naive_wrong_ci95": [
+     0.32661199896692333,
+     0.3692875765608075
+    ],
+    "no_clear_truth": 7482,
+    "per_100_decisive_tests": {
+     "desk": {
+      "not_yet": 96.2,
+      "right": 3.3,
+      "wrong": 0.5
+     },
+     "naive": {
+      "not_yet": 0.0,
+      "right": 65.2,
+      "wrong": 34.8
+     }
+    }
+   },
+   {
+    "decisive": 1818,
+    "events_per_arm_median": 3,
+    "headline": "On tests where the true winner is known (about 3 clicks per arm), naive picking was wrong 22% (22\u201325% across seeds). The desk gave a verdict on 11% of those (11\u201312% across seeds) and was wrong on 5 of 205 verdicts (2%; 95% CI 1\u20136%; 1\u20132% across seeds). On tests with no clear winner, the desk still declared one 4% of the time (4% across seeds); the naive rule always does.",
+    "judge_declares_no_clear": 0.035842293906810034,
+    "judge_declares_no_clear_at_truth095": 0.03500163559044815,
+    "judge_declares_no_clear_ci95": [
+     0.03187533993770125,
+     0.040282401709393206
+    ],
+    "judge_speaks_decisive": 0.11276127612761276,
+    "judge_speaks_decisive_ci95": [
+     0.09903063114978855,
+     0.12812495190988124
+    ],
+    "judge_verdicts_decisive": 205,
+    "judge_wrong_when_speaks": 0.024390243902439025,
+    "judge_wrong_when_speaks_ci95": [
+     0.01046203106616999,
+     0.05581532065726364
+    ],
+    "n": 300,
+    "naive_wrong": 0.22497249724972498,
+    "naive_wrong_ci95": [
+     0.20636949334254015,
+     0.24473532417142987
+    ],
+    "no_clear_truth": 7533,
+    "per_100_decisive_tests": {
+     "desk": {
+      "not_yet": 88.7,
+      "right": 11.0,
+      "wrong": 0.3
+     },
+     "naive": {
+      "not_yet": 0.0,
+      "right": 77.5,
+      "wrong": 22.5
+     }
+    }
+   },
+   {
+    "decisive": 1333,
+    "events_per_arm_median": 10,
+    "headline": "On tests where the true winner is known (about 10 clicks per arm), naive picking was wrong 12% (12\u201313% across seeds). The desk gave a verdict on 37% of those (32\u201337% across seeds) and was wrong on 5 of 491 verdicts (1%; 95% CI 0\u20132%; 1% across seeds). On tests with no clear winner, the desk still declared one 10% of the time (10\u201311% across seeds); the naive rule always does.",
+    "judge_declares_no_clear": 0.10409761976498945,
+    "judge_declares_no_clear_at_truth095": 0.08995391705069125,
+    "judge_declares_no_clear_ci95": [
+     0.09697865960530819,
+     0.11167453806779012
+    ],
+    "judge_speaks_decisive": 0.36834208552138037,
+    "judge_speaks_decisive_ci95": [
+     0.34286084113006254,
+     0.3945799767888869
+    ],
+    "judge_verdicts_decisive": 491,
+    "judge_wrong_when_speaks": 0.010183299389002037,
+    "judge_wrong_when_speaks_ci95": [
+     0.004357320954887752,
+     0.023614180975611528
+    ],
+    "n": 1000,
+    "naive_wrong": 0.12003000750187547,
+    "naive_wrong_ci95": [
+     0.10366612495173497,
+     0.13857760311634393
+    ],
+    "no_clear_truth": 6638,
+    "per_100_decisive_tests": {
+     "desk": {
+      "not_yet": 63.2,
+      "right": 36.5,
+      "wrong": 0.4
+     },
+     "naive": {
+      "not_yet": 0.0,
+      "right": 88.0,
+      "wrong": 12.0
+     }
+    }
+   }
+  ]
+ },
+ "file": "upworthy-archive-confirmatory-packages-03.12.2020.csv",
+ "file_sha256": "b2a88288c88f2b67d40413c9bdbebe79a1c0b5d9a9354180549f59f3bfff685f",
+ "hygiene": {
+  "dropped_bad_packages": 0,
+  "packages": 105551
+ },
+ "runs": [
+  {
+   "decisive": 1910,
+   "eligible": 9392,
+   "events_per_arm_median": 1,
+   "events_per_arm_p10": 0,
+   "events_per_arm_p90": 3,
+   "false_winner_judge_no_clear": {
+    "ci95": [
+     0.02268844852901964,
+     0.029923066286943238
+    ],
+    "k": 195,
+    "n": 7482,
+    "rate": 0.026062550120288693
+   },
+   "false_winner_naive_no_clear": {
+    "ci95": [
+     0.9994868367381509,
+     1.0
+    ],
+    "k": 7482,
+    "n": 7482,
+    "rate": 1.0
+   },
+   "judge_correct_per_100_decisive": 3.717277486910995,
+   "judge_decision_rate_all": {
+    "ci95": [
+     0.026158797681678284,
+     0.032999443893255626
+    ],
+    "k": 276,
+    "n": 9392,
+    "rate": 0.02938671209540034
+   },
+   "judge_decision_rate_decisive": {
+    "ci95": [
+     0.03425184847768971,
+     0.052401859464704506
+    ],
+    "k": 81,
+    "n": 1910,
+    "rate": 0.042408376963350786
+   },
+   "judge_t": 0.95,
+   "judge_wrong_when_speaks": {
+    "ci95": [
+     0.06846115911871758,
+     0.2125507323797679
+    ],
+    "k": 10,
+    "n": 81,
+    "rate": 0.12345679012345678
+   },
+   "n": 100,
+   "naive_tie_rate": {
+    "ci95": [
+     0.3126012043229701,
+     0.3314966644356926
+    ],
+    "k": 3024,
+    "n": 9392,
+    "rate": 0.3219761499148211
+   },
+   "naive_wrong_pick": {
+    "ci95": [
+     0.32661199896692333,
+     0.3692875765608075
+    ],
+    "k": 664,
+    "n": 1910,
+    "rate": 0.34764397905759165
+   },
+   "no_clear_truth": 7482,
+   "pair_seed": 11,
+   "pairs_total": 9588,
+   "remainder_clicks_decisive": {
+    "median": 39,
+    "p10": 12,
+    "p90": 95
+   },
+   "remainder_clicks_no_clear": {
+    "median": 31,
+    "p10": 11,
+    "p90": 76
+   },
+   "truth_threshold": 0.99
+  },
+  {
+   "decisive": 1818,
+   "eligible": 9351,
+   "events_per_arm_median": 3,
+   "events_per_arm_p10": 0,
+   "events_per_arm_p90": 8,
+   "false_winner_judge_no_clear": {
+    "ci95": [
+     0.06492573605354685,
+     0.07649178807034107
+    ],
+    "k": 531,
+    "n": 7533,
+    "rate": 0.07048984468339307
+   },
+   "false_winner_naive_no_clear": {
+    "ci95": [
+     0.9994903091909676,
+     0.9999999999999999
+    ],
+    "k": 7533,
+    "n": 7533,
+    "rate": 1.0
+   },
+   "judge_correct_per_100_decisive": 17.106710671067106,
+   "judge_decision_rate_all": {
+    "ci95": [
+     0.08555112276564664,
+     0.09722497946412254
+    ],
+    "k": 853,
+    "n": 9351,
+    "rate": 0.09122019035397284
+   },
+   "judge_decision_rate_decisive": {
+    "ci95": [
+     0.16025487924740764,
+     0.19534217651399313
+    ],
+    "k": 322,
+    "n": 1818,
+    "rate": 0.1771177117711771
+   },
+   "judge_t": 0.95,
+   "judge_wrong_when_speaks": {
+    "ci95": [
+     0.019180397001214017,
+     0.06012645030489969
+    ],
+    "k": 11,
+    "n": 322,
+    "rate": 0.034161490683229816
+   },
+   "n": 300,
+   "naive_tie_rate": {
+    "ci95": [
+     0.15269253775111424,
+     0.16755248959736213
+    ],
+    "k": 1496,
+    "n": 9351,
+    "rate": 0.1599828895305315
+   },
+   "naive_wrong_pick": {
+    "ci95": [
+     0.20636949334254015,
+     0.24473532417142987
+    ],
+    "k": 409,
+    "n": 1818,
+    "rate": 0.22497249724972498
+   },
+   "no_clear_truth": 7533,
+   "pair_seed": 11,
+   "pairs_total": 9588,
+   "remainder_clicks_decisive": {
+    "median": 37,
+    "p10": 12,
+    "p90": 89
+   },
+   "remainder_clicks_no_clear": {
+    "median": 29,
+    "p10": 11,
+    "p90": 72
+   },
+   "truth_threshold": 0.99
+  },
+  {
+   "decisive": 1333,
+   "eligible": 7971,
+   "events_per_arm_median": 10,
+   "events_per_arm_p10": 3,
+   "events_per_arm_p90": 24,
+   "false_winner_judge_no_clear": {
+    "ci95": [
+     0.14680407726337716,
+     0.16423036576403868
+    ],
+    "k": 1031,
+    "n": 6638,
+    "rate": 0.15531786682735763
+   },
+   "false_winner_naive_no_clear": {
+    "ci95": [
+     0.9994216274440588,
+     1.0
+    ],
+    "k": 6638,
+    "n": 6638,
+    "rate": 1.0
+   },
+   "judge_correct_per_100_decisive": 42.835708927231806,
+   "judge_decision_rate_all": {
+    "ci95": [
+     0.19343642199210018,
+     0.2110658462320165
+    ],
+    "k": 1611,
+    "n": 7971,
+    "rate": 0.20210764019570945
+   },
+   "judge_decision_rate_decisive": {
+    "ci95": [
+     0.40871859880425476,
+     0.46187188979967186
+    ],
+    "k": 580,
+    "n": 1333,
+    "rate": 0.4351087771942986
+   },
+   "judge_t": 0.95,
+   "judge_wrong_when_speaks": {
+    "ci95": [
+     0.008184742596466978,
+     0.029225171500438473
+    ],
+    "k": 9,
+    "n": 580,
+    "rate": 0.015517241379310345
+   },
+   "n": 1000,
+   "naive_tie_rate": {
+    "ci95": [
+     0.07283006831859509,
+     0.0846453454943844
+    ],
+    "k": 626,
+    "n": 7971,
+    "rate": 0.07853468824488771
+   },
+   "naive_wrong_pick": {
+    "ci95": [
+     0.10366612495173497,
+     0.13857760311634393
+    ],
+    "k": 160,
+    "n": 1333,
+    "rate": 0.12003000750187547
+   },
+   "no_clear_truth": 6638,
+   "pair_seed": 11,
+   "pairs_total": 9588,
+   "remainder_clicks_decisive": {
+    "median": 31,
+    "p10": 10,
+    "p90": 78
+   },
+   "remainder_clicks_no_clear": {
+    "median": 24,
+    "p10": 9,
+    "p90": 60
+   },
+   "truth_threshold": 0.99
+  },
+  {
+   "decisive": 1910,
+   "eligible": 9392,
+   "events_per_arm_median": 1,
+   "events_per_arm_p10": 0,
+   "events_per_arm_p90": 3,
+   "false_winner_judge_no_clear": {
+    "ci95": [
+     0.018714961864404214,
+     0.025347079876011796
+    ],
+    "k": 163,
+    "n": 7482,
+    "rate": 0.021785618818497728
+   },
+   "false_winner_naive_no_clear": {
+    "ci95": [
+     0.9994868367381509,
+     1.0
+    ],
+    "k": 7482,
+    "n": 7482,
+    "rate": 1.0
+   },
+   "judge_correct_per_100_decisive": 3.298429319371728,
+   "judge_decision_rate_all": {
+    "ci95": [
+     0.022051373737354617,
+     0.028379602657618266
+    ],
+    "k": 235,
+    "n": 9392,
+    "rate": 0.02502129471890971
+   },
+   "judge_decision_rate_decisive": {
+    "ci95": [
+     0.030040982995007133,
+     0.047207557180203495
+    ],
+    "k": 72,
+    "n": 1910,
+    "rate": 0.03769633507853403
+   },
+   "judge_t": 0.97,
+   "judge_wrong_when_speaks": {
+    "ci95": [
+     0.06717784220573504,
+     0.22081053724160832
+    ],
+    "k": 9,
+    "n": 72,
+    "rate": 0.125
+   },
+   "n": 100,
+   "naive_tie_rate": {
+    "ci95": [
+     0.3126012043229701,
+     0.3314966644356926
+    ],
+    "k": 3024,
+    "n": 9392,
+    "rate": 0.3219761499148211
+   },
+   "naive_wrong_pick": {
+    "ci95": [
+     0.32661199896692333,
+     0.3692875765608075
+    ],
+    "k": 664,
+    "n": 1910,
+    "rate": 0.34764397905759165
+   },
+   "no_clear_truth": 7482,
+   "pair_seed": 11,
+   "pairs_total": 9588,
+   "remainder_clicks_decisive": {
+    "median": 39,
+    "p10": 12,
+    "p90": 95
+   },
+   "remainder_clicks_no_clear": {
+    "median": 31,
+    "p10": 11,
+    "p90": 76
+   },
+   "truth_threshold": 0.99
+  },
+  {
+   "decisive": 1818,
+   "eligible": 9351,
+   "events_per_arm_median": 3,
+   "events_per_arm_p10": 0,
+   "events_per_arm_p90": 8,
+   "false_winner_judge_no_clear": {
+    "ci95": [
+     0.03187533993770125,
+     0.040282401709393206
+    ],
+    "k": 270,
+    "n": 7533,
+    "rate": 0.035842293906810034
+   },
+   "false_winner_naive_no_clear": {
+    "ci95": [
+     0.9994903091909676,
+     0.9999999999999999
+    ],
+    "k": 7533,
+    "n": 7533,
+    "rate": 1.0
+   },
+   "judge_correct_per_100_decisive": 11.001100110011,
+   "judge_decision_rate_all": {
+    "ci95": [
+     0.04652768016360871,
+     0.05543465271177268
+    ],
+    "k": 475,
+    "n": 9351,
+    "rate": 0.050796706234627315
+   },
+   "judge_decision_rate_decisive": {
+    "ci95": [
+     0.09903063114978855,
+     0.12812495190988124
+    ],
+    "k": 205,
+    "n": 1818,
+    "rate": 0.11276127612761276
+   },
+   "judge_t": 0.97,
+   "judge_wrong_when_speaks": {
+    "ci95": [
+     0.01046203106616999,
+     0.05581532065726364
+    ],
+    "k": 5,
+    "n": 205,
+    "rate": 0.024390243902439025
+   },
+   "n": 300,
+   "naive_tie_rate": {
+    "ci95": [
+     0.15269253775111424,
+     0.16755248959736213
+    ],
+    "k": 1496,
+    "n": 9351,
+    "rate": 0.1599828895305315
+   },
+   "naive_wrong_pick": {
+    "ci95": [
+     0.20636949334254015,
+     0.24473532417142987
+    ],
+    "k": 409,
+    "n": 1818,
+    "rate": 0.22497249724972498
+   },
+   "no_clear_truth": 7533,
+   "pair_seed": 11,
+   "pairs_total": 9588,
+   "remainder_clicks_decisive": {
+    "median": 37,
+    "p10": 12,
+    "p90": 89
+   },
+   "remainder_clicks_no_clear": {
+    "median": 29,
+    "p10": 11,
+    "p90": 72
+   },
+   "truth_threshold": 0.99
+  },
+  {
+   "decisive": 1333,
+   "eligible": 7971,
+   "events_per_arm_median": 10,
+   "events_per_arm_p10": 3,
+   "events_per_arm_p90": 24,
+   "false_winner_judge_no_clear": {
+    "ci95": [
+     0.09697865960530819,
+     0.11167453806779012
+    ],
+    "k": 691,
+    "n": 6638,
+    "rate": 0.10409761976498945
+   },
+   "false_winner_naive_no_clear": {
+    "ci95": [
+     0.9994216274440588,
+     1.0
+    ],
+    "k": 6638,
+    "n": 6638,
+    "rate": 1.0
+   },
+   "judge_correct_per_100_decisive": 36.459114778694676,
+   "judge_decision_rate_all": {
+    "ci95": [
+     0.14065527788780183,
+     0.15625864460801245
+    ],
+    "k": 1182,
+    "n": 7971,
+    "rate": 0.14828754234098607
+   },
+   "judge_decision_rate_decisive": {
+    "ci95": [
+     0.34286084113006254,
+     0.3945799767888869
+    ],
+    "k": 491,
+    "n": 1333,
+    "rate": 0.36834208552138037
+   },
+   "judge_t": 0.97,
+   "judge_wrong_when_speaks": {
+    "ci95": [
+     0.004357320954887752,
+     0.023614180975611528
+    ],
+    "k": 5,
+    "n": 491,
+    "rate": 0.010183299389002037
+   },
+   "n": 1000,
+   "naive_tie_rate": {
+    "ci95": [
+     0.07283006831859509,
+     0.0846453454943844
+    ],
+    "k": 626,
+    "n": 7971,
+    "rate": 0.07853468824488771
+   },
+   "naive_wrong_pick": {
+    "ci95": [
+     0.10366612495173497,
+     0.13857760311634393
+    ],
+    "k": 160,
+    "n": 1333,
+    "rate": 0.12003000750187547
+   },
+   "no_clear_truth": 6638,
+   "pair_seed": 11,
+   "pairs_total": 9588,
+   "remainder_clicks_decisive": {
+    "median": 31,
+    "p10": 10,
+    "p90": 78
+   },
+   "remainder_clicks_no_clear": {
+    "median": 24,
+    "p10": 9,
+    "p90": 60
+   },
+   "truth_threshold": 0.99
+  },
+  {
+   "decisive": 3368,
+   "eligible": 9392,
+   "events_per_arm_median": 1,
+   "events_per_arm_p10": 0,
+   "events_per_arm_p90": 3,
+   "false_winner_judge_no_clear": {
+    "ci95": [
+     0.02064560331872703,
+     0.028433567200560894
+    ],
+    "k": 146,
+    "n": 6024,
+    "rate": 0.024236387782204515
+   },
+   "false_winner_naive_no_clear": {
+    "ci95": [
+     0.9993627140250889,
+     1.0
+    ],
+    "k": 6024,
+    "n": 6024,
+    "rate": 1.0
+   },
+   "judge_correct_per_100_decisive": 3.2660332541567696,
+   "judge_decision_rate_all": {
+    "ci95": [
+     0.026158797681678284,
+     0.032999443893255626
+    ],
+    "k": 276,
+    "n": 9392,
+    "rate": 0.02938671209540034
+   },
+   "judge_decision_rate_decisive": {
+    "ci95": [
+     0.032600940988607906,
+     0.04564753600620696
+    ],
+    "k": 130,
+    "n": 3368,
+    "rate": 0.03859857482185273
+   },
+   "judge_t": 0.95,
+   "judge_wrong_when_speaks": {
+    "ci95": [
+     0.10185389061437025,
+     0.22570872867408234
+    ],
+    "k": 20,
+    "n": 130,
+    "rate": 0.15384615384615385
+   },
+   "n": 100,
+   "naive_tie_rate": {
+    "ci95": [
+     0.3126012043229701,
+     0.3314966644356926
+    ],
+    "k": 3024,
+    "n": 9392,
+    "rate": 0.3219761499148211
+   },
+   "naive_wrong_pick": {
+    "ci95": [
+     0.35733124309316444,
+     0.3899878374729818
+    ],
+    "k": 1258,
+    "n": 3368,
+    "rate": 0.37351543942992876
+   },
+   "no_clear_truth": 6024,
+   "pair_seed": 11,
+   "pairs_total": 9588,
+   "remainder_clicks_decisive": {
+    "median": 36,
+    "p10": 12,
+    "p90": 89
+   },
+   "remainder_clicks_no_clear": {
+    "median": 31,
+    "p10": 11,
+    "p90": 75
+   },
+   "truth_threshold": 0.95
+  },
+  {
+   "decisive": 3237,
+   "eligible": 9351,
+   "events_per_arm_median": 3,
+   "events_per_arm_p10": 0,
+   "events_per_arm_p90": 8,
+   "false_winner_judge_no_clear": {
+    "ci95": [
+     0.06356082282643988,
+     0.07633189335154206
+    ],
+    "k": 426,
+    "n": 6114,
+    "rate": 0.06967615309126594
+   },
+   "false_winner_naive_no_clear": {
+    "ci95": [
+     0.9993720891843062,
+     1.0
+    ],
+    "k": 6114,
+    "n": 6114,
+    "rate": 1.0
+   },
+   "judge_correct_per_100_decisive": 12.449799196787149,
+   "judge_decision_rate_all": {
+    "ci95": [
+     0.08555112276564664,
+     0.09722497946412254
+    ],
+    "k": 853,
+    "n": 9351,
+    "rate": 0.09122019035397284
+   },
+   "judge_decision_rate_decisive": {
+    "ci95": [
+     0.12068992813097486,
+     0.14400720985640858
+    ],
+    "k": 427,
+    "n": 3237,
+    "rate": 0.13191226444238494
+   },
+   "judge_t": 0.95,
+   "judge_wrong_when_speaks": {
+    "ci95": [
+     0.03805797695616559,
+     0.08226809139063504
+    ],
+    "k": 24,
+    "n": 427,
+    "rate": 0.05620608899297424
+   },
+   "n": 300,
+   "naive_tie_rate": {
+    "ci95": [
+     0.15269253775111424,
+     0.16755248959736213
+    ],
+    "k": 1496,
+    "n": 9351,
+    "rate": 0.1599828895305315
+   },
+   "naive_wrong_pick": {
+    "ci95": [
+     0.2595352650269796,
+     0.2902730120706252
+    ],
+    "k": 889,
+    "n": 3237,
+    "rate": 0.2746370095767686
+   },
+   "no_clear_truth": 6114,
+   "pair_seed": 11,
+   "pairs_total": 9588,
+   "remainder_clicks_decisive": {
+    "median": 34,
+    "p10": 11,
+    "p90": 84
+   },
+   "remainder_clicks_no_clear": {
+    "median": 29,
+    "p10": 11,
+    "p90": 71
+   },
+   "truth_threshold": 0.95
+  },
+  {
+   "decisive": 2546,
+   "eligible": 7971,
+   "events_per_arm_median": 10,
+   "events_per_arm_p10": 3,
+   "events_per_arm_p90": 24,
+   "false_winner_judge_no_clear": {
+    "ci95": [
+     0.1280663611968478,
+     0.1463644672076221
+    ],
+    "k": 743,
+    "n": 5425,
+    "rate": 0.1369585253456221
+   },
+   "false_winner_naive_no_clear": {
+    "ci95": [
+     0.9992923980466492,
+     1.0
+    ],
+    "k": 5425,
+    "n": 5425,
+    "rate": 1.0
+   },
+   "judge_correct_per_100_decisive": 32.875098193244305,
+   "judge_decision_rate_all": {
+    "ci95": [
+     0.19343642199210018,
+     0.2110658462320165
+    ],
+    "k": 1611,
+    "n": 7971,
+    "rate": 0.20210764019570945
+   },
+   "judge_decision_rate_decisive": {
+    "ci95": [
+     0.3227662582447599,
+     0.3595669326295362
+    ],
+    "k": 868,
+    "n": 2546,
+    "rate": 0.34092694422623726
+   },
+   "judge_t": 0.95,
+   "judge_wrong_when_speaks": {
+    "ci95": [
+     0.025272917032622126,
+     0.05024707361998492
+    ],
+    "k": 31,
+    "n": 868,
+    "rate": 0.03571428571428571
+   },
+   "n": 1000,
+   "naive_tie_rate": {
+    "ci95": [
+     0.07283006831859509,
+     0.0846453454943844
+    ],
+    "k": 626,
+    "n": 7971,
+    "rate": 0.07853468824488771
+   },
+   "naive_wrong_pick": {
+    "ci95": [
+     0.16849293377021335,
+     0.19852653545338395
+    ],
+    "k": 466,
+    "n": 2546,
+    "rate": 0.18303220738413198
+   },
+   "no_clear_truth": 5425,
+   "pair_seed": 11,
+   "pairs_total": 9588,
+   "remainder_clicks_decisive": {
+    "median": 28,
+    "p10": 9,
+    "p90": 70
+   },
+   "remainder_clicks_no_clear": {
+    "median": 24,
+    "p10": 9,
+    "p90": 59
+   },
+   "truth_threshold": 0.95
+  },
+  {
+   "decisive": 3368,
+   "eligible": 9392,
+   "events_per_arm_median": 1,
+   "events_per_arm_p10": 0,
+   "events_per_arm_p90": 3,
+   "false_winner_judge_no_clear": {
+    "ci95": [
+     0.0180522089009912,
+     0.025386468212444627
+    ],
+    "k": 129,
+    "n": 6024,
+    "rate": 0.02141434262948207
+   },
+   "false_winner_naive_no_clear": {
+    "ci95": [
+     0.9993627140250889,
+     1.0
+    ],
+    "k": 6024,
+    "n": 6024,
+    "rate": 1.0
+   },
+   "judge_correct_per_100_decisive": 2.6128266033254155,
+   "judge_decision_rate_all": {
+    "ci95": [
+     0.022051373737354617,
+     0.028379602657618266
+    ],
+    "k": 235,
+    "n": 9392,
+    "rate": 0.02502129471890971
+   },
+   "judge_decision_rate_decisive": {
+    "ci95": [
+     0.026089328552215636,
+     0.0379236036857624
+    ],
+    "k": 106,
+    "n": 3368,
+    "rate": 0.03147268408551069
+   },
+   "judge_t": 0.97,
+   "judge_wrong_when_speaks": {
+    "ci95": [
+     0.11019962137211899,
+     0.25251823806319285
+    ],
+    "k": 18,
+    "n": 106,
+    "rate": 0.16981132075471697
+   },
+   "n": 100,
+   "naive_tie_rate": {
+    "ci95": [
+     0.3126012043229701,
+     0.3314966644356926
+    ],
+    "k": 3024,
+    "n": 9392,
+    "rate": 0.3219761499148211
+   },
+   "naive_wrong_pick": {
+    "ci95": [
+     0.35733124309316444,
+     0.3899878374729818
+    ],
+    "k": 1258,
+    "n": 3368,
+    "rate": 0.37351543942992876
+   },
+   "no_clear_truth": 6024,
+   "pair_seed": 11,
+   "pairs_total": 9588,
+   "remainder_clicks_decisive": {
+    "median": 36,
+    "p10": 12,
+    "p90": 89
+   },
+   "remainder_clicks_no_clear": {
+    "median": 31,
+    "p10": 11,
+    "p90": 75
+   },
+   "truth_threshold": 0.95
+  },
+  {
+   "decisive": 3237,
+   "eligible": 9351,
+   "events_per_arm_median": 3,
+   "events_per_arm_p10": 0,
+   "events_per_arm_p90": 8,
+   "false_winner_judge_no_clear": {
+    "ci95": [
+     0.030679082371766725,
+     0.03990814381371506
+    ],
+    "k": 214,
+    "n": 6114,
+    "rate": 0.03500163559044815
+   },
+   "false_winner_naive_no_clear": {
+    "ci95": [
+     0.9993720891843062,
+     1.0
+    ],
+    "k": 6114,
+    "n": 6114,
+    "rate": 1.0
+   },
+   "judge_correct_per_100_decisive": 7.6305220883534135,
+   "judge_decision_rate_all": {
+    "ci95": [
+     0.04652768016360871,
+     0.05543465271177268
+    ],
+    "k": 475,
+    "n": 9351,
+    "rate": 0.050796706234627315
+   },
+   "judge_decision_rate_decisive": {
+    "ci95": [
+     0.07174038587428386,
+     0.09051422161029268
+    ],
+    "k": 261,
+    "n": 3237,
+    "rate": 0.08063021316033364
+   },
+   "judge_t": 0.97,
+   "judge_wrong_when_speaks": {
+    "ci95": [
+     0.032217664482087224,
+     0.08801071276096284
+    ],
+    "k": 14,
+    "n": 261,
+    "rate": 0.05363984674329502
+   },
+   "n": 300,
+   "naive_tie_rate": {
+    "ci95": [
+     0.15269253775111424,
+     0.16755248959736213
+    ],
+    "k": 1496,
+    "n": 9351,
+    "rate": 0.1599828895305315
+   },
+   "naive_wrong_pick": {
+    "ci95": [
+     0.2595352650269796,
+     0.2902730120706252
+    ],
+    "k": 889,
+    "n": 3237,
+    "rate": 0.2746370095767686
+   },
+   "no_clear_truth": 6114,
+   "pair_seed": 11,
+   "pairs_total": 9588,
+   "remainder_clicks_decisive": {
+    "median": 34,
+    "p10": 11,
+    "p90": 84
+   },
+   "remainder_clicks_no_clear": {
+    "median": 29,
+    "p10": 11,
+    "p90": 71
+   },
+   "truth_threshold": 0.95
+  },
+  {
+   "decisive": 2546,
+   "eligible": 7971,
+   "events_per_arm_median": 10,
+   "events_per_arm_p10": 3,
+   "events_per_arm_p90": 24,
+   "false_winner_judge_no_clear": {
+    "ci95": [
+     0.08262763381199811,
+     0.09786049910790207
+    ],
+    "k": 488,
+    "n": 5425,
+    "rate": 0.08995391705069125
+   },
+   "false_winner_naive_no_clear": {
+    "ci95": [
+     0.9992923980466492,
+     1.0
+    ],
+    "k": 5425,
+    "n": 5425,
+    "rate": 1.0
+   },
+   "judge_correct_per_100_decisive": 26.551453260015712,
+   "judge_decision_rate_all": {
+    "ci95": [
+     0.14065527788780183,
+     0.15625864460801245
+    ],
+    "k": 1182,
+    "n": 7971,
+    "rate": 0.14828754234098607
+   },
+   "judge_decision_rate_decisive": {
+    "ci95": [
+     0.255640098119497,
+     0.2902140192044966
+    ],
+    "k": 694,
+    "n": 2546,
+    "rate": 0.27258444619010214
+   },
+   "judge_t": 0.97,
+   "judge_wrong_when_speaks": {
+    "ci95": [
+     0.016468046089130745,
+     0.04062437557355401
+    ],
+    "k": 18,
+    "n": 694,
+    "rate": 0.025936599423631124
+   },
+   "n": 1000,
+   "naive_tie_rate": {
+    "ci95": [
+     0.07283006831859509,
+     0.0846453454943844
+    ],
+    "k": 626,
+    "n": 7971,
+    "rate": 0.07853468824488771
+   },
+   "naive_wrong_pick": {
+    "ci95": [
+     0.16849293377021335,
+     0.19852653545338395
+    ],
+    "k": 466,
+    "n": 2546,
+    "rate": 0.18303220738413198
+   },
+   "no_clear_truth": 5425,
+   "pair_seed": 11,
+   "pairs_total": 9588,
+   "remainder_clicks_decisive": {
+    "median": 28,
+    "p10": 9,
+    "p90": 70
+   },
+   "remainder_clicks_no_clear": {
+    "median": 24,
+    "p10": 9,
+    "p90": 59
+   },
+   "truth_threshold": 0.95
+  },
+  {
+   "decisive": 1884,
+   "eligible": 9391,
+   "events_per_arm_median": 1,
+   "events_per_arm_p10": 0,
+   "events_per_arm_p90": 3,
+   "false_winner_judge_no_clear": {
+    "ci95": [
+     0.01963984519789086,
+     0.026405789065170264
+    ],
+    "k": 171,
+    "n": 7507,
+    "rate": 0.022778739842813374
+   },
+   "false_winner_naive_no_clear": {
+    "ci95": [
+     0.999488544813287,
+     1.0
+    ],
+    "k": 7507,
+    "n": 7507,
+    "rate": 1.0
+   },
+   "judge_correct_per_100_decisive": 3.8747346072186835,
+   "judge_decision_rate_all": {
+    "ci95": [
+     0.02315360563767161,
+     0.029624449318769938
+    ],
+    "k": 246,
+    "n": 9391,
+    "rate": 0.026195293365988713
+   },
+   "judge_decision_rate_decisive": {
+    "ci95": [
+     0.03187645450284554,
+     0.0496142120475101
+    ],
+    "k": 75,
+    "n": 1884,
+    "rate": 0.03980891719745223
+   },
+   "judge_t": 0.95,
+   "judge_wrong_when_speaks": {
+    "ci95": [
+     0.0073436890061313945,
+     0.09211488187759151
+    ],
+    "k": 2,
+    "n": 75,
+    "rate": 0.02666666666666667
+   },
+   "n": 100,
+   "naive_tie_rate": {
+    "ci95": [
+     0.316543096061988,
+     0.33549999435857686
+    ],
+    "k": 3061,
+    "n": 9391,
+    "rate": 0.32595037802150995
+   },
+   "naive_wrong_pick": {
+    "ci95": [
+     0.31344765608641373,
+     0.3560161131912229
+    ],
+    "k": 630,
+    "n": 1884,
+    "rate": 0.3343949044585987
+   },
+   "no_clear_truth": 7507,
+   "pair_seed": 22,
+   "pairs_total": 9588,
+   "remainder_clicks_decisive": {
+    "median": 39,
+    "p10": 12,
+    "p90": 95
+   },
+   "remainder_clicks_no_clear": {
+    "median": 31,
+    "p10": 12,
+    "p90": 76
+   },
+   "truth_threshold": 0.99
+  },
+  {
+   "decisive": 1799,
+   "eligible": 9350,
+   "events_per_arm_median": 3,
+   "events_per_arm_p10": 0,
+   "events_per_arm_p90": 8,
+   "false_winner_judge_no_clear": {
+    "ci95": [
+     0.06961407202571442,
+     0.08152628810554037
+    ],
+    "k": 569,
+    "n": 7551,
+    "rate": 0.07535425771421003
+   },
+   "false_winner_naive_no_clear": {
+    "ci95": [
+     0.9994915235691398,
+     0.9999999999999999
+    ],
+    "k": 7551,
+    "n": 7551,
+    "rate": 1.0
+   },
+   "judge_correct_per_100_decisive": 17.009449694274597,
+   "judge_decision_rate_all": {
+    "ci95": [
+     0.08867637901081807,
+     0.10053374034091944
+    ],
+    "k": 883,
+    "n": 9350,
+    "rate": 0.09443850267379679
+   },
+   "judge_decision_rate_decisive": {
+    "ci95": [
+     0.15769987888740075,
+     0.1927699063115735
+    ],
+    "k": 314,
+    "n": 1799,
+    "rate": 0.1745414118954975
+   },
+   "judge_t": 0.95,
+   "judge_wrong_when_speaks": {
+    "ci95": [
+     0.012965301956033494,
+     0.04946034539127312
+    ],
+    "k": 8,
+    "n": 314,
+    "rate": 0.025477707006369428
+   },
+   "n": 300,
+   "naive_tie_rate": {
+    "ci95": [
+     0.15984473857661222,
+     0.17497400649281167
+    ],
+    "k": 1564,
+    "n": 9350,
+    "rate": 0.16727272727272727
+   },
+   "naive_wrong_pick": {
+    "ci95": [
+     0.22689422944163049,
+     0.26668298139241187
+    ],
+    "k": 443,
+    "n": 1799,
+    "rate": 0.2462479155086159
+   },
+   "no_clear_truth": 7551,
+   "pair_seed": 22,
+   "pairs_total": 9588,
+   "remainder_clicks_decisive": {
+    "median": 38,
+    "p10": 12,
+    "p90": 90
+   },
+   "remainder_clicks_no_clear": {
+    "median": 29,
+    "p10": 11,
+    "p90": 72
+   },
+   "truth_threshold": 0.99
+  },
+  {
+   "decisive": 1338,
+   "eligible": 7961,
+   "events_per_arm_median": 10,
+   "events_per_arm_p10": 3,
+   "events_per_arm_p90": 24,
+   "false_winner_judge_no_clear": {
+    "ci95": [
+     0.1413897945711371,
+     0.15857836841769773
+    ],
+    "k": 992,
+    "n": 6623,
+    "rate": 0.1497810659821833
+   },
+   "false_winner_naive_no_clear": {
+    "ci95": [
+     0.9994203182851792,
+     0.9999999999999999
+    ],
+    "k": 6623,
+    "n": 6623,
+    "rate": 1.0
+   },
+   "judge_correct_per_100_decisive": 42.9745889387145,
+   "judge_decision_rate_all": {
+    "ci95": [
+     0.18911176366714086,
+     0.2066075328331273
+    ],
+    "k": 1574,
+    "n": 7961,
+    "rate": 0.19771385504333627
+   },
+   "judge_decision_rate_decisive": {
+    "ci95": [
+     0.40863756187240274,
+     0.4616898908559369
+    ],
+    "k": 582,
+    "n": 1338,
+    "rate": 0.4349775784753363
+   },
+   "judge_t": 0.95,
+   "judge_wrong_when_speaks": {
+    "ci95": [
+     0.005838072248219625,
+     0.024616342597409767
+    ],
+    "k": 7,
+    "n": 582,
+    "rate": 0.012027491408934709
+   },
+   "n": 1000,
+   "naive_tie_rate": {
+    "ci95": [
+     0.07037682029610377,
+     0.08202313205654736
+    ],
+    "k": 605,
+    "n": 7961,
+    "rate": 0.07599547795503077
+   },
+   "naive_wrong_pick": {
+    "ci95": [
+     0.11658585478032263,
+     0.15307451116090126
+    ],
+    "k": 179,
+    "n": 1338,
+    "rate": 0.13378176382660686
+   },
+   "no_clear_truth": 6623,
+   "pair_seed": 22,
+   "pairs_total": 9588,
+   "remainder_clicks_decisive": {
+    "median": 32,
+    "p10": 10,
+    "p90": 76
+   },
+   "remainder_clicks_no_clear": {
+    "median": 24,
+    "p10": 9,
+    "p90": 60
+   },
+   "truth_threshold": 0.99
+  },
+  {
+   "decisive": 1884,
+   "eligible": 9391,
+   "events_per_arm_median": 1,
+   "events_per_arm_p10": 0,
+   "events_per_arm_p90": 3,
+   "false_winner_judge_no_clear": {
+    "ci95": [
+     0.017544303132708407,
+     0.02397454139761637
+    ],
+    "k": 154,
+    "n": 7507,
+    "rate": 0.02051418675902491
+   },
+   "false_winner_naive_no_clear": {
+    "ci95": [
+     0.999488544813287,
+     1.0
+    ],
+    "k": 7507,
+    "n": 7507,
+    "rate": 1.0
+   },
+   "judge_correct_per_100_decisive": 3.0785562632696393,
+   "judge_decision_rate_all": {
+    "ci95": [
+     0.019859526052324012,
+     0.025893397049653568
+    ],
+    "k": 213,
+    "n": 9391,
+    "rate": 0.02268129059738047
+   },
+   "judge_decision_rate_decisive": {
+    "ci95": [
+     0.024355643429111732,
+     0.04018444718676374
+    ],
+    "k": 59,
+    "n": 1884,
+    "rate": 0.03131634819532909
+   },
+   "judge_t": 0.97,
+   "judge_wrong_when_speaks": {
+    "ci95": [
+     0.0029982339183556445,
+     0.08995725964142297
+    ],
+    "k": 1,
+    "n": 59,
+    "rate": 0.01694915254237288
+   },
+   "n": 100,
+   "naive_tie_rate": {
+    "ci95": [
+     0.316543096061988,
+     0.33549999435857686
+    ],
+    "k": 3061,
+    "n": 9391,
+    "rate": 0.32595037802150995
+   },
+   "naive_wrong_pick": {
+    "ci95": [
+     0.31344765608641373,
+     0.3560161131912229
+    ],
+    "k": 630,
+    "n": 1884,
+    "rate": 0.3343949044585987
+   },
+   "no_clear_truth": 7507,
+   "pair_seed": 22,
+   "pairs_total": 9588,
+   "remainder_clicks_decisive": {
+    "median": 39,
+    "p10": 12,
+    "p90": 95
+   },
+   "remainder_clicks_no_clear": {
+    "median": 31,
+    "p10": 12,
+    "p90": 76
+   },
+   "truth_threshold": 0.99
+  },
+  {
+   "decisive": 1799,
+   "eligible": 9350,
+   "events_per_arm_median": 3,
+   "events_per_arm_p10": 0,
+   "events_per_arm_p90": 8,
+   "false_winner_judge_no_clear": {
+    "ci95": [
+     0.036556374480496666,
+     0.04548922001665786
+    ],
+    "k": 308,
+    "n": 7551,
+    "rate": 0.040789299430539
+   },
+   "false_winner_naive_no_clear": {
+    "ci95": [
+     0.9994915235691398,
+     0.9999999999999999
+    ],
+    "k": 7551,
+    "n": 7551,
+    "rate": 1.0
+   },
+   "judge_correct_per_100_decisive": 10.783768760422458,
+   "judge_decision_rate_all": {
+    "ci95": [
+     0.049404186845025996,
+     0.058555891724448916
+    ],
+    "k": 503,
+    "n": 9350,
+    "rate": 0.053796791443850266
+   },
+   "judge_decision_rate_decisive": {
+    "ci95": [
+     0.09485354992179738,
+     0.1236024085285483
+    ],
+    "k": 195,
+    "n": 1799,
+    "rate": 0.10839355197331851
+   },
+   "judge_t": 0.97,
+   "judge_wrong_when_speaks": {
+    "ci95": [
+     0.0009058284432263645,
+     0.028471640698969368
+    ],
+    "k": 1,
+    "n": 195,
+    "rate": 0.005128205128205128
+   },
+   "n": 300,
+   "naive_tie_rate": {
+    "ci95": [
+     0.15984473857661222,
+     0.17497400649281167
+    ],
+    "k": 1564,
+    "n": 9350,
+    "rate": 0.16727272727272727
+   },
+   "naive_wrong_pick": {
+    "ci95": [
+     0.22689422944163049,
+     0.26668298139241187
+    ],
+    "k": 443,
+    "n": 1799,
+    "rate": 0.2462479155086159
+   },
+   "no_clear_truth": 7551,
+   "pair_seed": 22,
+   "pairs_total": 9588,
+   "remainder_clicks_decisive": {
+    "median": 38,
+    "p10": 12,
+    "p90": 90
+   },
+   "remainder_clicks_no_clear": {
+    "median": 29,
+    "p10": 11,
+    "p90": 72
+   },
+   "truth_threshold": 0.99
+  },
+  {
+   "decisive": 1338,
+   "eligible": 7961,
+   "events_per_arm_median": 10,
+   "events_per_arm_p10": 3,
+   "events_per_arm_p90": 24,
+   "false_winner_judge_no_clear": {
+    "ci95": [
+     0.09281530446883593,
+     0.1072560971271575
+    ],
+    "k": 661,
+    "n": 6623,
+    "rate": 0.09980371432885399
+   },
+   "false_winner_naive_no_clear": {
+    "ci95": [
+     0.9994203182851792,
+     0.9999999999999999
+    ],
+    "k": 6623,
+    "n": 6623,
+    "rate": 1.0
+   },
+   "judge_correct_per_100_decisive": 36.62182361733931,
+   "judge_decision_rate_all": {
+    "ci95": [
+     0.1375171198059818,
+     0.1529897874292177
+    ],
+    "k": 1155,
+    "n": 7961,
+    "rate": 0.14508227609596785
+   },
+   "judge_decision_rate_decisive": {
+    "ci95": [
+     0.3437583142498372,
+     0.3954061021577427
+    ],
+    "k": 494,
+    "n": 1338,
+    "rate": 0.3692077727952167
+   },
+   "judge_t": 0.97,
+   "judge_wrong_when_speaks": {
+    "ci95": [
+     0.0031532056851068992,
+     0.020632396359256032
+    ],
+    "k": 4,
+    "n": 494,
+    "rate": 0.008097165991902834
+   },
+   "n": 1000,
+   "naive_tie_rate": {
+    "ci95": [
+     0.07037682029610377,
+     0.08202313205654736
+    ],
+    "k": 605,
+    "n": 7961,
+    "rate": 0.07599547795503077
+   },
+   "naive_wrong_pick": {
+    "ci95": [
+     0.11658585478032263,
+     0.15307451116090126
+    ],
+    "k": 179,
+    "n": 1338,
+    "rate": 0.13378176382660686
+   },
+   "no_clear_truth": 6623,
+   "pair_seed": 22,
+   "pairs_total": 9588,
+   "remainder_clicks_decisive": {
+    "median": 32,
+    "p10": 10,
+    "p90": 76
+   },
+   "remainder_clicks_no_clear": {
+    "median": 24,
+    "p10": 9,
+    "p90": 60
+   },
+   "truth_threshold": 0.99
+  },
+  {
+   "decisive": 3330,
+   "eligible": 9391,
+   "events_per_arm_median": 1,
+   "events_per_arm_p10": 0,
+   "events_per_arm_p90": 3,
+   "false_winner_judge_no_clear": {
+    "ci95": [
+     0.019759740129081528,
+     0.027371163582336495
+    ],
+    "k": 141,
+    "n": 6061,
+    "rate": 0.023263487873288236
+   },
+   "false_winner_naive_no_clear": {
+    "ci95": [
+     0.9993666019389335,
+     1.0
+    ],
+    "k": 6061,
+    "n": 6061,
+    "rate": 1.0
+   },
+   "judge_correct_per_100_decisive": 3.003003003003003,
+   "judge_decision_rate_all": {
+    "ci95": [
+     0.02315360563767161,
+     0.029624449318769938
+    ],
+    "k": 246,
+    "n": 9391,
+    "rate": 0.026195293365988713
+   },
+   "judge_decision_rate_decisive": {
+    "ci95": [
+     0.02611495975954601,
+     0.03802770013056705
+    ],
+    "k": 105,
+    "n": 3330,
+    "rate": 0.03153153153153153
+   },
+   "judge_t": 0.95,
+   "judge_wrong_when_speaks": {
+    "ci95": [
+     0.020509165674361972,
+     0.10666166583292791
+    ],
+    "k": 5,
+    "n": 105,
+    "rate": 0.047619047619047616
+   },
+   "n": 100,
+   "naive_tie_rate": {
+    "ci95": [
+     0.316543096061988,
+     0.33549999435857686
+    ],
+    "k": 3061,
+    "n": 9391,
+    "rate": 0.32595037802150995
+   },
+   "naive_wrong_pick": {
+    "ci95": [
+     0.35135312400767943,
+     0.38408720484587183
+    ],
+    "k": 1224,
+    "n": 3330,
+    "rate": 0.3675675675675676
+   },
+   "no_clear_truth": 6061,
+   "pair_seed": 22,
+   "pairs_total": 9588,
+   "remainder_clicks_decisive": {
+    "median": 37,
+    "p10": 12,
+    "p90": 90
+   },
+   "remainder_clicks_no_clear": {
+    "median": 30,
+    "p10": 11,
+    "p90": 75
+   },
+   "truth_threshold": 0.95
+  },
+  {
+   "decisive": 3254,
+   "eligible": 9350,
+   "events_per_arm_median": 3,
+   "events_per_arm_p10": 0,
+   "events_per_arm_p90": 8,
+   "false_winner_judge_no_clear": {
+    "ci95": [
+     0.06673396559479136,
+     0.07980122959920041
+    ],
+    "k": 445,
+    "n": 6096,
+    "rate": 0.072998687664042
+   },
+   "false_winner_naive_no_clear": {
+    "ci95": [
+     0.9993702362845612,
+     0.9999999999999999
+    ],
+    "k": 6096,
+    "n": 6096,
+    "rate": 1.0
+   },
+   "judge_correct_per_100_decisive": 12.784265519360787,
+   "judge_decision_rate_all": {
+    "ci95": [
+     0.08867637901081807,
+     0.10053374034091944
+    ],
+    "k": 883,
+    "n": 9350,
+    "rate": 0.09443850267379679
+   },
+   "judge_decision_rate_decisive": {
+    "ci95": [
+     0.12330673590882882,
+     0.14676210259726222
+    ],
+    "k": 438,
+    "n": 3254,
+    "rate": 0.13460356484326982
+   },
+   "judge_t": 0.95,
+   "judge_wrong_when_speaks": {
+    "ci95": [
+     0.03340102391379279,
+     0.074876408784321
+    ],
+    "k": 22,
+    "n": 438,
+    "rate": 0.0502283105022831
+   },
+   "n": 300,
+   "naive_tie_rate": {
+    "ci95": [
+     0.15984473857661222,
+     0.17497400649281167
+    ],
+    "k": 1564,
+    "n": 9350,
+    "rate": 0.16727272727272727
+   },
+   "naive_wrong_pick": {
+    "ci95": [
+     0.2799033435710451,
+     0.3112369814458234
+    ],
+    "k": 961,
+    "n": 3254,
+    "rate": 0.2953288260602336
+   },
+   "no_clear_truth": 6096,
+   "pair_seed": 22,
+   "pairs_total": 9588,
+   "remainder_clicks_decisive": {
+    "median": 34,
+    "p10": 11,
+    "p90": 86
+   },
+   "remainder_clicks_no_clear": {
+    "median": 28,
+    "p10": 11,
+    "p90": 71
+   },
+   "truth_threshold": 0.95
+  },
+  {
+   "decisive": 2544,
+   "eligible": 7961,
+   "events_per_arm_median": 10,
+   "events_per_arm_p10": 3,
+   "events_per_arm_p90": 24,
+   "false_winner_judge_no_clear": {
+    "ci95": [
+     0.12538841705178067,
+     0.14354426985580654
+    ],
+    "k": 727,
+    "n": 5417,
+    "rate": 0.1342071257153406
+   },
+   "false_winner_naive_no_clear": {
+    "ci95": [
+     0.9992913537778451,
+     0.9999999999999999
+    ],
+    "k": 5417,
+    "n": 5417,
+    "rate": 1.0
+   },
+   "judge_correct_per_100_decisive": 32.31132075471698,
+   "judge_decision_rate_all": {
+    "ci95": [
+     0.18911176366714086,
+     0.2066075328331273
+    ],
+    "k": 1574,
+    "n": 7961,
+    "rate": 0.19771385504333627
+   },
+   "judge_decision_rate_decisive": {
+    "ci95": [
+     0.314891396990655,
+     0.3514928683814004
+    ],
+    "k": 847,
+    "n": 2544,
+    "rate": 0.33294025157232704
+   },
+   "judge_t": 0.95,
+   "judge_wrong_when_speaks": {
+    "ci95": [
+     0.020071193405783908,
+     0.04320905494426816
+    ],
+    "k": 25,
+    "n": 847,
+    "rate": 0.0295159386068477
+   },
+   "n": 1000,
+   "naive_tie_rate": {
+    "ci95": [
+     0.07037682029610377,
+     0.08202313205654736
+    ],
+    "k": 605,
+    "n": 7961,
+    "rate": 0.07599547795503077
+   },
+   "naive_wrong_pick": {
+    "ci95": [
+     0.1686265172768556,
+     0.19868105422873647
+    ],
+    "k": 466,
+    "n": 2544,
+    "rate": 0.1831761006289308
+   },
+   "no_clear_truth": 5417,
+   "pair_seed": 22,
+   "pairs_total": 9588,
+   "remainder_clicks_decisive": {
+    "median": 28,
+    "p10": 9,
+    "p90": 71
+   },
+   "remainder_clicks_no_clear": {
+    "median": 24,
+    "p10": 9,
+    "p90": 59
+   },
+   "truth_threshold": 0.95
+  },
+  {
+   "decisive": 3330,
+   "eligible": 9391,
+   "events_per_arm_median": 1,
+   "events_per_arm_p10": 0,
+   "events_per_arm_p90": 3,
+   "false_winner_judge_no_clear": {
+    "ci95": [
+     0.017790695373701117,
+     0.02505320427066324
+    ],
+    "k": 128,
+    "n": 6061,
+    "rate": 0.0211186272892262
+   },
+   "false_winner_naive_no_clear": {
+    "ci95": [
+     0.9993666019389335,
+     1.0
+    ],
+    "k": 6061,
+    "n": 6061,
+    "rate": 1.0
+   },
+   "judge_correct_per_100_decisive": 2.4324324324324325,
+   "judge_decision_rate_all": {
+    "ci95": [
+     0.019859526052324012,
+     0.025893397049653568
+    ],
+    "k": 213,
+    "n": 9391,
+    "rate": 0.02268129059738047
+   },
+   "judge_decision_rate_decisive": {
+    "ci95": [
+     0.020690772934343717,
+     0.03145371592871951
+    ],
+    "k": 85,
+    "n": 3330,
+    "rate": 0.025525525525525526
+   },
+   "judge_t": 0.97,
+   "judge_wrong_when_speaks": {
+    "ci95": [
+     0.018450260833070706,
+     0.1148372715631877
+    ],
+    "k": 4,
+    "n": 85,
+    "rate": 0.047058823529411764
+   },
+   "n": 100,
+   "naive_tie_rate": {
+    "ci95": [
+     0.316543096061988,
+     0.33549999435857686
+    ],
+    "k": 3061,
+    "n": 9391,
+    "rate": 0.32595037802150995
+   },
+   "naive_wrong_pick": {
+    "ci95": [
+     0.35135312400767943,
+     0.38408720484587183
+    ],
+    "k": 1224,
+    "n": 3330,
+    "rate": 0.3675675675675676
+   },
+   "no_clear_truth": 6061,
+   "pair_seed": 22,
+   "pairs_total": 9588,
+   "remainder_clicks_decisive": {
+    "median": 37,
+    "p10": 12,
+    "p90": 90
+   },
+   "remainder_clicks_no_clear": {
+    "median": 30,
+    "p10": 11,
+    "p90": 75
+   },
+   "truth_threshold": 0.95
+  },
+  {
+   "decisive": 3254,
+   "eligible": 9350,
+   "events_per_arm_median": 3,
+   "events_per_arm_p10": 0,
+   "events_per_arm_p90": 8,
+   "false_winner_judge_no_clear": {
+    "ci95": [
+     0.035079681744950186,
+     0.04489640650489268
+    ],
+    "k": 242,
+    "n": 6096,
+    "rate": 0.039698162729658794
+   },
+   "false_winner_naive_no_clear": {
+    "ci95": [
+     0.9993702362845612,
+     0.9999999999999999
+    ],
+    "k": 6096,
+    "n": 6096,
+    "rate": 1.0
+   },
+   "judge_correct_per_100_decisive": 7.836508912108174,
+   "judge_decision_rate_all": {
+    "ci95": [
+     0.049404186845025996,
+     0.058555891724448916
+    ],
+    "k": 503,
+    "n": 9350,
+    "rate": 0.053796791443850266
+   },
+   "judge_decision_rate_decisive": {
+    "ci95": [
+     0.07136390122595306,
+     0.09004403266750395
+    ],
+    "k": 261,
+    "n": 3254,
+    "rate": 0.08020897357098955
+   },
+   "judge_t": 0.97,
+   "judge_wrong_when_speaks": {
+    "ci95": [
+     0.010577440893204004,
+     0.04923743435795251
+    ],
+    "k": 6,
+    "n": 261,
+    "rate": 0.022988505747126436
+   },
+   "n": 300,
+   "naive_tie_rate": {
+    "ci95": [
+     0.15984473857661222,
+     0.17497400649281167
+    ],
+    "k": 1564,
+    "n": 9350,
+    "rate": 0.16727272727272727
+   },
+   "naive_wrong_pick": {
+    "ci95": [
+     0.2799033435710451,
+     0.3112369814458234
+    ],
+    "k": 961,
+    "n": 3254,
+    "rate": 0.2953288260602336
+   },
+   "no_clear_truth": 6096,
+   "pair_seed": 22,
+   "pairs_total": 9588,
+   "remainder_clicks_decisive": {
+    "median": 34,
+    "p10": 11,
+    "p90": 86
+   },
+   "remainder_clicks_no_clear": {
+    "median": 28,
+    "p10": 11,
+    "p90": 71
+   },
+   "truth_threshold": 0.95
+  },
+  {
+   "decisive": 2544,
+   "eligible": 7961,
+   "events_per_arm_median": 10,
+   "events_per_arm_p10": 3,
+   "events_per_arm_p90": 24,
+   "false_winner_judge_no_clear": {
+    "ci95": [
+     0.08062146245965995,
+     0.09570567532544652
+    ],
+    "k": 476,
+    "n": 5417,
+    "rate": 0.08787151559904006
+   },
+   "false_winner_naive_no_clear": {
+    "ci95": [
+     0.9992913537778451,
+     0.9999999999999999
+    ],
+    "k": 5417,
+    "n": 5417,
+    "rate": 1.0
+   },
+   "judge_correct_per_100_decisive": 26.06132075471698,
+   "judge_decision_rate_all": {
+    "ci95": [
+     0.1375171198059818,
+     0.1529897874292177
+    ],
+    "k": 1155,
+    "n": 7961,
+    "rate": 0.14508227609596785
+   },
+   "judge_decision_rate_decisive": {
+    "ci95": [
+     0.2500744850817165,
+     0.28443344283741023
+    ],
+    "k": 679,
+    "n": 2544,
+    "rate": 0.26690251572327045
+   },
+   "judge_t": 0.97,
+   "judge_wrong_when_speaks": {
+    "ci95": [
+     0.014555702737379776,
+     0.03793299483320177
+    ],
+    "k": 16,
+    "n": 679,
+    "rate": 0.023564064801178203
+   },
+   "n": 1000,
+   "naive_tie_rate": {
+    "ci95": [
+     0.07037682029610377,
+     0.08202313205654736
+    ],
+    "k": 605,
+    "n": 7961,
+    "rate": 0.07599547795503077
+   },
+   "naive_wrong_pick": {
+    "ci95": [
+     0.1686265172768556,
+     0.19868105422873647
+    ],
+    "k": 466,
+    "n": 2544,
+    "rate": 0.1831761006289308
+   },
+   "no_clear_truth": 5417,
+   "pair_seed": 22,
+   "pairs_total": 9588,
+   "remainder_clicks_decisive": {
+    "median": 28,
+    "p10": 9,
+    "p90": 71
+   },
+   "remainder_clicks_no_clear": {
+    "median": 24,
+    "p10": 9,
+    "p90": 59
+   },
+   "truth_threshold": 0.95
+  },
+  {
+   "decisive": 1982,
+   "eligible": 9394,
+   "events_per_arm_median": 1,
+   "events_per_arm_p10": 0,
+   "events_per_arm_p90": 3,
+   "false_winner_judge_no_clear": {
+    "ci95": [
+     0.01989194868592936,
+     0.026743549219616698
+    ],
+    "k": 171,
+    "n": 7412,
+    "rate": 0.023070696168375607
+   },
+   "false_winner_naive_no_clear": {
+    "ci95": [
+     0.9994819928605504,
+     0.9999999999999999
+    ],
+    "k": 7412,
+    "n": 7412,
+    "rate": 1.0
+   },
+   "judge_correct_per_100_decisive": 3.7840565085771947,
+   "judge_decision_rate_all": {
+    "ci95": [
+     0.024247422054856364,
+     0.030854748064714516
+    ],
+    "k": 257,
+    "n": 9394,
+    "rate": 0.02735788801362572
+   },
+   "judge_decision_rate_decisive": {
+    "ci95": [
+     0.035269691399329055,
+     0.053277890301940696
+    ],
+    "k": 86,
+    "n": 1982,
+    "rate": 0.04339051463168517
+   },
+   "judge_t": 0.95,
+   "judge_wrong_when_speaks": {
+    "ci95": [
+     0.07294621791742709,
+     0.21468778936498575
+    ],
+    "k": 11,
+    "n": 86,
+    "rate": 0.12790697674418605
+   },
+   "n": 100,
+   "naive_tie_rate": {
+    "ci95": [
+     0.3148572589747828,
+     0.33378546239175133
+    ],
+    "k": 3046,
+    "n": 9394,
+    "rate": 0.3242495209708324
+   },
+   "naive_wrong_pick": {
+    "ci95": [
+     0.32151660299480583,
+     0.36325178714055056
+    ],
+    "k": 678,
+    "n": 1982,
+    "rate": 0.3420787083753784
+   },
+   "no_clear_truth": 7412,
+   "pair_seed": 33,
+   "pairs_total": 9588,
+   "remainder_clicks_decisive": {
+    "median": 39,
+    "p10": 13,
+    "p90": 94
+   },
+   "remainder_clicks_no_clear": {
+    "median": 31,
+    "p10": 11,
+    "p90": 77
+   },
+   "truth_threshold": 0.99
+  },
+  {
+   "decisive": 1850,
+   "eligible": 9352,
+   "events_per_arm_median": 3,
+   "events_per_arm_p10": 0,
+   "events_per_arm_p90": 8,
+   "false_winner_judge_no_clear": {
+    "ci95": [
+     0.06878635504810376,
+     0.08067609562787362
+    ],
+    "k": 559,
+    "n": 7502,
+    "rate": 0.07451346307651292
+   },
+   "false_winner_naive_no_clear": {
+    "ci95": [
+     0.999488204108524,
+     1.0
+    ],
+    "k": 7502,
+    "n": 7502,
+    "rate": 1.0
+   },
+   "judge_correct_per_100_decisive": 17.783783783783782,
+   "judge_decision_rate_all": {
+    "ci95": [
+     0.09031976565865696,
+     0.10227022923933446
+    ],
+    "k": 899,
+    "n": 9352,
+    "rate": 0.09612917023096663
+   },
+   "judge_decision_rate_decisive": {
+    "ci95": [
+     0.16679622585114684,
+     0.20208184382786132
+    ],
+    "k": 340,
+    "n": 1850,
+    "rate": 0.1837837837837838
+   },
+   "judge_t": 0.95,
+   "judge_wrong_when_speaks": {
+    "ci95": [
+     0.01815965720413458,
+     0.056995499795620616
+    ],
+    "k": 11,
+    "n": 340,
+    "rate": 0.03235294117647059
+   },
+   "n": 300,
+   "naive_tie_rate": {
+    "ci95": [
+     0.15802634660137357,
+     0.1730867309829037
+    ],
+    "k": 1547,
+    "n": 9352,
+    "rate": 0.16541916167664672
+   },
+   "naive_wrong_pick": {
+    "ci95": [
+     0.20066880660763015,
+     0.23833392199593262
+    ],
+    "k": 405,
+    "n": 1850,
+    "rate": 0.21891891891891893
+   },
+   "no_clear_truth": 7502,
+   "pair_seed": 33,
+   "pairs_total": 9588,
+   "remainder_clicks_decisive": {
+    "median": 37,
+    "p10": 12,
+    "p90": 89
+   },
+   "remainder_clicks_no_clear": {
+    "median": 29,
+    "p10": 11,
+    "p90": 73
+   },
+   "truth_threshold": 0.99
+  },
+  {
+   "decisive": 1402,
+   "eligible": 7961,
+   "events_per_arm_median": 10,
+   "events_per_arm_p10": 3,
+   "events_per_arm_p90": 24,
+   "false_winner_judge_no_clear": {
+    "ci95": [
+     0.14828318826500544,
+     0.16588583010271782
+    ],
+    "k": 1029,
+    "n": 6559,
+    "rate": 0.1568836712913554
+   },
+   "false_winner_naive_no_clear": {
+    "ci95": [
+     0.9994146653024003,
+     1.0
+    ],
+    "k": 6559,
+    "n": 6559,
+    "rate": 1.0
+   },
+   "judge_correct_per_100_decisive": 39.72895863052782,
+   "judge_decision_rate_all": {
+    "ci95": [
+     0.1919516883609268,
+     0.20954298988897518
+    ],
+    "k": 1597,
+    "n": 7961,
+    "rate": 0.20060293932922998
+   },
+   "judge_decision_rate_decisive": {
+    "ci95": [
+     0.3797315114286397,
+     0.43105796392006923
+    ],
+    "k": 568,
+    "n": 1402,
+    "rate": 0.4051355206847361
+   },
+   "judge_t": 0.95,
+   "judge_wrong_when_speaks": {
+    "ci95": [
+     0.01084753957976954,
+     0.034342361260905487
+    ],
+    "k": 11,
+    "n": 568,
+    "rate": 0.01936619718309859
+   },
+   "n": 1000,
+   "naive_tie_rate": {
+    "ci95": [
+     0.06965004846571457,
+     0.08124328256094515
+    ],
+    "k": 599,
+    "n": 7961,
+    "rate": 0.07524180379349328
+   },
+   "naive_wrong_pick": {
+    "ci95": [
+     0.11054764436118247,
+     0.14541397674689838
+    ],
+    "k": 178,
+    "n": 1402,
+    "rate": 0.12696148359486448
+   },
+   "no_clear_truth": 6559,
+   "pair_seed": 33,
+   "pairs_total": 9588,
+   "remainder_clicks_decisive": {
+    "median": 32,
+    "p10": 9,
+    "p90": 78
+   },
+   "remainder_clicks_no_clear": {
+    "median": 24,
+    "p10": 9,
+    "p90": 61
+   },
+   "truth_threshold": 0.99
+  },
+  {
+   "decisive": 1982,
+   "eligible": 9394,
+   "events_per_arm_median": 1,
+   "events_per_arm_p10": 0,
+   "events_per_arm_p90": 3,
+   "false_winner_judge_no_clear": {
+    "ci95": [
+     0.018018687966206752,
+     0.024571416012488724
+    ],
+    "k": 156,
+    "n": 7412,
+    "rate": 0.021046950890447922
+   },
+   "false_winner_naive_no_clear": {
+    "ci95": [
+     0.9994819928605504,
+     0.9999999999999999
+    ],
+    "k": 7412,
+    "n": 7412,
+    "rate": 1.0
+   },
+   "judge_correct_per_100_decisive": 3.229061553985873,
+   "judge_decision_rate_all": {
+    "ci95": [
+     0.02154747735228563,
+     0.027808692450444806
+    ],
+    "k": 230,
+    "n": 9394,
+    "rate": 0.02448371300830317
+   },
+   "judge_decision_rate_decisive": {
+    "ci95": [
+     0.02984482438604645,
+     0.04661720038750533
+    ],
+    "k": 74,
+    "n": 1982,
+    "rate": 0.03733602421796166
+   },
+   "judge_t": 0.97,
+   "judge_wrong_when_speaks": {
+    "ci95": [
+     0.07509048592618377,
+     0.23119178552523312
+    ],
+    "k": 10,
+    "n": 74,
+    "rate": 0.13513513513513514
+   },
+   "n": 100,
+   "naive_tie_rate": {
+    "ci95": [
+     0.3148572589747828,
+     0.33378546239175133
+    ],
+    "k": 3046,
+    "n": 9394,
+    "rate": 0.3242495209708324
+   },
+   "naive_wrong_pick": {
+    "ci95": [
+     0.32151660299480583,
+     0.36325178714055056
+    ],
+    "k": 678,
+    "n": 1982,
+    "rate": 0.3420787083753784
+   },
+   "no_clear_truth": 7412,
+   "pair_seed": 33,
+   "pairs_total": 9588,
+   "remainder_clicks_decisive": {
+    "median": 39,
+    "p10": 13,
+    "p90": 94
+   },
+   "remainder_clicks_no_clear": {
+    "median": 31,
+    "p10": 11,
+    "p90": 77
+   },
+   "truth_threshold": 0.99
+  },
+  {
+   "decisive": 1850,
+   "eligible": 9352,
+   "events_per_arm_median": 3,
+   "events_per_arm_p10": 0,
+   "events_per_arm_p90": 8,
+   "false_winner_judge_no_clear": {
+    "ci95": [
+     0.03692191992162295,
+     0.04592574775591909
+    ],
+    "k": 309,
+    "n": 7502,
+    "rate": 0.04118901626233005
+   },
+   "false_winner_naive_no_clear": {
+    "ci95": [
+     0.999488204108524,
+     1.0
+    ],
+    "k": 7502,
+    "n": 7502,
+    "rate": 1.0
+   },
+   "judge_correct_per_100_decisive": 12.216216216216216,
+   "judge_decision_rate_all": {
+    "ci95": [
+     0.053090518801380576,
+     0.06254220793756317
+    ],
+    "k": 539,
+    "n": 9352,
+    "rate": 0.05763473053892216
+   },
+   "judge_decision_rate_decisive": {
+    "ci95": [
+     0.11006291687411528,
+     0.14014265308641577
+    ],
+    "k": 230,
+    "n": 1850,
+    "rate": 0.12432432432432433
+   },
+   "judge_t": 0.97,
+   "judge_wrong_when_speaks": {
+    "ci95": [
+     0.00678339620168503,
+     0.0438554378203605
+    ],
+    "k": 4,
+    "n": 230,
+    "rate": 0.017391304347826087
+   },
+   "n": 300,
+   "naive_tie_rate": {
+    "ci95": [
+     0.15802634660137357,
+     0.1730867309829037
+    ],
+    "k": 1547,
+    "n": 9352,
+    "rate": 0.16541916167664672
+   },
+   "naive_wrong_pick": {
+    "ci95": [
+     0.20066880660763015,
+     0.23833392199593262
+    ],
+    "k": 405,
+    "n": 1850,
+    "rate": 0.21891891891891893
+   },
+   "no_clear_truth": 7502,
+   "pair_seed": 33,
+   "pairs_total": 9588,
+   "remainder_clicks_decisive": {
+    "median": 37,
+    "p10": 12,
+    "p90": 89
+   },
+   "remainder_clicks_no_clear": {
+    "median": 29,
+    "p10": 11,
+    "p90": 73
+   },
+   "truth_threshold": 0.99
+  },
+  {
+   "decisive": 1402,
+   "eligible": 7961,
+   "events_per_arm_median": 10,
+   "events_per_arm_p10": 3,
+   "events_per_arm_p90": 24,
+   "false_winner_judge_no_clear": {
+    "ci95": [
+     0.10302582364722386,
+     0.11819564999806241
+    ],
+    "k": 724,
+    "n": 6559,
+    "rate": 0.11038268028662906
+   },
+   "false_winner_naive_no_clear": {
+    "ci95": [
+     0.9994146653024003,
+     1.0
+    ],
+    "k": 6559,
+    "n": 6559,
+    "rate": 1.0
+   },
+   "judge_correct_per_100_decisive": 32.02567760342368,
+   "judge_decision_rate_all": {
+    "ci95": [
+     0.14046425572664822,
+     0.15606913681251705
+    ],
+    "k": 1179,
+    "n": 7961,
+    "rate": 0.14809697274211783
+   },
+   "judge_decision_rate_decisive": {
+    "ci95": [
+     0.3005367044566677,
+     0.3494949567146286
+    ],
+    "k": 455,
+    "n": 1402,
+    "rate": 0.32453637660485024
+   },
+   "judge_t": 0.97,
+   "judge_wrong_when_speaks": {
+    "ci95": [
+     0.006057271702283354,
+     0.028467635574861025
+    ],
+    "k": 6,
+    "n": 455,
+    "rate": 0.013186813186813187
+   },
+   "n": 1000,
+   "naive_tie_rate": {
+    "ci95": [
+     0.06965004846571457,
+     0.08124328256094515
+    ],
+    "k": 599,
+    "n": 7961,
+    "rate": 0.07524180379349328
+   },
+   "naive_wrong_pick": {
+    "ci95": [
+     0.11054764436118247,
+     0.14541397674689838
+    ],
+    "k": 178,
+    "n": 1402,
+    "rate": 0.12696148359486448
+   },
+   "no_clear_truth": 6559,
+   "pair_seed": 33,
+   "pairs_total": 9588,
+   "remainder_clicks_decisive": {
+    "median": 32,
+    "p10": 9,
+    "p90": 78
+   },
+   "remainder_clicks_no_clear": {
+    "median": 24,
+    "p10": 9,
+    "p90": 61
+   },
+   "truth_threshold": 0.99
+  },
+  {
+   "decisive": 3357,
+   "eligible": 9394,
+   "events_per_arm_median": 1,
+   "events_per_arm_p10": 0,
+   "events_per_arm_p90": 3,
+   "false_winner_judge_no_clear": {
+    "ci95": [
+     0.01907702143677848,
+     0.02658573278397945
+    ],
+    "k": 136,
+    "n": 6037,
+    "rate": 0.02252774556899122
+   },
+   "false_winner_naive_no_clear": {
+    "ci95": [
+     0.9993640854760251,
+     1.0
+    ],
+    "k": 6037,
+    "n": 6037,
+    "rate": 1.0
+   },
+   "judge_correct_per_100_decisive": 3.0086386654751265,
+   "judge_decision_rate_all": {
+    "ci95": [
+     0.024247422054856364,
+     0.030854748064714516
+    ],
+    "k": 257,
+    "n": 9394,
+    "rate": 0.02735788801362572
+   },
+   "judge_decision_rate_decisive": {
+    "ci95": [
+     0.030250244249012903,
+     0.042898537635794876
+    ],
+    "k": 121,
+    "n": 3357,
+    "rate": 0.03604408698242478
+   },
+   "judge_t": 0.95,
+   "judge_wrong_when_speaks": {
+    "ci95": [
+     0.10962287422309551,
+     0.2415542045681916
+    ],
+    "k": 20,
+    "n": 121,
+    "rate": 0.1652892561983471
+   },
+   "n": 100,
+   "naive_tie_rate": {
+    "ci95": [
+     0.3148572589747828,
+     0.33378546239175133
+    ],
+    "k": 3046,
+    "n": 9394,
+    "rate": 0.3242495209708324
+   },
+   "naive_wrong_pick": {
+    "ci95": [
+     0.36146651951727843,
+     0.39424941946423914
+    ],
+    "k": 1268,
+    "n": 3357,
+    "rate": 0.377718200774501
+   },
+   "no_clear_truth": 6037,
+   "pair_seed": 33,
+   "pairs_total": 9588,
+   "remainder_clicks_decisive": {
+    "median": 36,
+    "p10": 12,
+    "p90": 89
+   },
+   "remainder_clicks_no_clear": {
+    "median": 31,
+    "p10": 11,
+    "p90": 76
+   },
+   "truth_threshold": 0.95
+  },
+  {
+   "decisive": 3300,
+   "eligible": 9352,
+   "events_per_arm_median": 3,
+   "events_per_arm_p10": 0,
+   "events_per_arm_p90": 8,
+   "false_winner_judge_no_clear": {
+    "ci95": [
+     0.06263303590513535,
+     0.07538931235222225
+    ],
+    "k": 416,
+    "n": 6052,
+    "rate": 0.06873760740251157
+   },
+   "false_winner_naive_no_clear": {
+    "ci95": [
+     0.9993656606027724,
+     1.0
+    ],
+    "k": 6052,
+    "n": 6052,
+    "rate": 1.0
+   },
+   "judge_correct_per_100_decisive": 13.424242424242424,
+   "judge_decision_rate_all": {
+    "ci95": [
+     0.09031976565865696,
+     0.10227022923933446
+    ],
+    "k": 899,
+    "n": 9352,
+    "rate": 0.09612917023096663
+   },
+   "judge_decision_rate_decisive": {
+    "ci95": [
+     0.13471490688507431,
+     0.15883472947274258
+    ],
+    "k": 483,
+    "n": 3300,
+    "rate": 0.14636363636363636
+   },
+   "judge_t": 0.95,
+   "judge_wrong_when_speaks": {
+    "ci95": [
+     0.06140568100518193,
+     0.11080943605528457
+    ],
+    "k": 40,
+    "n": 483,
+    "rate": 0.08281573498964803
+   },
+   "n": 300,
+   "naive_tie_rate": {
+    "ci95": [
+     0.15802634660137357,
+     0.1730867309829037
+    ],
+    "k": 1547,
+    "n": 9352,
+    "rate": 0.16541916167664672
+   },
+   "naive_wrong_pick": {
+    "ci95": [
+     0.25691075279075115,
+     0.2872562362216191
+    ],
+    "k": 897,
+    "n": 3300,
+    "rate": 0.2718181818181818
+   },
+   "no_clear_truth": 6052,
+   "pair_seed": 33,
+   "pairs_total": 9588,
+   "remainder_clicks_decisive": {
+    "median": 34,
+    "p10": 11,
+    "p90": 85
+   },
+   "remainder_clicks_no_clear": {
+    "median": 29,
+    "p10": 10,
+    "p90": 72
+   },
+   "truth_threshold": 0.95
+  },
+  {
+   "decisive": 2640,
+   "eligible": 7961,
+   "events_per_arm_median": 10,
+   "events_per_arm_p10": 3,
+   "events_per_arm_p90": 24,
+   "false_winner_judge_no_clear": {
+    "ci95": [
+     0.134599700046302,
+     0.15345422056007751
+    ],
+    "k": 765,
+    "n": 5321,
+    "rate": 0.14376996805111822
+   },
+   "false_winner_naive_no_clear": {
+    "ci95": [
+     0.9992785778036019,
+     0.9999999999999999
+    ],
+    "k": 5321,
+    "n": 5321,
+    "rate": 1.0
+   },
+   "judge_correct_per_100_decisive": 30.53030303030303,
+   "judge_decision_rate_all": {
+    "ci95": [
+     0.1919516883609268,
+     0.20954298988897518
+    ],
+    "k": 1597,
+    "n": 7961,
+    "rate": 0.20060293932922998
+   },
+   "judge_decision_rate_decisive": {
+    "ci95": [
+     0.2977093336581149,
+     0.33313086035436845
+    ],
+    "k": 832,
+    "n": 2640,
+    "rate": 0.3151515151515151
+   },
+   "judge_t": 0.95,
+   "judge_wrong_when_speaks": {
+    "ci95": [
+     0.021413698433973068,
+     0.045394974707799525
+    ],
+    "k": 26,
+    "n": 832,
+    "rate": 0.03125
+   },
+   "n": 1000,
+   "naive_tie_rate": {
+    "ci95": [
+     0.06965004846571457,
+     0.08124328256094515
+    ],
+    "k": 599,
+    "n": 7961,
+    "rate": 0.07524180379349328
+   },
+   "naive_wrong_pick": {
+    "ci95": [
+     0.175269801522423,
+     0.2051771634288556
+    ],
+    "k": 501,
+    "n": 2640,
+    "rate": 0.18977272727272726
+   },
+   "no_clear_truth": 5321,
+   "pair_seed": 33,
+   "pairs_total": 9588,
+   "remainder_clicks_decisive": {
+    "median": 28,
+    "p10": 9,
+    "p90": 71
+   },
+   "remainder_clicks_no_clear": {
+    "median": 24,
+    "p10": 9,
+    "p90": 60
+   },
+   "truth_threshold": 0.95
+  },
+  {
+   "decisive": 3357,
+   "eligible": 9394,
+   "events_per_arm_median": 1,
+   "events_per_arm_p10": 0,
+   "events_per_arm_p90": 3,
+   "false_winner_judge_no_clear": {
+    "ci95": [
+     0.017103691478752202,
+     0.02425502659451912
+    ],
+    "k": 123,
+    "n": 6037,
+    "rate": 0.02037435812489647
+   },
+   "false_winner_naive_no_clear": {
+    "ci95": [
+     0.9993640854760251,
+     1.0
+    ],
+    "k": 6037,
+    "n": 6037,
+    "rate": 1.0
+   },
+   "judge_correct_per_100_decisive": 2.6511766458147155,
+   "judge_decision_rate_all": {
+    "ci95": [
+     0.02154747735228563,
+     0.027808692450444806
+    ],
+    "k": 230,
+    "n": 9394,
+    "rate": 0.02448371300830317
+   },
+   "judge_decision_rate_decisive": {
+    "ci95": [
+     0.026445808361060783,
+     0.03837172661934077
+    ],
+    "k": 107,
+    "n": 3357,
+    "rate": 0.03187369675305332
+   },
+   "judge_t": 0.97,
+   "judge_wrong_when_speaks": {
+    "ci95": [
+     0.10914210865185389,
+     0.250303348351241
+    ],
+    "k": 18,
+    "n": 107,
+    "rate": 0.16822429906542055
+   },
+   "n": 100,
+   "naive_tie_rate": {
+    "ci95": [
+     0.3148572589747828,
+     0.33378546239175133
+    ],
+    "k": 3046,
+    "n": 9394,
+    "rate": 0.3242495209708324
+   },
+   "naive_wrong_pick": {
+    "ci95": [
+     0.36146651951727843,
+     0.39424941946423914
+    ],
+    "k": 1268,
+    "n": 3357,
+    "rate": 0.377718200774501
+   },
+   "no_clear_truth": 6037,
+   "pair_seed": 33,
+   "pairs_total": 9588,
+   "remainder_clicks_decisive": {
+    "median": 36,
+    "p10": 12,
+    "p90": 89
+   },
+   "remainder_clicks_no_clear": {
+    "median": 31,
+    "p10": 11,
+    "p90": 76
+   },
+   "truth_threshold": 0.95
+  },
+  {
+   "decisive": 3300,
+   "eligible": 9352,
+   "events_per_arm_median": 3,
+   "events_per_arm_p10": 0,
+   "events_per_arm_p90": 8,
+   "false_winner_judge_no_clear": {
+    "ci95": [
+     0.0333173039393662,
+     0.04294649225826948
+    ],
+    "k": 229,
+    "n": 6052,
+    "rate": 0.037838730998017184
+   },
+   "false_winner_naive_no_clear": {
+    "ci95": [
+     0.9993656606027724,
+     1.0
+    ],
+    "k": 6052,
+    "n": 6052,
+    "rate": 1.0
+   },
+   "judge_correct_per_100_decisive": 8.757575757575758,
+   "judge_decision_rate_all": {
+    "ci95": [
+     0.053090518801380576,
+     0.06254220793756317
+    ],
+    "k": 539,
+    "n": 9352,
+    "rate": 0.05763473053892216
+   },
+   "judge_decision_rate_decisive": {
+    "ci95": [
+     0.08445221376147713,
+     0.10437084769479935
+    ],
+    "k": 310,
+    "n": 3300,
+    "rate": 0.09393939393939393
+   },
+   "judge_t": 0.97,
+   "judge_wrong_when_speaks": {
+    "ci95": [
+     0.04473099509858715,
+     0.10133466172365115
+    ],
+    "k": 21,
+    "n": 310,
+    "rate": 0.06774193548387097
+   },
+   "n": 300,
+   "naive_tie_rate": {
+    "ci95": [
+     0.15802634660137357,
+     0.1730867309829037
+    ],
+    "k": 1547,
+    "n": 9352,
+    "rate": 0.16541916167664672
+   },
+   "naive_wrong_pick": {
+    "ci95": [
+     0.25691075279075115,
+     0.2872562362216191
+    ],
+    "k": 897,
+    "n": 3300,
+    "rate": 0.2718181818181818
+   },
+   "no_clear_truth": 6052,
+   "pair_seed": 33,
+   "pairs_total": 9588,
+   "remainder_clicks_decisive": {
+    "median": 34,
+    "p10": 11,
+    "p90": 85
+   },
+   "remainder_clicks_no_clear": {
+    "median": 29,
+    "p10": 10,
+    "p90": 72
+   },
+   "truth_threshold": 0.95
+  },
+  {
+   "decisive": 2640,
+   "eligible": 7961,
+   "events_per_arm_median": 10,
+   "events_per_arm_p10": 3,
+   "events_per_arm_p90": 24,
+   "false_winner_judge_no_clear": {
+    "ci95": [
+     0.09057816984640876,
+     0.10658102577276093
+    ],
+    "k": 523,
+    "n": 5321,
+    "rate": 0.09828979515128736
+   },
+   "false_winner_naive_no_clear": {
+    "ci95": [
+     0.9992785778036019,
+     0.9999999999999999
+    ],
+    "k": 5321,
+    "n": 5321,
+    "rate": 1.0
+   },
+   "judge_correct_per_100_decisive": 24.204545454545453,
+   "judge_decision_rate_all": {
+    "ci95": [
+     0.14046425572664822,
+     0.15606913681251705
+    ],
+    "k": 1179,
+    "n": 7961,
+    "rate": 0.14809697274211783
+   },
+   "judge_decision_rate_decisive": {
+    "ci95": [
+     0.2323741333201103,
+     0.26532645853294096
+    ],
+    "k": 656,
+    "n": 2640,
+    "rate": 0.24848484848484848
+   },
+   "judge_t": 0.97,
+   "judge_wrong_when_speaks": {
+    "ci95": [
+     0.01624173639805298,
+     0.0411075833738912
+    ],
+    "k": 17,
+    "n": 656,
+    "rate": 0.025914634146341462
+   },
+   "n": 1000,
+   "naive_tie_rate": {
+    "ci95": [
+     0.06965004846571457,
+     0.08124328256094515
+    ],
+    "k": 599,
+    "n": 7961,
+    "rate": 0.07524180379349328
+   },
+   "naive_wrong_pick": {
+    "ci95": [
+     0.175269801522423,
+     0.2051771634288556
+    ],
+    "k": 501,
+    "n": 2640,
+    "rate": 0.18977272727272726
+   },
+   "no_clear_truth": 5321,
+   "pair_seed": 33,
+   "pairs_total": 9588,
+   "remainder_clicks_decisive": {
+    "median": 28,
+    "p10": 9,
+    "p90": 71
+   },
+   "remainder_clicks_no_clear": {
+    "median": 24,
+    "p10": 9,
+    "p90": 60
+   },
+   "truth_threshold": 0.95
+  }
+ ],
+ "seed_spread": {
+  "false_winner_judge_no_clear@100": [
+   0.02051418675902491,
+   0.021785618818497728
+  ],
+  "false_winner_judge_no_clear@1000": [
+   0.09980371432885399,
+   0.11038268028662906
+  ],
+  "false_winner_judge_no_clear@300": [
+   0.035842293906810034,
+   0.04118901626233005
+  ],
+  "judge_decision_rate_decisive@100": [
+   0.03131634819532909,
+   0.03769633507853403
+  ],
+  "judge_decision_rate_decisive@1000": [
+   0.32453637660485024,
+   0.3692077727952167
+  ],
+  "judge_decision_rate_decisive@300": [
+   0.10839355197331851,
+   0.12432432432432433
+  ],
+  "judge_wrong_when_speaks@100": [
+   0.01694915254237288,
+   0.13513513513513514
+  ],
+  "judge_wrong_when_speaks@1000": [
+   0.008097165991902834,
+   0.013186813186813187
+  ],
+  "judge_wrong_when_speaks@300": [
+   0.005128205128205128,
+   0.024390243902439025
+  ],
+  "naive_wrong_pick@100": [
+   0.3343949044585987,
+   0.34764397905759165
+  ],
+  "naive_wrong_pick@1000": [
+   0.12003000750187547,
+   0.13378176382660686
+  ],
+  "naive_wrong_pick@300": [
+   0.21891891891891893,
+   0.2462479155086159
+  ]
+ },
+ "split": "confirmatory (single frozen run)",
+ "t_cal": 0.97
+}

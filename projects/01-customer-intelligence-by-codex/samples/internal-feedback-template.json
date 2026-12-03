@@ -1,0 +1,23 @@
+{
+  "label": "SYNTHETIC INTERNAL-INPUT TEMPLATE. These are invented examples, not company/customer records. Replace with authorised anonymised material before drawing real conclusions.",
+  "items": [
+    {
+      "title": "Synthetic support note \u00b7 finding the right starting path",
+      "kind": "sample",
+      "visibility": "internal",
+      "synthetic": true,
+      "unit": "feedback_item",
+      "text": "I found several tutorials, but I did not know which one matched my experience. Once someone pointed me to a starting example, I could follow the steps.",
+      "provenance": "Invented fixture demonstrating an internal support-note import. No real person or customer."
+    },
+    {
+      "title": "Synthetic interview \u00b7 contrary account",
+      "kind": "sample",
+      "visibility": "internal",
+      "synthetic": true,
+      "unit": "feedback_item",
+      "text": "The first tutorial was straightforward for me. My difficulty came later when connecting an external service that needed authentication.",
+      "provenance": "Invented fixture demonstrating contrary internal evidence. No real person or customer."
+    }
+  ]
+}

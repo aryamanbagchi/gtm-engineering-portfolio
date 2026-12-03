@@ -1,0 +1,22 @@
+{
+  "title": "Deal F · known status",
+  "kind": "deal_outcome",
+  "text": "Opportunity F is marked won in this synthetic scenario. The buyer already had an internal technical owner. No causal reason for the win was verified.",
+  "deal_id": "deal-f",
+  "segment": "Small B2B services",
+  "published_at": "2026-10-01",
+  "visibility": "internal",
+  "synthetic": true,
+  "unit": "feedback_item",
+  "collection_group": "deal-f",
+  "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result.",
+  "role": "customer",
+  "id": "s_fa989287d916cf3254b6",
+  "collected_at": "2026-11-12T01:13:01+00:00",
+  "previous_version": null,
+  "possible_duplicate": null,
+  "text_sha256": "706569fb48143cabd2922216abd0e060b686255a53952eb9a1e58bd51e719669",
+  "at": "2026-11-12T01:13:01+00:00",
+  "seq": 18,
+  "event_type": "source"
+}

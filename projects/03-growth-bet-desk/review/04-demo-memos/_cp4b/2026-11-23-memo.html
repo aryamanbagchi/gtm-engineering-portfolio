@@ -1,0 +1,47 @@
+<!DOCTYPE html><html><head><meta charset='utf-8'><title>lemlist growth desk 2026-11-23</title><style>body{font:16px/1.5 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem;color:#1d1d1f}h1{font-size:1.5rem}h2{font-size:1.15rem;margin-top:1.6rem;border-top:1px solid #ddd;padding-top:.8rem}table{border-collapse:collapse;width:100%}td,th{border:1px solid #ddd;padding:.3rem .5rem;text-align:left;font-size:.9rem}blockquote{background:#fff8e6;border-left:4px solid #e6a700;margin:1rem 0;padding:.6rem 1rem}code{background:#f2f2f2;padding:0 .2rem;font-size:.85rem}.sim{color:#a33;font-weight:600}details{margin-top:1.5rem;background:#f7f7f7;padding:.6rem 1rem}</style></head><body><blockquote><p><strong>SIMULATED demo, simulated calendar.</strong> Produced in one sitting on 18 Nov 2026; the dates are not real weeks, outcomes are simulated and approvals are scripted. See README.md in this folder.</p></blockquote><h1>lemlist growth desk · week of 2026-11-23</h1>
+<p><strong>This week: 0 verdicts, 0 belief changes, 1 bet ready for your approval.</strong></p>
+<h2>What changed in the market</h2>
+<p>First memo: 6 active <code>P1</code> findings recorded as the starting point.</p>
+<p>Buyers call lemlist an execution layer, not a database. Bills that grow after signup push some teams toward Instantly on cost. Named human support earns praise, while AI-only help draws complaints. Beginners find setup complex despite a quick-setup promise. Instantly reviewers raise lock-in and upsell concerns. Some users report broken workflows. Drawn from 6 findings.</p>
+<h2>Last bet&#x27;s result</h2>
+<p>No checkpoint result or verdict this week.</p>
+<h2>What we believe now</h2>
+<table>
+<tr><th>Belief</th><th>Scope</th><th>Status</th><th>Changed</th></tr>
+<tr><td>Small outbound teams respond more to adaptive multichannel sequences than to database size as the lead message.</td><td>b2b_saas_2_20_reps · cold_email · 2026-12..2027-01</td><td><strong>hypothesis</strong></td><td>—</td></tr>
+<tr><td>Small outbound teams respond more to a predictable-bill message than to a database-size message.</td><td>b2b_saas_2_20_reps · cold_email · 2026-12..2027-01</td><td><strong>hypothesis</strong></td><td>—</td></tr>
+<tr><td>Offering a named human expert raises engagement from small teams compared with the current self-serve message.</td><td>b2b_saas_2_20_reps · cold_email · 2026-12..2027-01</td><td><strong>hypothesis</strong></td><td>—</td></tr>
+<tr><td>Founders respond more to a guided first campaign than to a feature list.</td><td>founders_solo · cold_email · 2026-12..2027-01</td><td><strong>hypothesis</strong></td><td>—</td></tr>
+<tr><td>Teams comparing with Instantly respond to a no-lock-in message (only once domain ownership is confirmed).</td><td>instantly_comparers · cold_email · 2026-12..2027-01</td><td><strong>hypothesis</strong></td><td>—</td></tr>
+<tr><td>Reliability worries reduce response to automation-heavy messages.</td><td>b2b_saas_2_20_reps · cold_email · 2026-12..2027-01</td><td><strong>hypothesis</strong></td><td>—</td></tr>
+</table>
+<h2>This week&#x27;s bet (needs your approval)</h2>
+<p><strong>Small outbound teams who worry about cost will reply more to a message about adding people and senders without rethinking their setup than to a lead-database message.</strong></p>
+<ul>
+<li>Evidence: <code>bill-creep-drives-instantly-switch</code> (<code>P1</code>)</li>
+<li>A (control): “Find leads for your outbound team / Building a prospect list takes time. lemlist includes a lead database, so you can find leads and start your outreach in the same tool. Want to see how it works for your team?”</li>
+<li>B (challenger): “Growing your outbound team? / Hiring another SDR shouldn&#x27;t mean rethinking your setup. The lemlist Email plan lists unlimited users and senders, so your team can grow without adding friction. Worth a quick look if you&#x27;re planning to scale outbound?”</li>
+<li>Chance this test gives an answer: 89% (<code>SIMULATED</code> estimate) · weeks needed: 3 · baseline 3.0% (<strong>ASSUMED</strong>)</li>
+<li>Locked rule: switch only if the chance B is better is at least 97%, and every guardrail passes.</li>
+<li>Approve: <code>betdesk.py --target lemlist approve --bet 2026-W48-predictable-bill --hash 1a48bff8599926aa203ebebaa13e5b66b2ab8a98955f6a2af5d18cbddd72d11c</code></li>
+</ul>
+<p><strong>Small outbound teams will book more meetings when offered a personalized demo with the lemlist team than when offered a lead-database message.</strong></p>
+<ul>
+<li>Evidence: <code>human-support-is-the-wedge</code> (<code>P1</code>)</li>
+<li>A (control): “Find leads for your outbound team / Building a prospect list takes time. lemlist includes a lead database, so you can find leads and start your outreach in the same tool. Want to see how it works for your team?”</li>
+<li>B (challenger): “Talk to a real person at lemlist / Switching outbound tools is easier when you can ask questions of an actual person. You can book a personalized demo with the lemlist team and walk through your own setup. Want me to send a link to book a time?”</li>
+<li><strong>Refused: undecidable.</strong> Chance of an answer only 32% in the time and volume available (<code>SIMULATED</code> estimate).</li>
+<li>Fix: a bolder variant. Only a lift of 100% or more is detectable in time.</li>
+<li>Fix: measure replies instead (chance of an answer 99%). Caveat: replies are not meetings.</li>
+<li>Fix: run longer, about 27 weeks at this volume.</li>
+</ul>
+<details><summary>How we know</summary>
+<ul>
+<li><strong>Statistics:</strong> <code>Beta(1,1)</code> prior per arm; the chance B is better is computed in closed form; expected loss in closed form.</li>
+<li><strong>Rule calibration:</strong> with two looks, the false-switch rate under no true difference is 4.9% and the false-stop rate is 5.0% (<code>SIMULATED</code>, validation/calibration.json).</li>
+<li><strong>Archive validation (real data):</strong> on real A/B tests at startup-sized samples (about 10 clicks per version), picking the leader crowned the wrong winner about 1 time in 8. The desk&#x27;s verdicts were wrong about 1 time in 100, because it says &quot;not yet&quot; instead of guessing, and it refuses tests too small to answer before you run them. On tests with no clear winner, the leader rule always names one. (Upworthy archive, US consumer media <code>2013–15</code>; frozen run, see validation/VALIDATION.md.)</li>
+<li><strong>AI hunch:</strong> ranking hint only (measured about 7 in 10 on consumer headlines); never used in a verdict.</li>
+<li><strong>Run cost:</strong> 592,508 model tokens ≈ $0.47 API-equivalent (no charge: Claude Code subagents).</li>
+<li><strong>Honest limits:</strong> no outcomes yet; the archive is US consumer media from <code>2013–15</code>; no live test; one reviewer.</li>
+</ul>
+</details></body></html>

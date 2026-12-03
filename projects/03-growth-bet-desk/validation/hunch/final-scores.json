@@ -1,0 +1,85 @@
+{
+ "agreement_haiku_sonnet": {
+  "ci95": [
+   0.5459986722024608,
+   0.6796669027307678
+  ],
+  "k": 123,
+  "n": 200,
+  "rate": 0.615
+ },
+ "archive_winner_flag_agrees_with_truth": {
+  "ci95": [
+   0.8793566952341543,
+   0.9999999999999998
+  ],
+  "k": 28,
+  "n": 28,
+  "rate": 1.0
+ },
+ "comparators": {
+  "H-emo": {
+   "accuracy": {
+    "ci95": [
+     0.525797100813387,
+     0.6606222871749323
+    ],
+    "k": 119,
+    "n": 200,
+    "rate": 0.595
+   },
+   "correct": 119,
+   "invalid_or_missing": 0,
+   "pairs": 200,
+   "position_bias_share_1": 0.53
+  },
+  "H-len": {
+   "accuracy": {
+    "ci95": [
+     0.44610849192745716,
+     0.5833261482812249
+    ],
+    "k": 103,
+    "n": 200,
+    "rate": 0.515
+   },
+   "correct": 103,
+   "invalid_or_missing": 0,
+   "pairs": 200,
+   "position_bias_share_1": 0.54
+  }
+ },
+ "models": {
+  "haiku": {
+   "accuracy": {
+    "ci95": [
+     0.5612262992405018,
+     0.6938739159014088
+    ],
+    "k": 126,
+    "n": 200,
+    "rate": 0.63
+   },
+   "correct": 126,
+   "invalid_or_missing": 0,
+   "pairs": 200,
+   "position_bias_share_1": 0.555
+  },
+  "sonnet": {
+   "accuracy": {
+    "ci95": [
+     0.6488465397039482,
+     0.7730499699538271
+    ],
+    "k": 143,
+    "n": 200,
+    "rate": 0.715
+   },
+   "correct": 143,
+   "invalid_or_missing": 0,
+   "pairs": 200,
+   "position_bias_share_1": 0.36
+  }
+ },
+ "split": "final"
+}

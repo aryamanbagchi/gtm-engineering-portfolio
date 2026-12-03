@@ -1,0 +1,1 @@
+Buyer: The implementation sounds useful, but we do not want an unsupported workflow. Please explain who owns maintenance after launch.

@@ -1,0 +1,22 @@
+{
+  "title": "Deal A · follow-up after scope clarification",
+  "kind": "client_review",
+  "text": "Buyer: Now I understand that maintenance is our responsibility. Clearer wording helped me understand the offer, but we cannot run it ourselves. We would need a separately priced ongoing service before moving ahead.",
+  "deal_id": "deal-a",
+  "segment": "Small B2B services",
+  "published_at": "2026-10-15",
+  "visibility": "internal",
+  "synthetic": true,
+  "unit": "feedback_item",
+  "collection_group": "deal-a",
+  "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result.",
+  "role": "customer",
+  "id": "s_de35ac6f13cd82081a30",
+  "collected_at": "2026-11-12T01:13:01+00:00",
+  "previous_version": null,
+  "possible_duplicate": null,
+  "text_sha256": "e2231f2914a241fe50e276aa7bc7f1adf2afdeca8cf41cb789e61964fac8a74a",
+  "at": "2026-11-12T01:13:01+00:00",
+  "seq": 22,
+  "event_type": "source"
+}

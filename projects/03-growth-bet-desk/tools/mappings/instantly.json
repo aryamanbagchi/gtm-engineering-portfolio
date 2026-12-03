@@ -1,0 +1,5 @@
+{"name": "instantly", "untested": true,
+ "note": "STUB, UNTESTED: column names are placeholders, not verified against a real instantly export. Edit after checking a real export (opaque IDs only).",
+ "columns": {"contact_id": "contact_id", "arm_sent": "variant", "sent_at": "sent_date", "stamp": "stamp",
+             "reply": "replied", "positive_reply": "interested", "click": "clicked", "open": "opened", "meeting": "meeting_booked",
+             "unsubscribe": "unsubscribed", "negative_reply": "not_interested", "spam_complaint": "spam"}}

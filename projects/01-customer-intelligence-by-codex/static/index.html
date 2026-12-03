@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Customer Intelligence & Positioning Engine</title><link rel="stylesheet" href="/static/style.css"><script src="/static/learning-ui.js" defer></script><script src="/static/agent-ui.js" defer></script><script src="/static/app.js" defer></script></head>
+<body>
+<aside class="sidebar">
+  <a class="brand" href="/" aria-label="Customer Intelligence home"><span class="mark">ci<span>↗</span></span><span>CUSTOMER<br>INTELLIGENCE</span></a>
+  <div class="side-label">RESEARCH WORKSPACE</div>
+  <button class="side-button" id="new-study">＋ New company study</button>
+  <label class="side-label" for="study-select">SAVED STUDIES</label><select id="study-select"><option value="">Choose a study</option></select>
+  <div id="study-meta" class="side-note">Evidence before opinions.<br>Hypotheses before promises.</div>
+  <div class="side-bottom"><span class="dot"></span> LOCAL WORKSPACE<p>A portfolio prototype by<br><strong>Aryaman Bagchi</strong></p><small>No commercial results claimed.</small></div>
+</aside>
+<main>
+  <header class="topbar"><div>Portfolio / <strong>Project 01</strong></div><span id="provider-status" class="quiet">Checking provider…</span></header>
+  <section class="page-head"><div><p class="eyebrow">CUSTOMER INTELLIGENCE & POSITIONING ENGINE</p><h1 id="page-title">Find the concern.<br>Challenge the conclusion.</h1><p id="page-description" class="lead">Understand what people care about. Compare the message.<br>Decide what deserves a test.</p></div><div class="head-actions" id="head-actions" hidden><label class="sr-only" for="mode">Analysis mode</label><select id="mode"><option value="learning">Company learning cycle</option><option value="agent">Research agent · reviewed brief</option><option value="local">Local rules · no model</option><option value="openai">OpenAI · live analysis</option></select><button class="primary" id="run-analysis">Investigate <span>↗</span></button></div></section>
+  <div id="message" class="notice" role="status" aria-live="polite" hidden></div>
+  <div id="run-progress" class="progress" role="status" aria-live="polite" hidden></div>
+  <section id="welcome" class="welcome">
+    <div class="welcome-copy"><span class="number">01 / START WITH THE SOURCE</span><h2>A sharper decision.<br>An inspectable argument.</h2><p>Investigate public evidence. Challenge the first answer. Bring authorised customer feedback for a more company-specific investigation.</p><button class="primary" id="load-demo">Explore the n8n evidence study <span>→</span></button><button class="secondary" id="load-learning-demo" type="button">Start the B2B learning demo →</button><p class="fine">Synthetic service company · two rounds · decisions and outcomes</p><p class="fine">9 attributed excerpts · historical public discussions<br>Imports real source material. You choose when to run analysis.</p><div class="mini-flow"><span>Source</span><i>→</i><span>Insight</span><i>→</i><span>Experiment</span></div></div>
+    <form id="create-form" class="card"><p class="eyebrow">OR START YOUR OWN</p><h2>Company context</h2><label>Company name<input name="name" required maxlength="120" placeholder="e.g. Your next client"></label><label>Intended audience<input name="audience" maxlength="2000" placeholder="Who is this messaging meant to help?"></label><label>Decision to investigate<input name="question" maxlength="1000" value="Which customer concern deserves our next messaging experiment?" required></label><p class="fine">Company name, audience, decision question and public homepage URL form the public search brief. Keep confidential details in context or internal evidence below.</p><label>Product / research context<textarea name="context" maxlength="4000" rows="3" placeholder="What does it do? What decision are you exploring?"></textarea></label><label>Homepage text<textarea name="homepage" maxlength="16000" rows="3" placeholder="Paste an excerpt, or add a URL below"></textarea></label><label>Homepage URL (optional)<input name="url" type="url" placeholder="https://company.com"></label><button class="primary" type="submit">Create study <span>→</span></button></form>
+  </section>
+  <div id="workspace" hidden>
+    <nav class="tabs" aria-label="Research areas"><button data-tab="evidence" class="active"><span>01</span> Company & evidence</button><button data-tab="insights"><span>02</span> Customer insights</button><button data-tab="opportunities"><span>03</span> Positioning opportunities</button><button data-tab="learning"><span>04</span> Decisions & learning</button></nav>
+    <section id="agent-desk"></section><section id="metrics" class="metrics"></section>
+    <div id="analysis-selector" class="run-bar" hidden><div><label for="run-select">Analysis history</label><select id="run-select"></select></div><span id="run-label"></span><a id="download-report" class="button secondary" hidden>Download report ↓</a></div>
+    <section id="panel-learning" class="panel" hidden></section><section id="panel-evidence" class="panel"></section>
+    <section id="panel-insights" class="panel" hidden></section>
+    <section id="panel-opportunities" class="panel" hidden></section>
+  </div>
+  <footer class="page-footer">A finding in this collection is a starting point for research. It is not a measure of your entire customer base.</footer>
+</main>
+<dialog id="source-dialog"><div class="dialog-top"><span class="eyebrow">SOURCE INSPECTOR</span><button id="close-source" class="icon-button" aria-label="Close source inspector">✕</button></div><div id="source-content"></div></dialog>
+</body></html>

@@ -1,0 +1,22 @@
+{
+  "title": "Synthetic approved service brief",
+  "kind": "service_brief",
+  "text": "The service includes discovery, one implementation project, testing, documentation and a handover workshop. Ongoing monitoring, incident response and maintenance after handover are not included. No recurring support package has been approved. The team has not validated capacity or pricing for ongoing support.",
+  "deal_id": "",
+  "segment": "Small B2B services",
+  "published_at": "2026-10-01",
+  "visibility": "internal",
+  "synthetic": true,
+  "unit": "document",
+  "collection_group": "Synthetic approved service brief",
+  "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result.",
+  "role": "company",
+  "id": "s_c817f42c4008befd2d61",
+  "collected_at": "2026-11-12T01:13:01+00:00",
+  "previous_version": null,
+  "possible_duplicate": null,
+  "text_sha256": "f22203e22c3e7c6e85c924eedb707b33c2a9410bd1256059d75c17f9b17b9056",
+  "at": "2026-11-12T01:13:01+00:00",
+  "seq": 4,
+  "event_type": "source"
+}

@@ -1,0 +1,12 @@
+{
+  "note": "Number guard word lists (CP1 review change 1). Matching is case-insensitive on whole words. Edit only via a reviewed change.",
+  "number_words": ["one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve",
+                   "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen", "twenty",
+                   "thirty", "forty", "fifty", "hundred", "hundreds", "thousand", "thousands", "million", "millions",
+                   "dozen", "dozens", "half", "twice", "double", "doubled", "triple", "tripled", "quadrupled",
+                   "percent", "percentage", "majority", "most", "minority", "fraction"],
+  "number_patterns": ["\\b\\w+\\s+times\\b", "%"],
+  "direction_words": ["winning", "winner", "winners", "won", "ahead", "beat", "beats", "beating", "outperform",
+                      "outperforms", "outperformed", "outperforming", "better", "worse", "lift", "lifted", "leading",
+                      "leads", "leader"]
+}

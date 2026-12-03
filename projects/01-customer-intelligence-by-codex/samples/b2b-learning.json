@@ -1,0 +1,182 @@
+{
+  "label": "SYNTHETIC TWO-ROUND DEMONSTRATION",
+  "company": {
+    "name": "Fictional \u00b7 Northstar Automation",
+    "audience": "Operations leaders at small B2B service companies",
+    "context": "Entirely fictional service company and synthetic deal records. Implementation and handover only; no ongoing maintenance included. Demonstrate evidence and decision updates, not commercial results.",
+    "question": "Why are prospects hesitating after proposals, and should we change messaging or the service offer?"
+  },
+  "round_one": [
+    {
+      "title": "Synthetic homepage",
+      "kind": "homepage",
+      "text": "We build automation for busy service teams. Connect your tools and focus on your clients.",
+      "deal_id": "",
+      "segment": "Small B2B services",
+      "published_at": "2026-10-01",
+      "visibility": "internal",
+      "synthetic": true,
+      "unit": "document",
+      "collection_group": "Synthetic homepage",
+      "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result."
+    },
+    {
+      "title": "Synthetic approved service brief",
+      "kind": "service_brief",
+      "text": "The service includes discovery, one implementation project, testing, documentation and a handover workshop. Ongoing monitoring, incident response and maintenance after handover are not included. No recurring support package has been approved. The team has not validated capacity or pricing for ongoing support.",
+      "deal_id": "",
+      "segment": "Small B2B services",
+      "published_at": "2026-10-01",
+      "visibility": "internal",
+      "synthetic": true,
+      "unit": "document",
+      "collection_group": "Synthetic approved service brief",
+      "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result."
+    },
+    {
+      "title": "Synthetic proposal scope",
+      "kind": "proposal",
+      "text": "Implementation project: deliver the agreed workflow and documentation, then hand over to the client. The proposal does not explicitly state who handles incidents after handover.",
+      "deal_id": "",
+      "segment": "Small B2B services",
+      "published_at": "2026-10-01",
+      "visibility": "internal",
+      "synthetic": true,
+      "unit": "document",
+      "collection_group": "Synthetic proposal scope",
+      "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result."
+    },
+    {
+      "title": "Deal A \u00b7 sales call",
+      "kind": "sales_call",
+      "text": "Buyer: Who fixes the workflow when an API changes after delivery? We have no technical owner. Seller: We provide documentation at handover. Buyer: I need to understand what happens after that before signing.",
+      "deal_id": "deal-a",
+      "segment": "Small B2B services",
+      "published_at": "2026-10-01",
+      "visibility": "internal",
+      "synthetic": true,
+      "unit": "feedback_item",
+      "collection_group": "deal-a",
+      "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result."
+    },
+    {
+      "title": "Deal B \u00b7 sales call",
+      "kind": "sales_call",
+      "text": "Buyer: The implementation sounds useful, but we do not want an unsupported workflow. Please explain who owns maintenance after launch.",
+      "deal_id": "deal-b",
+      "segment": "Small B2B services",
+      "published_at": "2026-10-01",
+      "visibility": "internal",
+      "synthetic": true,
+      "unit": "feedback_item",
+      "collection_group": "deal-b",
+      "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result."
+    },
+    {
+      "title": "Deal C \u00b7 price objection",
+      "kind": "sales_call",
+      "text": "Buyer: The project is outside this quarter\u2019s budget. Even with support clarified we cannot fund this now.",
+      "deal_id": "deal-c",
+      "segment": "Small B2B services",
+      "published_at": "2026-10-01",
+      "visibility": "internal",
+      "synthetic": true,
+      "unit": "feedback_item",
+      "collection_group": "deal-c",
+      "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result."
+    },
+    {
+      "title": "Deal D \u00b7 timing objection",
+      "kind": "sales_call",
+      "text": "Buyer: We are changing CRM systems. We need to finish the migration before starting automation; the proposal wording is clear.",
+      "deal_id": "deal-d",
+      "segment": "Small B2B services",
+      "published_at": "2026-10-01",
+      "visibility": "internal",
+      "synthetic": true,
+      "unit": "feedback_item",
+      "collection_group": "deal-d",
+      "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result."
+    },
+    {
+      "title": "Deal E \u00b7 client review",
+      "kind": "client_review",
+      "text": "Client: The handover was clear. Our internal engineer owns maintenance and the documentation was enough for us. We did not expect ongoing support.",
+      "deal_id": "deal-e",
+      "segment": "Small B2B services",
+      "published_at": "2026-10-01",
+      "visibility": "internal",
+      "synthetic": true,
+      "unit": "feedback_item",
+      "collection_group": "deal-e",
+      "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result."
+    },
+    {
+      "title": "Deal F \u00b7 known status",
+      "kind": "deal_outcome",
+      "text": "Opportunity F is marked won in this synthetic scenario. The buyer already had an internal technical owner. No causal reason for the win was verified.",
+      "deal_id": "deal-f",
+      "segment": "Small B2B services",
+      "published_at": "2026-10-01",
+      "visibility": "internal",
+      "synthetic": true,
+      "unit": "feedback_item",
+      "collection_group": "deal-f",
+      "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result."
+    }
+  ],
+  "round_two": [
+    {
+      "title": "Deal A \u00b7 follow-up after scope clarification",
+      "kind": "client_review",
+      "text": "Buyer: Now I understand that maintenance is our responsibility. Clearer wording helped me understand the offer, but we cannot run it ourselves. We would need a separately priced ongoing service before moving ahead.",
+      "deal_id": "deal-a",
+      "segment": "Small B2B services",
+      "published_at": "2026-10-15",
+      "visibility": "internal",
+      "synthetic": true,
+      "unit": "feedback_item",
+      "collection_group": "deal-a",
+      "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result."
+    },
+    {
+      "title": "Deal B \u00b7 follow-up after scope clarification",
+      "kind": "client_review",
+      "text": "Buyer: The ownership section is clear now. We still need someone to monitor failures and respond after launch. A handover workshop does not meet that need.",
+      "deal_id": "deal-b",
+      "segment": "Small B2B services",
+      "published_at": "2026-10-15",
+      "visibility": "internal",
+      "synthetic": true,
+      "unit": "feedback_item",
+      "collection_group": "deal-b",
+      "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result."
+    },
+    {
+      "title": "Deal B \u00b7 observed outcome",
+      "kind": "deal_outcome",
+      "text": "Deal B remains stalled after the proposal ownership section changed. The recorded reason is missing ongoing operational support. This is an observation in a synthetic scenario, not a controlled experiment.",
+      "deal_id": "deal-b",
+      "segment": "Small B2B services",
+      "published_at": "2026-10-16",
+      "visibility": "internal",
+      "synthetic": true,
+      "unit": "feedback_item",
+      "collection_group": "deal-b",
+      "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result."
+    },
+    {
+      "title": "Deal F \u00b7 contradictory follow-up",
+      "kind": "client_review",
+      "text": "Client: Please keep an implementation-only option. We already have an engineer and would not pay for mandatory recurring support.",
+      "deal_id": "deal-f",
+      "segment": "Small B2B services",
+      "published_at": "2026-10-16",
+      "visibility": "internal",
+      "synthetic": true,
+      "unit": "feedback_item",
+      "collection_group": "deal-f",
+      "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Synthetic proposal scope",
+  "kind": "proposal",
+  "text": "Implementation project: deliver the agreed workflow and documentation, then hand over to the client. The proposal does not explicitly state who handles incidents after handover.",
+  "deal_id": "",
+  "segment": "Small B2B services",
+  "published_at": "2026-10-01",
+  "visibility": "internal",
+  "synthetic": true,
+  "unit": "document",
+  "collection_group": "Synthetic proposal scope",
+  "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result.",
+  "role": "company",
+  "id": "s_f6e385095215e60f2af7",
+  "collected_at": "2026-11-12T01:13:01+00:00",
+  "previous_version": null,
+  "possible_duplicate": null,
+  "text_sha256": "48735750522368000098c22b40be0fe8e2ff6167c6ff74c6c62546d849045acd",
+  "at": "2026-11-12T01:13:01+00:00",
+  "seq": 6,
+  "event_type": "source"
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Synthetic homepage",
+  "kind": "homepage",
+  "text": "We build automation for busy service teams. Connect your tools and focus on your clients.",
+  "deal_id": "",
+  "segment": "Small B2B services",
+  "published_at": "2026-10-01",
+  "visibility": "internal",
+  "synthetic": true,
+  "unit": "document",
+  "collection_group": "Synthetic homepage",
+  "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result.",
+  "role": "company",
+  "id": "s_242d5fd97ee0ec6a94fc",
+  "collected_at": "2026-11-12T01:13:01+00:00",
+  "previous_version": null,
+  "possible_duplicate": null,
+  "text_sha256": "564092714d4f6081d22c0ba50c1c3c73634434ef9191bb8815bbb102a3d6f0f5",
+  "at": "2026-11-12T01:13:01+00:00",
+  "seq": 2,
+  "event_type": "source"
+}

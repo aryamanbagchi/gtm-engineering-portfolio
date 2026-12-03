@@ -1,0 +1,60 @@
+You are taking part in a measured test. Do not use any tools: no web search, no file reads, no code. Answer from your own judgement only.
+
+Below are pairs of headlines. In each pair, both headlines were shown, at random, to readers of the same US media website for the same story with the same image, and the site counted how many readers clicked each one.
+
+Which headline got more clicks from website readers? Answer with 1 or 2 for each item.
+
+Reply with one line per item and nothing else, in exactly this format:
+<item>: <1 or 2>
+
+Items:
+1. (1) Why Yoko Ono Is The Only Thing Standing Between New York And Catastrophic Gas Fracking | (2) New York's Last Chance To Preserve Its Water Supply
+2. (1) A Joke About Male Genitalia That Even Hillary Clinton Would Laugh At | (2) Nothing Makes Me Happier Than Smart Comedy And Feminist D**k Jokes
+3. (1) This Brave Woman Has More Than Two Things To Get Off Her Chest | (2) Every Time A Politician Tries To Defund Planned Parenthood, I Think Of This Brave Woman
+4. (1) Possibly The Worst Thing That Can Be Done To A Child | (2) The Lifeless Body Is A Metaphor
+5. (1) Looking At This Map For 5 Seconds Will Change How You Think About Race | (2) MAP: Where Does Skin Color Come From?
+6. (1) Everything You Know About This Animal Is A Lie | (2) Meet The Tackiest Creature In The Animal Kingdom
+7. (1) This Beautiful Video Wants To End Something Horrible | (2) The 1 Thing That Actually Deserves The Death Penalty
+8. (1) No, I Don’t Fake Tan. Yes, My Dad Is White. And Yes, Questions Like This Can Be Annoying. | (2) I Wouldn’t Believe People Actually Say These Things, If I Hadn’t Heard Them For Myself
+9. (1) This 13-Year-Old Is Asking A Powerful Question That No One In America Can Answer | (2) This Girl Makes Me Want To Dump My Thanksgiving Dinner On Columbus' Head
+10. (1) Would You Do THIS Much For Your Child? | (2) Should Special Needs Children Have To Prove Their Worth?
+11. (1) You Won’t Believe What These Muslims Are Protesting About | (2) Muslim America Rocks — We Just Don’t Hear About It Often
+12. (1) It's Annoying When Rock Stars Complain About Their Fans. But Not When They Do It Like This. | (2) This Rock Star Suffered From Severe Depression. But That's Not Why He Hated These Fans.
+13. (1) Meet The Coolest Tree Hugger Ever | (2) Not Cool: Meet The Guy Who Cared About A 100 Year-Old Tree And Got Fired For It
+14. (1) Ka-Pow! What's Your Answer To The Superman Question? | (2) Man Lands In America, He Wasn't Born Here, But We Let Him Stay. Do You Know His Name?
+15. (1) Elizabeth Warren Forced To Lecture Bank Regulator Like He's A Child Who Did Something Awful | (2) Senator Warren Raised 2 Kids AND Knows Everything About Bank Regulation. Which Explains This Video.
+16. (1) The Album That Did A Heckuva Lot More Than Just Sell Copies | (2) She Thought She Was Alone Until She Shared Her Music With The World
+17. (1) If You Watch This Video, You Probably Won’t Need To Turn On Fox News For A Few Months | (2) Behind Organized Hate’s Playbook
+18. (1) These Talented Artists Said Everything By Saying Almost Nothing At All | (2) The Fine Art Of Popular Dissent
+19. (1) This Desert Miracle Can Only Mean One Of Two Things: Engineers Rule, Or There Are Wizards Afoot | (2) This Wild Invention Brings A Whole New Meaning To The Phrase ‘Make It Rain’
+20. (1) You Will Not Believe What Happens When A Bearded Lady, A Supermodel And Elizabeth Banks Get Together | (2) What Do A Bearded Lady, A Supermodel, Jerky Puppies, Competitive Eating And Malaria Have In Common?
+21. (1) Why This Talk Show Host Didn’t Go Nuts But His Movement Did | (2) Watch The Most Selfish Political Movement In America Get Destroyed By One Of Its Own
+22. (1) Three Guys Pull A Prank So Hard They Might Die For It | (2) Three Pakistani Dudes Release A Satire Video And Predict Their Own Fate
+23. (1) A Girl Gets Attacked At School For Being STRAIGHT?! | (2) Maybe Being Heterosexual Is Just A Phase?
+24. (1) A Renegade Safety Activist Who Doesn’t Want You To Feel Safe At All | (2) An Interviewer Asks An Expert What We Can Do To Stay Safer. Her Answer Is Not What I Expected.
+25. (1) Can An Election’s Spoiler Effect Be Avoided? Let’s Ask Some Fruit. | (2) How Al Gore Could Have Won The 2000 Presidential Election With Ease
+26. (1) Could Watching This Video Repair The Damage It's Doing To You? | (2) You Won't Believe The Effect The Internet's Having On Your Brain. Actually, You Will.
+27. (1) We Already Threw One Book At Them, Why Can't We Do It Again? | (2) What Do Prisoners Want? I'll Give You A Hint: Every American Child Gets It For Free.
+28. (1) Colbert's Graduation Speech Rips On Everything From Immigration To Safety. The Students Loved It. | (2) Stephen Colbert Tells College Graduates That He Hates And Fears Them. They Quickly Forgive Him.
+29. (1) SHOTS OF AWE: Why You Have To Reconfigure Your Mind To Experience The Most Meaningful Moments In Life | (2) AWETASTIC: Why You Have To Reconfigure Your Mind To Accomodate Awe, Wonder, And Rapture
+30. (1) An Ex-CIA Dude Just Enraged Everyone In The Government, So Watch This Before He 'Disappears' | (2) If You Are Going To Give Away The Government's Most Horrible Secret About Spying On Americans...
+31. (1) Would You Help Out This Blind Person The Same Way This Stranger Did? | (2) A Stranger Helps A Blind Man But You’ll Never Guess What Happens Next
+32. (1) People Like These Are Usually Ignored When Others Pass Them By. I Dare You To Ignore Them Now. | (2) You Can't Help But See The Life In These People Now That They're No Longer Ignored
+33. (1) They Asked Him For His Papers, So He Made Them A Movie | (2) Did You Know Babies Could Commit Crimes? These Folks Didn't Either
+34. (1) WATCH: A Protest That Can't Stand The Heat. And That's The Point | (2) In 30 Minutes, 1000 Little Protesters Disappear In Plain Sight
+35. (1) The Only Time You'll Want To Hear 'Serial Killer' And '6-Year-Old Girl' In The Same Story | (2) Doctors Take A Long Shot And Inject HIV Into Dying Girl.  The Reason Why Might Amaze You.
+36. (1) Overcoming Critics Can't Be An Easy Feat In The Modeling World, But This Young Woman Figured Out How. | (2) Do You Have A Body? Then You Should Listen To What This Gorgeous Woman Has To Say.
+37. (1) Before Dying At Age 25, He Went From Child Of Black Panthers To Rap Legend. Here, Let Him Tell You. | (2) Raised By Black Panthers. Made History With Music. Died At 25. But Hear Him In His Own Words.
+38. (1) Lady Stereotypes, Right After Your Commercial Break Full Of Female Stereotypes | (2) Yogurt Commercials. Have You Ever Seen One Targeted At Men?
+39. (1) Corporate Censorship: Coming Soon To An Internet Near You | (2) Something Absolutely Terrible Just Happened To The Internet. Here's Why.
+40. (1) Some Angry Misguided Folks Attack An American Song And Get A Calm Fact Checking In Return | (2) What If Everyone Who Reacted Negatively To A Super Bowl Ad Knew The Facts? They'd Learn This.
+41. (1) Racism Or Super Racism? What’s The Difference? | (2) What’s Funnier Than Race Jokes? OH RIGHT. Not Laughing At Them. Yes, Really.
+42. (1) This French Film Features Topless Woman, But Not For The Usual Reason | (2) A French Film Showing Men What Being A Woman Feels Like — Kinda Nails It
+43. (1) See The Homage To An 80's Music Video That Gets Sexualization Right, In A Delightful Way | (2) An Equal Opportunity Homage To A Famous 80's Music Video Is ... Simply Irresistible
+44. (1) Wonder What It's Like To Be Completely Misinformed About An Entire Generation? Let's Ask The Media. | (2) I Want To Understand Why Millennials Are So Lazy, But I Can't Seem To Find The Lazy Ones
+45. (1) Bill Nye Has A Plan For Avoiding Catastrophic Death By Explosion | (2) Why Is Bill Nye Acting Like A Lunatic? Because He Doesn't Want To Get Blown Up, That's Why.
+46. (1) Watch The Tax Rates For The Wealthy Go Down, And The Inequality Go Up | (2) When You Give Rich Business People Tax Breaks All In The Name Of 'Jobs,' What Actually Happens?
+47. (1) I Never Thought A Funny Story About An Apple Juice Sale Could Be Poignant... | (2) A Comedian So Hilarious That When Something Poignant Comes Out Of Him, It Feels Twice As Meaningful
+48. (1) Want To Find Out Exactly What Love Is (And Isn't)? Two Lovely People Sum It Up Nicely. | (2) A Beautiful Explanation Of The Differences Between The Fantasy Of Love And The Reality Of Love
+49. (1) The Unedited Footage Of The Moment Just Before The Bombing Of Nagasaki Is Pretty Chilling | (2) Witness The Bomb In The Moments Before It Was Dropped On Nagasaki
+50. (1) People Who Don't Smile Back Are Ruining This Country | (2) If Pete Holmes Ever Smiles At You, It Means One Thing

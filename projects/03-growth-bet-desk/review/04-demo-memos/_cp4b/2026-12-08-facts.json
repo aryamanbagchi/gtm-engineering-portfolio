@@ -1,0 +1,217 @@
+{
+  "aa_b_leads_interim": {
+    "source": "validation/calibration.json b_leads_interim (SIMULATED)",
+    "text": "46% to 49%",
+    "value": 0.46485
+  },
+  "aa_false_stop": {
+    "source": "validation/calibration.json (max over sizes, SIMULATED)",
+    "text": "5.0%",
+    "value": 0.0502
+  },
+  "aa_false_switch": {
+    "source": "validation/calibration.json (max over sizes, SIMULATED)",
+    "text": "4.9%",
+    "value": 0.0488
+  },
+  "api_equiv_usd": {
+    "source": "ledger.costs (API-equivalent, not charged)",
+    "text": "$0.47",
+    "value": 0.47296032
+  },
+  "cri_level": {
+    "source": "credible interval level",
+    "text": "90%",
+    "value": 0.9
+  },
+  "hunch_acc": {
+    "source": "validation/hunch/final-scores.json (best model)",
+    "text": "7 in 10",
+    "value": 0.715
+  },
+  "memo_date": {
+    "source": "command argument",
+    "text": "2026-12-08",
+    "value": "2026-12-08"
+  },
+  "n_belief_changes": {
+    "source": "ledger.belief_versions since last memo",
+    "text": "0",
+    "value": 0
+  },
+  "n_belief_proposals": {
+    "source": "ledger.belief_proposals awaiting approval",
+    "text": "0",
+    "value": 0
+  },
+  "n_bets_ready": {
+    "source": "bets in draft with a decidable report",
+    "text": "0",
+    "value": 0
+  },
+  "n_checkpoints": {
+    "source": "ledger.verdicts KEEP_RUNNING (interim results) since the last memo",
+    "text": "1",
+    "value": 1
+  },
+  "n_verdicts": {
+    "source": "ledger.verdicts (final, SWITCH or STOP_B) since the last memo",
+    "text": "0",
+    "value": 0
+  },
+  "outcomes": {
+    "source": "ledger.imports",
+    "text": "SIMULATED",
+    "value": 2
+  },
+  "per_contacts": {
+    "source": "unit for cost of being wrong",
+    "text": "1,000",
+    "value": 1000
+  },
+  "rule_p_switch": {
+    "source": "calibrated threshold t_cal",
+    "text": "97%",
+    "value": 0.97
+  },
+  "tokens": {
+    "source": "ledger.costs",
+    "text": "592,508",
+    "value": 592508
+  },
+  "v0_a_events": {
+    "source": "sample counts",
+    "text": "34",
+    "value": 34
+  },
+  "v0_b_events": {
+    "source": "sample counts",
+    "text": "45",
+    "value": 45
+  },
+  "v0_checkpoint": {
+    "source": "verdict detail",
+    "text": "1",
+    "value": 1
+  },
+  "v0_contam": {
+    "source": "integrity",
+    "text": "0.0%",
+    "value": 0.0
+  },
+  "v0_cri_high": {
+    "source": "stats.credible_interval_diff (seeded)",
+    "text": "+1.71 pp",
+    "value": 0.017113150104114898
+  },
+  "v0_cri_low": {
+    "source": "stats.credible_interval_diff (seeded)",
+    "text": "-0.24 pp",
+    "value": -0.0023548124947283602
+  },
+  "v0_crit_p": {
+    "source": "demo/choose_seed.py aa_probability (SIMULATED, 20000 runs)",
+    "text": "14.4%",
+    "value": 0.1443
+  },
+  "v0_crit_rel": {
+    "source": "bet.json demo.criterion_min_relative_lead (pre-declared in demo/choose_seed.py)",
+    "text": "25%",
+    "value": 0.25
+  },
+  "v0_dups": {
+    "source": "integrity",
+    "text": "0",
+    "value": 0
+  },
+  "v0_el_per_1000": {
+    "source": "stats.expected_loss (loss of choosing B) x 1000",
+    "text": "0.3",
+    "value": 0.3008817631565703
+  },
+  "v0_events_per_arm": {
+    "source": "mean events per arm at this look",
+    "text": "40",
+    "value": 39.5
+  },
+  "v0_forecast": {
+    "source": "simulate.forecast (seeded)",
+    "text": "45%",
+    "value": 0.4495
+  },
+  "v0_gap_p": {
+    "source": "simulate.chance_of_gap: A/A at the bet's baseline and this checkpoint's size (seeded, SIMULATED)",
+    "text": "26%",
+    "value": 0.2596
+  },
+  "v0_n_per_arm": {
+    "source": "checkpoint size per arm",
+    "text": "1,500",
+    "value": 1500
+  },
+  "v0_of": {
+    "source": "verdict detail",
+    "text": "2",
+    "value": 2
+  },
+  "v0_p_b_worse": {
+    "source": "stats.prob_b_beats_a (closed form)",
+    "text": "11%",
+    "value": 0.10615747688806565
+  },
+  "v0_rule_stop": {
+    "source": "locked decision_rule: 1 - p_stop",
+    "text": "97%",
+    "value": 0.97
+  },
+  "v0_rule_switch": {
+    "source": "locked decision_rule: p_switch",
+    "text": "97%",
+    "value": 0.97
+  },
+  "v0_seeds_tried": {
+    "source": "bet.json demo.seeds_tried",
+    "text": "15",
+    "value": 15
+  },
+  "v0_srm_p": {
+    "source": "stats.srm_pvalue",
+    "text": "1.00",
+    "value": 1.0
+  },
+  "v0_unknown": {
+    "source": "integrity",
+    "text": "0",
+    "value": 0
+  },
+  "v0_val_events": {
+    "source": "validation/final/results.json (median clicks per arm)",
+    "text": "10",
+    "value": 10
+  },
+  "v0_val_one_in": {
+    "source": "validation/final/results.json naive_wrong, as betdesk.one_in(x)",
+    "text": "1 in 8",
+    "value": 0.12003000750187547
+  },
+  "val_desk_one_in": {
+    "source": "validation/final/results.json n=1000 judge_wrong_when_speaks, as betdesk.one_in(x)",
+    "text": "1 time in 100",
+    "value": 0.010183299389002037
+  },
+  "val_e": {
+    "source": "validation/final/results.json n=1000",
+    "text": "10",
+    "value": 10
+  },
+  "val_naive_one_in": {
+    "source": "validation/final/results.json n=1000 naive_wrong, as betdesk.one_in(x)",
+    "text": "1 time in 8",
+    "value": 0.12003000750187547
+  },
+  "validation_status": {
+    "source": "projects/03-growth-bet-desk/validation/final/results.json",
+    "text": "frozen",
+    "value": true
+  }
+}

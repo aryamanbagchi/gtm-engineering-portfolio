@@ -1,0 +1,60 @@
+You are taking part in a measured test. Do not use any tools: no web search, no file reads, no code. Answer from your own judgement only.
+
+Below are pairs of headlines. In each pair, both headlines were shown, at random, to readers of the same US media website for the same story with the same image, and the site counted how many readers clicked each one.
+
+Which headline got more clicks from website readers? Answer with 1 or 2 for each item.
+
+Reply with one line per item and nothing else, in exactly this format:
+<item>: <1 or 2>
+
+Items:
+51. (1) Watch A Guy Walk Around San Francisco Dressed Up As An Elephant To Make A Really Good Point | (2) Riddle Me This: What Affects At Least 1 In 4 In The U.S. And Has A Troubling Stigma Attached To It?
+52. (1) The Story You Are About To Hear Is True. And False. And Important. | (2) She Has A Horrifying Story To Tell. Except It Isn't Actually True. Except It Actually Is True.
+53. (1) The First Thing The Audience Noticed About This Woman Wasn't What She's Famous For | (2) The Fearless Funny Woman Who Can't Stop Shaking
+54. (1) Ellen Page's Soul Is Not Struggling With A 'Belief' In Gayness, Thanks-No-Thanks For Asking | (2) Ellen Page's Response To A Stranger Who Wanted To 'Save' Her 'Struggling' Soul Is Pretty Funny
+55. (1) 'Just Because You’re 78, Doesn’t Mean You Have Stopped Learning Or Growing.' Upworthy Fans, You Rock. | (2) These Emails Made Us All Warm And Fuzzy All Over, So We Thought We’d Share Them With You
+56. (1) Will An Adorable Toddler Finally Be Enough To Guilt Us Into Dropping This Dumb Habit? | (2) Plastic Bottles Are A Huge Waste Of Our Money And The Planet’s Oil. Even A Baby Knows That.
+57. (1) So About That Whole ‘Minimum Wage Workers Need To Just Go Get A Degree’ Thing… | (2) A Really Simple Graphic That Slays One Of The Silliest Arguments About The Minimum Wage
+58. (1) Walking Around In An Elephant Costume Is All Fun & Games Until You Realize Why This Guy Did It | (2) I Wasn't Expecting This Guy To Be In An Elephant Costume For This Reason. But Now I Totally Approve.
+59. (1) A Disturbingly, Yet Refreshingly Honest Energy Company Explains What Its Plans For You Are | (2) The Most Honest Energy Company Ad I Have Ever Laid My Eyes On. Also The Crudest.
+60. (1) Did Your High School Sex Ed Class Skip Over This One Hugely Important Detail? | (2) Bedroom Time Doesn't Need To Happen In A Bed Or A Room. But It Always Needs To Happen With Consent.
+61. (1) This Little Girl Needs Just 90 Seconds To Explain The Problem With Toys Today And How To Fix Them | (2) This Little Girl Needs Just 90 Seconds To Explain The Problem With Girls' Toys Today
+62. (1) She Is Tired Of Being Told 'Women Are Too Emotional.' Try Watching Her Without Getting Emotional. | (2) Watch What Happens When A Senator Has Had Enough With Politicians Blocking Equal Pay For Women
+63. (1) The Internet Needs Just 11 Letters To Erase Women's Historic Moments | (2) The Internet Is Using Just 11 Letters To Erase All The Progress Women Have Made
+64. (1) Reality Check: Is Your Lifestyle Stealing From Future Generations? Time To Put A Stop To That. | (2) Watch This Ridiculously Adorable And Uplifting Video Of A Huge Company Actually Doing Good Stuff
+65. (1) Remember That CeeLo Green Song, 'Eff You'? This Company Comes Right Out And Says It To The World. | (2) The Most Honest And Awful Corporate Ad I Have Ever Laid My Eyes On. No, They Aren't Drunk. I Swear.
+66. (1) The Most Honest Energy Company Ad I Have Ever Laid My Eyes On. No, They Aren't Drunk. I Swear. | (2) The Most Honest Energy Company Ad I Have Ever Laid My Eyes On
+67. (1) If You Saw Why Not To Use These Words In Conversation, Would You Still Use Them? | (2) It'd Be A Beautiful Day If We Took These Words And Drop-Kicked Them Out Of Forever
+68. (1) 1.5 Million Kids Die Annually From Medial Conditions That Are Preventable — And Other Important Info | (2) A Simple Health Precaution Saves Millions Of Lives. What Surprised Me Is How Little It Costs.
+69. (1) Have You Ever Craved Your Smartphone As Much As These Kids Crave Drinking Water? | (2) Stop It. Seriously Just Stop. Just Put That Phone Down For A Few Minutes. No Selfies. No Nothing.
+70. (1) Here's An Heirloom This Guy Would Prefer To Pass On. And He's Encouraging Other Men To Do The Same. | (2) It Takes A Lot Of Guts To Admit To Treating Women Like This. And Damn, This Guy Nailed His Apology.
+71. (1) Wait. You Thought Discrimination Was A Thing Of The Past? That'd Be Funny If It Wasn't So Sad. | (2) If You've Ever Struggled To Find An Apartment...You Might Be A Minority
+72. (1) Let’s Take A Look Inside The Mind Of An Autistic Person | (2) Ever Felt Totally Overwhelmed In A Public Place? I Have, But Never Like This.
+73. (1) A Look At Diabetes That's Made For Kids, But No Doubt Some Adults Will Learn Just As Much | (2) Ever Have A Rough Day And Think 'Why Me?' So Does This Kid, But Here She Gets An Answer.
+74. (1) I Can't Tell You How Often I've Heard 'It's Not Fair!' From Adorable Kids, But Wow, What A Comeback! | (2) A Comedian Has Some Sage Advice For His 'Daughter.' And It’s Tasty.
+75. (1) This Commercial May Be In French, But You'll Get The Message No Matter Where You Live | (2) From The Lab To The Boardroom To Your Body: How Toxic Chemicals Are Marketed To You
+76. (1) Radical Thought: We Should Treat People With Mental Illness Like People | (2) She Wasn’t Violent. Or Suicidal. But They Strapped Her To A Bed And Let Her Suffer For Hours.
+77. (1) If You Want To Get Rich In This Economy, Then You Should Probably Start Out...Rich | (2) What Markets Can Do And What Markets Can't Do, As Explained By The 'J.K. Rowling Of Economics'
+78. (1) EXPOSED: The 2022 World Cup Is As Big As (And Worse Than) The Actual Hunger Games | (2) A Film Crew Exposes A Real Planned Sports Event Bigger (And Deadlier) Than The Hunger Games
+79. (1) Yes, She Exists. No, She Won't Be In Your Threesome. | (2) She's Bisexual And No, She's Probably Not Attracted To You
+80. (1) Attention, Everybody Who Claims To Support Our Troops: Here Are Some Who Desperately Need Us Now. | (2) For Folks Who Talk A Lot About 'Supporting Our Troops,' It Sure Feels To Me Like We've Failed Them
+81. (1) These People Did Something At Age 12 That The World Will Never Let Them Forget | (2) Should 12 Year Olds Pay For The Rest Of Their Lives...Even If They Didn't Know They Did Wrong?
+82. (1) These Girls Are Missing Up To 50 Days Of School A Year, But Banana Fibers Can Fix That | (2) The Reason These Girls Are Missing So Much School Shouldn't Be A Thing. Period.
+83. (1) If You Aren't A Feminist After This, Then You Are Either Lying To Yourself, Hate Labels, Or- | (2) 50+ Pretty Shocking Facts That Make Things Harder For Every Woman You Have Ever Met Ever
+84. (1) If You're Thinking Of Having Kids Anytime Ever, This Pie Chart Might Make You Stop and Go WTF | (2) Stop And Take A Moment With This Pie Chart If You're Saving Up To Raise Kids.
+85. (1) New Male Role Model: Glinda From The Wizard Of Oz | (2) The Wizard of Oz Will Never Be The Same After A Dad Takes You And His Son Down The Yellow Brick Road
+86. (1) The Media We Watch Says A Lot About Our Culture And Where We're Going. Spoiler Alert: It's Not Good. | (2) Our Kids Are Spending 10 Hours A Day Consuming This Crap. So What Are We Doing To Stop It?
+87. (1) If We Want To Meet The World's Next Great Inventor, We Better Get Out Of The Way | (2) People Ask Neil deGrasse Tyson The Same Question All The Time. He's Got A Killer Answer.
+88. (1) Science Fact That I Made Up: 3 Out Of 4 Dads Get All Teary Watching This | (2) If You Are A Dad, I Dare You Not To Get All Choked Up Watching This
+89. (1) Know Someone With Mental Illness? Here Are 5 Easy Ways To Be A Great Friend To Them | (2) If You've Ever Told A Depressed Friend To 'Snap Out Of It', You Should Probably See This
+90. (1) The Path One Man Took To Form A Family Has More Zig-Zags Than A Zebra | (2) One Man’s Post-Nuclear Family Gives New Meaning To The Phrase ‘Love Child’
+91. (1) Their Sad Ads Stopped Working, So One Animal Shelter Tried  Out A New Idea. It Worked For 5000 Dogs. | (2) Sad Pet Adoption Ads Stopped Working, So One Animal Shelter Tried The Next Best Thing
+92. (1) A Kid Grows Up With Gay Parents. This Is A Snapshot Of What Life In Their Home Looks Like. | (2) 'How Do You Define Wholesome?' Apparently Tattoos, Gay People, Families, And Puppies Are Part Of It
+93. (1) I Suppose It Makes Sense That Textbooks Would Be The Most Economically Savvy Thing Around | (2) Good God, I Wish I Had Bought Textbook Stock
+94. (1) Fired From A Job Because... Religious Freedom? There's More Where That Came From. | (2) 3 Examples Of 'Religious Freedom' That Come With A Side Of 'Are You Kidding Me?!'
+95. (1) Scientists Have Figured Out A Better Way To Test Drugs: On Robot Versions Of Human Organs. Cool. | (2) Scientists Have Taken Legos To A Whole New Level And Made Something Really Interesting
+96. (1) She Shoved A Horrible, Painful Photo In Front Of Her Child. Listen To One Mom Explain Why. | (2) He Was A Little Boy With Hazel Eyes Who Loved Cornbread. But That's Not How The World Remembers Him.
+97. (1) The Top 10 Reasons Why Some Folks Claim We Don't Need Unions Anymore. Bless Their Hearts. | (2) The Top 10 Reasons People Think We Don't Need Unions Anymore
+98. (1) At 5 Years Old, She's Drank Thousands Of Sodas. At This Rate Her Future's Looking Pretty Grim. | (2) This 5 Year Old's Had Thousands Of Sodas. And Each Sip Brings Her Closer To One Deadly Disease.
+99. (1) Sure, A Lot Of Rich People Have It Easy, But They Do Pay Their Bills, Like College Fo — Wait, What? | (2) Sure, Rich Teens Act Entitled, But Once They Get To College, They Won't Be Treated Dif — Wait, What?
+100. (1) What Every Dog Owner Should Know About Dog Poop | (2) It's Your Duty To Clean Up Doody. No, Really. Here's Why.

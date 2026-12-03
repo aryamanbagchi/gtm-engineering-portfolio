@@ -1,0 +1,569 @@
+{
+  "ok": true,
+  "workspace": "projects/03-growth-bet-desk/workspace/lemlist",
+  "findings": 7,
+  "beliefs_version": 1
+}
+{
+  "ok": true,
+  "api_equiv_usd": 0.2051,
+  "total_api_equiv_usd": 1.5272,
+  "total_includes": "this workspace's ledger + validation/hunch/costs.json (whole Project 3)",
+  "note": "API-equivalent only: no API key, no charge (Claude Code subagents on Aryaman's plan)"
+}
+{
+  "ok": true,
+  "api_equiv_usd": 0.0104,
+  "total_api_equiv_usd": 1.5376,
+  "total_includes": "this workspace's ledger + validation/hunch/costs.json (whole Project 3)",
+  "note": "API-equivalent only: no API key, no charge (Claude Code subagents on Aryaman's plan)"
+}
+{
+  "ok": true,
+  "api_equiv_usd": 0.0103,
+  "total_api_equiv_usd": 1.548,
+  "total_includes": "this workspace's ledger + validation/hunch/costs.json (whole Project 3)",
+  "note": "API-equivalent only: no API key, no charge (Claude Code subagents on Aryaman's plan)"
+}
+{
+  "ok": true,
+  "api_equiv_usd": 0.0104,
+  "total_api_equiv_usd": 1.5583,
+  "total_includes": "this workspace's ledger + validation/hunch/costs.json (whole Project 3)",
+  "note": "API-equivalent only: no API key, no charge (Claude Code subagents on Aryaman's plan)"
+}
+{
+  "ok": true,
+  "api_equiv_usd": 0.0104,
+  "total_api_equiv_usd": 1.5687,
+  "total_includes": "this workspace's ledger + validation/hunch/costs.json (whole Project 3)",
+  "note": "API-equivalent only: no API key, no charge (Claude Code subagents on Aryaman's plan)"
+}
+{
+  "ok": true,
+  "api_equiv_usd": 0.0104,
+  "total_api_equiv_usd": 1.5792,
+  "total_includes": "this workspace's ledger + validation/hunch/costs.json (whole Project 3)",
+  "note": "API-equivalent only: no API key, no charge (Claude Code subagents on Aryaman's plan)"
+}
+{
+  "ok": true,
+  "api_equiv_usd": 0.2055,
+  "total_api_equiv_usd": 1.7847,
+  "total_includes": "this workspace's ledger + validation/hunch/costs.json (whole Project 3)",
+  "note": "API-equivalent only: no API key, no charge (Claude Code subagents on Aryaman's plan)"
+}
+[
+ "projects/03-growth-bet-desk/demo/bet-2026-W48-predictable-bill.json",
+ "projects/03-growth-bet-desk/demo/bet-2026-W48-human-expert-meetings.json"
+]
+{
+  "ok": true,
+  "bet_id": "2026-W48-predictable-bill",
+  "spec_sha": "1a48bff8599926aa203ebebaa13e5b66b2ab8a98955f6a2af5d18cbddd72d11c",
+  "next": "decidability --bet 2026-W48-predictable-bill",
+  "tests_belief": {
+    "id": "B2-price-predictability",
+    "statement": "Small outbound teams respond more to a predictable-bill message than to a database-size message.",
+    "scope": {
+      "channel": "cold_email",
+      "period": "2026-12..2027-01",
+      "segment": "b2b_saas_2_20_reps"
+    }
+  },
+  "check_before_approving": "Does this hypothesis really test that belief? The bet-belief link is your judgement: the verdict will only ever move this belief, within this scope."
+}
+{
+  "ok": true,
+  "bet_id": "2026-W48-human-expert-meetings",
+  "spec_sha": "edc97c3c14d3b7d75523a0c00c287eee129c5e1137f9edf8773631c6fdbf5cfb",
+  "next": "decidability --bet 2026-W48-human-expert-meetings",
+  "tests_belief": {
+    "id": "B3-human-support",
+    "statement": "Offering a named human expert raises engagement from small teams compared with the current self-serve message.",
+    "scope": {
+      "channel": "cold_email",
+      "period": "2026-12..2027-01",
+      "segment": "b2b_saas_2_20_reps"
+    }
+  },
+  "check_before_approving": "Does this hypothesis really test that belief? The bet-belief link is your judgement: the verdict will only ever move this belief, within this scope."
+}
+{
+  "stamp": "SIMULATED (truth known)",
+  "runs": 2000,
+  "seed": 4811,
+  "planned_weeks": 3,
+  "planned_per_arm": 3000,
+  "checkpoint_sizes_per_arm": [
+    1500,
+    3000
+  ],
+  "p_answer": 0.891,
+  "p_wrong_stop": 0.001,
+  "p_no_difference": 0.108,
+  "p_switch_blocked_by_guard": 0.015,
+  "aa_false_switch": 0.046,
+  "aa_false_stop": 0.053,
+  "aa_b_leads_interim": 0.475,
+  "classic_n_per_arm": 2515,
+  "classic_weeks": 3,
+  "by_week": [
+    {
+      "weeks": 1,
+      "p_answer": 0.3895
+    },
+    {
+      "weeks": 2,
+      "p_answer": 0.692
+    },
+    {
+      "weeks": 3,
+      "p_answer": 0.891
+    }
+  ],
+  "decidable": true,
+  "baseline_source": "assumed",
+  "spec_sha": "1a48bff8599926aa203ebebaa13e5b66b2ab8a98955f6a2af5d18cbddd72d11c",
+  "report_sha": "83694bb5ec98701801f8dafa04fbb52d1e70c9a96837deef52526eab6ae935f7",
+  "approve_with": "approve --bet 2026-W48-predictable-bill --hash 1a48bff8599926aa203ebebaa13e5b66b2ab8a98955f6a2af5d18cbddd72d11c"
+}
+{
+  "stamp": "SIMULATED (truth known)",
+  "runs": 2000,
+  "seed": 4812,
+  "planned_weeks": 6,
+  "planned_per_arm": 6000,
+  "checkpoint_sizes_per_arm": [
+    3000,
+    6000
+  ],
+  "p_answer": 0.324,
+  "p_wrong_stop": 0.003,
+  "p_no_difference": 0.673,
+  "p_switch_blocked_by_guard": 0.0,
+  "aa_false_switch": 0.042,
+  "aa_false_stop": 0.051,
+  "aa_b_leads_interim": 0.444,
+  "classic_n_per_arm": 26061,
+  "classic_weeks": 27,
+  "by_week": [
+    {
+      "weeks": 1,
+      "p_answer": 0.0485
+    },
+    {
+      "weeks": 2,
+      "p_answer": 0.123
+    },
+    {
+      "weeks": 3,
+      "p_answer": 0.197
+    },
+    {
+      "weeks": 4,
+      "p_answer": 0.249
+    },
+    {
+      "weeks": 5,
+      "p_answer": 0.28
+    },
+    {
+      "weeks": 6,
+      "p_answer": 0.324
+    }
+  ],
+  "decidable": false,
+  "baseline_source": "assumed",
+  "suggestions": [
+    {
+      "fix": "bolder_variant",
+      "mde_relative": 1.0,
+      "p_answer": 0.764,
+      "text": "Only a variant bold enough to lift the rate by 100% or more can be detected in 6 weeks."
+    },
+    {
+      "fix": "higher_volume_metric",
+      "metric": "reply",
+      "assumed_baseline": 0.03,
+      "p_answer": 0.993,
+      "caveat": "replies are not meetings: a reply win does not prove a meeting win"
+    },
+    {
+      "fix": "longer_window",
+      "weeks_needed_classic": 27,
+      "text": "At the current volume the classic formula needs about 27 weeks."
+    },
+    {
+      "fix": "pool_segments",
+      "weekly_per_arm_needed": 4344,
+      "caveat": "pooling widens the scope; the belief it tests widens with it"
+    }
+  ],
+  "spec_sha": "edc97c3c14d3b7d75523a0c00c287eee129c5e1137f9edf8773631c6fdbf5cfb",
+  "report_sha": "470b95afd39a225da18217a51eb19666ecfdc0c0aabd71f16f77823a004cdc30",
+  "approve_with": "refused: chance of an answer 0.32 < 0.60. Fix the bet, or approve with --override \"<reason>\" (audited)."
+}
+{
+  "ok": true,
+  "api_equiv_usd": 0.0104,
+  "total_api_equiv_usd": 1.7951,
+  "total_includes": "this workspace's ledger + validation/hunch/costs.json (whole Project 3)",
+  "note": "API-equivalent only: no API key, no charge (Claude Code subagents on Aryaman's plan)"
+}
+{
+  "ok": true,
+  "memo": "projects/03-growth-bet-desk/workspace/lemlist/memos/2026-11-23/MEMO.md",
+  "html": "projects/03-growth-bet-desk/workspace/lemlist/memos/2026-11-23/memo.html",
+  "facts": 32
+}
+{
+  "ok": false,
+  "problems": [
+    "refused: the chance this test gives an answer is 0.32, below 0.60. See the suggestions in decidability.json, or pass --override \"<reason>\" (audited)."
+  ]
+}
+{
+  "ok": true,
+  "locked": "1a48bff8599926aa203ebebaa13e5b66b2ab8a98955f6a2af5d18cbddd72d11c",
+  "override": null
+}
+{"written": "demo/contacts.csv", "n": 6400, "stamp": "SIMULATED (truth known)"}
+{
+  "ok": true,
+  "added": {
+    "A": 3132,
+    "B": 3268
+  },
+  "total": {
+    "A": 3132,
+    "B": 3268
+  },
+  "balance_srm_p": 0.08913092551708608,
+  "seed": 4811,
+  "stamp": "SIMULATED (truth known)"
+}
+{"written": "demo/week1-results.csv", "rows": 2000, "week": 1, "stamp": "SIMULATED (truth known)"}
+{
+  "ok": true,
+  "import_id": "2026-W48-predictable-bill-001",
+  "rows": 2000,
+  "stamp": "SIMULATED (truth known)"
+}
+{
+  "bet": "2026-W48-predictable-bill",
+  "state": "interim, no verdict",
+  "sent_per_arm": {
+    "A": 1000,
+    "B": 1000
+  },
+  "checkpoint_sizes_per_arm": [
+    1500,
+    3000
+  ],
+  "note": "no new checkpoint reached; counts only, no rates, no leader"
+}
+{"written": "demo/week2-results.csv", "rows": 2000, "week": 2, "stamp": "SIMULATED (truth known)"}
+{
+  "ok": true,
+  "import_id": "2026-W48-predictable-bill-002",
+  "rows": 2000,
+  "stamp": "SIMULATED (truth known)"
+}
+{
+  "bet_id": "2026-W48-predictable-bill",
+  "checkpoint": 1,
+  "of": 2,
+  "final": false,
+  "size_per_arm": 1500,
+  "primary": {
+    "metric": "reply",
+    "A": [
+      34,
+      1500
+    ],
+    "B": [
+      45,
+      1500
+    ]
+  },
+  "p_b_better": 0.8938425231119344,
+  "p_b_worse": 0.10615747688806565,
+  "loss_b": 0.0003008817631565703,
+  "loss_a": 0.0076244503383895885,
+  "el_per_1000_if_b": 0.3008817631565703,
+  "guards": [
+    {
+      "metric": "unsubscribe",
+      "state": "pass",
+      "p_harm": 0.09402914972887343,
+      "tolerance": 0.005
+    },
+    {
+      "metric": "negative_reply",
+      "state": "pass",
+      "p_harm": 0.002380954744007322,
+      "tolerance": 0.01
+    }
+  ],
+  "integrity": {
+    "rows": 4000,
+    "unknown_ids": 0,
+    "unknown_examples": [],
+    "contaminated": 0,
+    "contamination_rate": 0.0,
+    "duplicates": 0,
+    "duplicate_rate": 0.0,
+    "duplicate_examples": [],
+    "srm_p": 1.0,
+    "blocks": [],
+    "aggregate_only": false
+  },
+  "outcome_lag": {
+    "last_send": "2026-12-01",
+    "lag_days": 7,
+    "elapsed": true,
+    "today": "2026-12-08"
+  },
+  "naive_leader": "B",
+  "verdict": "KEEP_RUNNING",
+  "why": null,
+  "simulated": true,
+  "rule": {
+    "decidable_min": 0.6,
+    "el_max_frac_of_baseline": 0.05,
+    "guard_harm_p": 0.8,
+    "guard_pass_p": 0.2,
+    "p_stop": 0.03,
+    "p_switch": 0.97
+  },
+  "spec_sha": "1a48bff8599926aa203ebebaa13e5b66b2ab8a98955f6a2af5d18cbddd72d11c",
+  "cri90": [
+    -0.0023548124947283602,
+    0.017113150104114898
+  ],
+  "aa_chance_of_gap": {
+    "gap": 11,
+    "n_per_arm": 1500,
+    "baseline": 0.03,
+    "p": 0.2596,
+    "runs": 20000,
+    "stamp": "SIMULATED (truth known)",
+    "source": "simulate.chance_of_gap: A/A at the bet's baseline and this checkpoint's size"
+  },
+  "forecast_p_answer_by_final": 0.4495,
+  "plain": {
+    "action": "Keep running: not enough evidence yet. No winner is declared.",
+    "chance_b_worse": 0.10615747688806565,
+    "cost_of_wrong_per_1000": 0.3008817631565703,
+    "unit": "replies per 1,000 contacts"
+  }
+}
+{
+  "memo_date": "2026-12-08",
+  "slots": {},
+  "new_market_evidence": {},
+  "note": "no new market evidence: no model prose this week"
+}
+{
+  "ok": false,
+  "problems": [
+    "prose slot 'belief_lines' is not allowed: the model writes only market_summary (CP4b)",
+    "prose slot 'headline_sentence' is not allowed: the model writes only market_summary (CP4b)"
+  ]
+}
+{
+  "ok": true,
+  "memo": "projects/03-growth-bet-desk/workspace/lemlist/memos/2026-12-08/MEMO.md",
+  "html": "projects/03-growth-bet-desk/workspace/lemlist/memos/2026-12-08/memo.html",
+  "facts": 43
+}
+{"written": "demo/week3-results.csv", "rows": 2000, "week": 3, "stamp": "SIMULATED (truth known)"}
+{
+  "ok": true,
+  "import_id": "2026-W48-predictable-bill-003",
+  "rows": 2000,
+  "stamp": "SIMULATED (truth known)"
+}
+{
+  "bet_id": "2026-W48-predictable-bill",
+  "checkpoint": 2,
+  "of": 2,
+  "final": true,
+  "size_per_arm": 3000,
+  "primary": {
+    "metric": "reply",
+    "A": [
+      80,
+      3000
+    ],
+    "B": [
+      93,
+      3000
+    ]
+  },
+  "p_b_better": 0.841375645351482,
+  "p_b_worse": 0.15862435464851798,
+  "loss_b": 0.0003616030485060094,
+  "loss_a": 0.00469204941759328,
+  "el_per_1000_if_b": 0.3616030485060094,
+  "guards": [
+    {
+      "metric": "unsubscribe",
+      "state": "pass",
+      "p_harm": 0.03342215628054594,
+      "tolerance": 0.005
+    },
+    {
+      "metric": "negative_reply",
+      "state": "pass",
+      "p_harm": 6.296896523913483e-07,
+      "tolerance": 0.01
+    }
+  ],
+  "integrity": {
+    "rows": 6000,
+    "unknown_ids": 0,
+    "unknown_examples": [],
+    "contaminated": 0,
+    "contamination_rate": 0.0,
+    "duplicates": 0,
+    "duplicate_rate": 0.0,
+    "duplicate_examples": [],
+    "srm_p": 1.0,
+    "blocks": [],
+    "aggregate_only": false
+  },
+  "outcome_lag": {
+    "last_send": "2026-12-08",
+    "lag_days": 7,
+    "elapsed": true,
+    "today": "2026-12-15"
+  },
+  "naive_leader": "B",
+  "verdict": "NO_RELIABLE_DIFFERENCE",
+  "why": null,
+  "simulated": true,
+  "rule": {
+    "decidable_min": 0.6,
+    "el_max_frac_of_baseline": 0.05,
+    "guard_harm_p": 0.8,
+    "guard_pass_p": 0.2,
+    "p_stop": 0.03,
+    "p_switch": 0.97
+  },
+  "spec_sha": "1a48bff8599926aa203ebebaa13e5b66b2ab8a98955f6a2af5d18cbddd72d11c",
+  "cri90": [
+    -0.002825132520925717,
+    0.011398584478277046
+  ],
+  "plain": {
+    "action": "No reliable difference. Choose on cost or brand. The belief stays unresolved.",
+    "chance_b_worse": 0.15862435464851798,
+    "cost_of_wrong_per_1000": 0.3616030485060094,
+    "unit": "replies per 1,000 contacts"
+  }
+}
+{
+  "ok": true,
+  "proposal": {
+    "belief_id": "B2-price-predictability",
+    "from_status": "hypothesis",
+    "to_status": "unresolved",
+    "bet_id": "2026-W48-predictable-bill",
+    "verdict": "NO_RELIABLE_DIFFERENCE",
+    "verdict_sha": "e3bea7a3db2391e8e576f5b9eb4dd17679911a3b4e3fdcf1c5f26e6486b304ec",
+    "scope": {
+      "channel": "cold_email",
+      "period": "2026-12..2027-01",
+      "segment": "b2b_saas_2_20_reps"
+    },
+    "beliefs_version": 1,
+    "statement": "Small outbound teams respond more to a predictable-bill message than to a database-size message.",
+    "simulated": true
+  },
+  "sha": "f7f7f159a209ba640f2e08a6b380a2b0c9b8c8ce917d6eaba6eb774dae4c9d55",
+  "apply_with": "belief-apply projects/03-growth-bet-desk/workspace/lemlist/proposals/belief-f7f7f159a209ba64.json --approve f7f7f159a209ba640f2e08a6b380a2b0c9b8c8ce917d6eaba6eb774dae4c9d55"
+}
+{
+  "ok": true,
+  "memo": "projects/03-growth-bet-desk/workspace/lemlist/memos/2026-12-15/MEMO.md",
+  "html": "projects/03-growth-bet-desk/workspace/lemlist/memos/2026-12-15/memo.html",
+  "facts": 43
+}
+{
+  "ok": true,
+  "beliefs_version": 2,
+  "change": "B2-price-predictability: hypothesis -> unresolved (verdict NO_RELIABLE_DIFFERENCE on 2026-W48-predictable-bill, SIMULATED, approved f7f7f159a209)"
+}
+{
+  "ok": true,
+  "version": 2,
+  "differences": [],
+  "problems": []
+}
+{
+  "version": 2,
+  "beliefs": [
+    {
+      "id": "B1-branching-over-database",
+      "status": "hypothesis",
+      "scope": {
+        "channel": "cold_email",
+        "period": "2026-12..2027-01",
+        "segment": "b2b_saas_2_20_reps"
+      },
+      "statement": "Small outbound teams respond more to adaptive multichannel sequences than to database size as the lead message."
+    },
+    {
+      "id": "B2-price-predictability",
+      "status": "unresolved",
+      "scope": {
+        "channel": "cold_email",
+        "period": "2026-12..2027-01",
+        "segment": "b2b_saas_2_20_reps"
+      },
+      "statement": "Small outbound teams respond more to a predictable-bill message than to a database-size message."
+    },
+    {
+      "id": "B3-human-support",
+      "status": "hypothesis",
+      "scope": {
+        "channel": "cold_email",
+        "period": "2026-12..2027-01",
+        "segment": "b2b_saas_2_20_reps"
+      },
+      "statement": "Offering a named human expert raises engagement from small teams compared with the current self-serve message."
+    },
+    {
+      "id": "B4-setup-simplicity",
+      "status": "hypothesis",
+      "scope": {
+        "channel": "cold_email",
+        "period": "2026-12..2027-01",
+        "segment": "founders_solo"
+      },
+      "statement": "Founders respond more to a guided first campaign than to a feature list."
+    },
+    {
+      "id": "B5-instantly-switchers",
+      "status": "hypothesis",
+      "scope": {
+        "channel": "cold_email",
+        "period": "2026-12..2027-01",
+        "segment": "instantly_comparers"
+      },
+      "statement": "Teams comparing with Instantly respond to a no-lock-in message (only once domain ownership is confirmed)."
+    },
+    {
+      "id": "B6-reliability",
+      "status": "hypothesis",
+      "scope": {
+        "channel": "cold_email",
+        "period": "2026-12..2027-01",
+        "segment": "b2b_saas_2_20_reps"
+      },
+      "statement": "Reliability worries reduce response to automation-heavy messages."
+    }
+  ]
+}

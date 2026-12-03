@@ -1,0 +1,15 @@
+{
+ "_fixture_note": "FIXTURE: verdicts written by hand for the test, not a live skeptic run. ANONYMISED for the public repo: company names, domains, posting URLs/IDs and page wording replaced with consistent fictional ones; structure, dates and counts kept so the tests check the same behaviour.",
+ "reviews": [
+  {
+   "domain": "kuvio.example",
+   "verdict": "keep",
+   "note": "Fixture verdict: SDR post is Kuvio's own (company named on the page); outbound sequences and tools are on the page; posted 2 days ago."
+  },
+  {
+   "domain": "clearledger.example",
+   "verdict": "keep",
+   "note": "Fixture verdict: Head of Sales post is ClearLedger's own; outbound motion stated; the 'Similar jobs' block names other companies and was not used."
+  }
+ ]
+}

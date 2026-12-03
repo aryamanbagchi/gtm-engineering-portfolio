@@ -1,0 +1,21 @@
+{"note": "Seed beliefs for lemlist, written by the builder from Project 1's findings (projects/01-customer-intelligence-by-claude/workspace/lemlist). All start as hypotheses; only judged verdicts can change them.",
+ "beliefs": [
+  {"id": "B1-branching-over-database", "statement": "Small outbound teams respond more to adaptive multichannel sequences than to database size as the lead message.",
+   "scope": {"segment": "b2b_saas_2_20_reps", "channel": "cold_email", "period": "2026-12..2027-01"}, "status": "hypothesis",
+   "qualitative_evidence": ["execution-layer-not-database"], "experimental_evidence": [], "history": [{"version": 1, "status": "hypothesis", "by": "seed"}]},
+  {"id": "B2-price-predictability", "statement": "Small outbound teams respond more to a predictable-bill message than to a database-size message.",
+   "scope": {"segment": "b2b_saas_2_20_reps", "channel": "cold_email", "period": "2026-12..2027-01"}, "status": "hypothesis",
+   "qualitative_evidence": ["bill-creep-drives-instantly-switch"], "experimental_evidence": [], "history": [{"version": 1, "status": "hypothesis", "by": "seed"}]},
+  {"id": "B3-human-support", "statement": "Offering a named human expert raises engagement from small teams compared with the current self-serve message.",
+   "scope": {"segment": "b2b_saas_2_20_reps", "channel": "cold_email", "period": "2026-12..2027-01"}, "status": "hypothesis",
+   "qualitative_evidence": ["human-support-is-the-wedge"], "experimental_evidence": [], "history": [{"version": 1, "status": "hypothesis", "by": "seed"}]},
+  {"id": "B4-setup-simplicity", "statement": "Founders respond more to a guided first campaign than to a feature list.",
+   "scope": {"segment": "founders_solo", "channel": "cold_email", "period": "2026-12..2027-01"}, "status": "hypothesis",
+   "qualitative_evidence": ["complexity-vs-one-session-promise"], "experimental_evidence": [], "history": [{"version": 1, "status": "hypothesis", "by": "seed"}]},
+  {"id": "B5-instantly-switchers", "statement": "Teams comparing with Instantly respond to a no-lock-in message (only once domain ownership is confirmed).",
+   "scope": {"segment": "instantly_comparers", "channel": "cold_email", "period": "2026-12..2027-01"}, "status": "hypothesis",
+   "qualitative_evidence": ["instantly-lockin-and-upsell"], "experimental_evidence": [], "history": [{"version": 1, "status": "hypothesis", "by": "seed"}]},
+  {"id": "B6-reliability", "statement": "Reliability worries reduce response to automation-heavy messages.",
+   "scope": {"segment": "b2b_saas_2_20_reps", "channel": "cold_email", "period": "2026-12..2027-01"}, "status": "hypothesis",
+   "qualitative_evidence": ["workflow-breakage-risk"], "experimental_evidence": [], "history": [{"version": 1, "status": "hypothesis", "by": "seed"}]}
+ ]}

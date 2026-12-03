@@ -1,0 +1,15 @@
+{
+ "_fixture_note": "FIXTURE: angles written by hand from lemlist's Project 1 brief finding IDs. ANONYMISED for the public repo: company names, domains, posting URLs/IDs and page wording replaced with consistent fictional ones; structure, dates and counts kept so the tests check the same behaviour.",
+ "angles": [
+  {
+   "domain": "kuvio.example",
+   "angle_id": "execution-layer-not-database",
+   "reason": "If multichannel sequences are what wins switchers, a team running email, LinkedIn and WhatsApp at 40-60 touches a day is the case to test."
+  },
+  {
+   "domain": "clearledger.example",
+   "angle_id": "no_angle",
+   "reason": "Nothing on the page links to a lemlist finding; the new leader will build the sales motion for a new product."
+  }
+ ]
+}

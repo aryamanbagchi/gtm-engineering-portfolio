@@ -1,0 +1,85 @@
+{
+ "note": "Model calls for the hunch study. Tokens are the subagent total reported by the harness (no input/output split); API-equivalent $ uses tools/model_prices.json 90/10 blend. No API key, no charge.",
+ "calls": [
+  {
+   "step": "overhead probe",
+   "model": "claude-haiku-5-5",
+   "tokens": 71506,
+   "at": "2026-11-18 (CP0)"
+  },
+  {
+   "step": "overhead probe",
+   "model": "claude-sonnet-5-5",
+   "tokens": 71238,
+   "at": "2026-11-18 (CP3)"
+  },
+  {
+   "step": "hunch dev batch (50 items)",
+   "model": "claude-haiku-5-5",
+   "tokens": 77315,
+   "at": "2026-11-18 (CP3)"
+  },
+  {
+   "step": "hunch dev batch (50 items)",
+   "model": "claude-sonnet-5-5",
+   "tokens": 75569,
+   "at": "2026-11-18 (CP3)"
+  },
+  {
+   "step": "hunch FINAL batch 1 (items 1-50)",
+   "model": "claude-haiku-5-5",
+   "tokens": 77478,
+   "tool_uses": 0,
+   "at": "2026-11-18 (CP3 final)"
+  },
+  {
+   "step": "hunch FINAL batch 2 (items 51-100)",
+   "model": "claude-haiku-5-5",
+   "tokens": 78463,
+   "tool_uses": 0,
+   "at": "2026-11-18 (CP3 final)"
+  },
+  {
+   "step": "hunch FINAL batch 3 (items 101-150)",
+   "model": "claude-haiku-5-5",
+   "tokens": 77749,
+   "tool_uses": 0,
+   "at": "2026-11-18 (CP3 final)"
+  },
+  {
+   "step": "hunch FINAL batch 4 (items 151-200)",
+   "model": "claude-haiku-5-5",
+   "tokens": 77976,
+   "tool_uses": 0,
+   "at": "2026-11-18 (CP3 final)"
+  },
+  {
+   "step": "hunch FINAL batch 1 (items 1-50)",
+   "model": "claude-sonnet-5-5",
+   "tokens": 75279,
+   "tool_uses": 0,
+   "at": "2026-11-18 (CP3 final)"
+  },
+  {
+   "step": "hunch FINAL batch 2 (items 51-100)",
+   "model": "claude-sonnet-5-5",
+   "tokens": 75896,
+   "tool_uses": 0,
+   "at": "2026-11-18 (CP3 final)"
+  },
+  {
+   "step": "hunch FINAL batch 3 (items 101-150)",
+   "model": "claude-sonnet-5-5",
+   "tokens": 75717,
+   "tool_uses": 0,
+   "at": "2026-11-18 (CP3 final)"
+  },
+  {
+   "step": "hunch FINAL batch 4 (items 151-200)",
+   "model": "claude-sonnet-5-5",
+   "tokens": 75465,
+   "tool_uses": 0,
+   "at": "2026-11-18 (CP3 final)"
+  }
+ ]
+}

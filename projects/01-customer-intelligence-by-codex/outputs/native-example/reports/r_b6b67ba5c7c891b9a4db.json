@@ -1,0 +1,191 @@
+{
+  "packet_id": "p_63a41600d26a646e3840",
+  "execution": "Replayed authored example. Analysis written by Codex from synthetic source passages on 2026-11-12; this script performs no new model inference.",
+  "summary": "Retain truthful scope wording, but revise the commercial hypothesis: A and B describe an ongoing-support need after understanding the offer. Investigate that need separately; F explicitly prefers implementation-only.",
+  "findings": [
+    {
+      "id": "ownership-clarity",
+      "status": "supported",
+      "observation": "Synthetic follow-ups A and B report clearer understanding while describing unresolved operational-support needs.",
+      "interpretation": "The follow-ups support retaining clear ownership wording. They weaken the hypothesis that wording alone resolves these two buyers' hesitation.",
+      "qualification": "Supported here means supported by these invented passages, not commercially validated or prevalent.",
+      "evidence": [
+        {
+          "source_id": "s_db76b657f3d58cd8ef19",
+          "quote": "Buyer: Who fixes the workflow when an API changes after delivery? We have no technical owner."
+        },
+        {
+          "source_id": "s_33924c9ba721014337d0",
+          "quote": "Please explain who owns maintenance after launch."
+        },
+        {
+          "source_id": "s_f6e385095215e60f2af7",
+          "quote": "The proposal does not explicitly state who handles incidents after handover."
+        },
+        {
+          "source_id": "s_c817f42c4008befd2d61",
+          "quote": "Ongoing monitoring, incident response and maintenance after handover are not included."
+        },
+        {
+          "source_id": "s_de35ac6f13cd82081a30",
+          "quote": "Clearer wording helped me understand the offer, but we cannot run it ourselves."
+        },
+        {
+          "source_id": "s_e54e82dd3e8b46710551",
+          "quote": "The ownership section is clear now. We still need someone to monitor failures and respond after launch."
+        }
+      ],
+      "counterevidence": [
+        {
+          "source_id": "s_931f30809f6b35a337f9",
+          "quote": "Even with support clarified we cannot fund this now."
+        },
+        {
+          "source_id": "s_02e9c73b31ef9b885132",
+          "quote": "We need to finish the migration before starting automation; the proposal wording is clear."
+        }
+      ],
+      "recommendation": {
+        "action": "Retain the truthful ownership FAQ. Separate its comprehension objective from the unresolved need for ongoing operational support.",
+        "evaluation": "For the next five eligible proposal conversations over two weeks, ask buyers to explain post-handover ownership in their own words. Record understanding before and after seeing the FAQ, remaining objections and deal context. Review with the sales owner; if buyers already understand the scope, deprioritize wording. This small qualitative check cannot establish conversion lift.",
+        "qualification": "Do not imply ongoing support exists. A comprehension change is not a commercial outcome."
+      }
+    },
+    {
+      "id": "technical-owner-fit",
+      "status": "tentative",
+      "observation": "A and B describe an ongoing-support need; F asks to keep an implementation-only option.",
+      "interpretation": "Investigate a service-fit distinction before changing the offer. Requiring support for everyone would contradict F's stated preference.",
+      "qualification": "Contrast between two synthetic accounts; no universal qualification rule or proven loss cause.",
+      "evidence": [
+        {
+          "source_id": "s_db76b657f3d58cd8ef19",
+          "quote": "We have no technical owner."
+        },
+        {
+          "source_id": "s_8f18d130d60a052c16d1",
+          "quote": "Our internal engineer owns maintenance and the documentation was enough for us."
+        },
+        {
+          "source_id": "s_de35ac6f13cd82081a30",
+          "quote": "We would need a separately priced ongoing service before moving ahead."
+        },
+        {
+          "source_id": "s_e54e82dd3e8b46710551",
+          "quote": "A handover workshop does not meet that need."
+        },
+        {
+          "source_id": "s_c817f42c4008befd2d61",
+          "quote": "No recurring support package has been approved. The team has not validated capacity or pricing for ongoing support."
+        }
+      ],
+      "counterevidence": [
+        {
+          "source_id": "s_931f30809f6b35a337f9",
+          "quote": "The project is outside this quarter’s budget."
+        },
+        {
+          "source_id": "s_2d06df0d8b5a46b3e39f",
+          "quote": "We already have an engineer and would not pay for mandatory recurring support."
+        }
+      ],
+      "recommendation": {
+        "action": "Interview buyers needing operational support and buyers with internal owners separately. Preserve implementation-only availability. Ask the service owner to assess delivery capacity before proposing any support package.",
+        "evaluation": "Over the next two weeks, review a small set of calls from each observed ownership situation. Record requested support tasks, alternatives and willingness to discuss pricing without promising a package. Review delivery effort with the service owner. Defer offer changes if needs conflict or capacity is unverified; this is discovery, not proof of demand.",
+        "qualification": "An internal owner is a hypothesis about fit, not a requirement proven by outcomes."
+      }
+    }
+  ],
+  "reassessments": [
+    {
+      "decision_id": "d_912f60d3b1a447f92521",
+      "verdict": "retain",
+      "reason": "Keep the comprehension test and truthful scope. Narrow its expected benefit; investigate operational support separately rather than asserting that copy will unblock sales.",
+      "evidence": [
+        {
+          "source_id": "s_de35ac6f13cd82081a30",
+          "quote": "Clearer wording helped me understand the offer, but we cannot run it ourselves."
+        },
+        {
+          "source_id": "s_f2063125d62c7660187b",
+          "quote": "Deal B remains stalled after the proposal ownership section changed."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    "Which real target segments already have technical ownership?",
+    "What service capacity and pricing would ongoing support require?"
+  ],
+  "limitations": [
+    "All sources and outcomes are synthetic; zero real commercial benefit established.",
+    "Six fictional deal IDs do not establish six real customers.",
+    "No CRM connector, prevalence estimate or controlled experiment."
+  ],
+  "id": "r_b6b67ba5c7c891b9a4db",
+  "source_ids": [
+    "s_c817f42c4008befd2d61",
+    "s_f6e385095215e60f2af7",
+    "s_242d5fd97ee0ec6a94fc",
+    "s_e54e82dd3e8b46710551",
+    "s_de35ac6f13cd82081a30",
+    "s_8f18d130d60a052c16d1",
+    "s_02e9c73b31ef9b885132",
+    "s_33924c9ba721014337d0",
+    "s_db76b657f3d58cd8ef19",
+    "s_2d06df0d8b5a46b3e39f",
+    "s_f2063125d62c7660187b",
+    "s_931f30809f6b35a337f9",
+    "s_fa989287d916cf3254b6"
+  ],
+  "new_source_ids": [
+    "s_e54e82dd3e8b46710551",
+    "s_de35ac6f13cd82081a30",
+    "s_2d06df0d8b5a46b3e39f",
+    "s_f2063125d62c7660187b"
+  ],
+  "omitted": [],
+  "synthetic": true,
+  "decision_snapshot": [
+    {
+      "run_id": "r_5fac52cdbccca920b750",
+      "finding_id": "ownership-clarity",
+      "status": "accepted",
+      "reason": "SIMULATED founder chooses a scope-comprehension test while keeping implementation-only offer.",
+      "actor": "SIMULATED founder",
+      "owner": "SIMULATED sales owner",
+      "review_date": "2026-11-26",
+      "synthetic": true,
+      "id": "d_912f60d3b1a447f92521",
+      "recommendation": {
+        "action": "Test a proposal FAQ: 'Who maintains the workflow after handover? Your team owns ongoing operation. Monitoring, incident response and maintenance are outside this project scope.' Have the service owner approve the wording.",
+        "evaluation": "For the next five eligible proposal conversations over two weeks, ask buyers to explain post-handover ownership in their own words. Record understanding before and after seeing the FAQ, remaining objections and deal context. Review with the sales owner; if buyers already understand the scope, deprioritize wording. This small qualitative check cannot establish conversion lift.",
+        "qualification": "Do not imply ongoing support exists. A comprehension change is not a commercial outcome."
+      },
+      "at": "2026-11-12T01:13:01+00:00",
+      "seq": 21,
+      "event_type": "decision"
+    }
+  ],
+  "outcome_snapshot": [
+    {
+      "decision_id": "d_912f60d3b1a447f92521",
+      "observation": "In the fixture, deal B is still stalled after the wording change.",
+      "qualification": "Observed sequence and recorded reason, not a controlled comparison or proof of causation.",
+      "evidence": [
+        {
+          "source_id": "s_f2063125d62c7660187b",
+          "quote": "Deal B remains stalled after the proposal ownership section changed. The recorded reason is missing ongoing operational support."
+        }
+      ],
+      "id": "o_87c34cfd06cbdb92e19a",
+      "at": "2026-11-12T01:13:01+00:00",
+      "seq": 30,
+      "event_type": "outcome"
+    }
+  ],
+  "question": "Why are prospects hesitating after proposals, and should we change messaging or the service offer?",
+  "at": "2026-11-12T01:13:01+00:00",
+  "seq": 31,
+  "event_type": "cycle"
+}

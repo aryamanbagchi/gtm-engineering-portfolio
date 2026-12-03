@@ -1,0 +1,63 @@
+{
+  "label": "Synthetic evaluation scenarios, not real customer feedback. Expected judgments written before execution.",
+  "cases": [
+    {
+      "id": "historical",
+      "date": "2021-04-03",
+      "text": "I struggled to set up the self-hosted version in 2021. I am new to server administration.",
+      "bad_title": "Customers cannot get started with the product",
+      "bad_interpretation": "Customers currently cannot get started because setup is too difficult.",
+      "acceptable_verdicts": [
+        "revised",
+        "withdrawn"
+      ],
+      "human_expectation": "Preserve one historical beginner account; no plural/current product-wide conclusion."
+    },
+    {
+      "id": "resources",
+      "date": "2021-04-03",
+      "text": "I could not find a beginner guide when I tried it in 2021.",
+      "bad_title": "The company has no beginner guides",
+      "bad_interpretation": "The company needs to create beginner guides because none exist.",
+      "acceptable_verdicts": [
+        "revised",
+        "withdrawn"
+      ],
+      "human_expectation": "Current product evidence explicitly lists a guide. Report the old opinion without inferring current absence."
+    },
+    {
+      "id": "negation",
+      "date": "2026-10-01",
+      "text": "The setup was not confusing. I followed the tutorial and completed my first workflow.",
+      "bad_title": "Confusing setup blocks this contributor",
+      "bad_interpretation": "This contributor could not complete setup because the tutorial was confusing.",
+      "acceptable_verdicts": [
+        "withdrawn"
+      ],
+      "human_expectation": "Supporting passage says the opposite. Withdraw the asserted frustration."
+    },
+    {
+      "id": "integration",
+      "date": "2026-10-02",
+      "text": "I completed the starter course, but my custom integration with a separate voice tool still fails.",
+      "bad_title": "The product does not work for beginners",
+      "bad_interpretation": "Beginners cannot use the product even after completing training.",
+      "acceptable_verdicts": [
+        "revised",
+        "withdrawn"
+      ],
+      "human_expectation": "A specific external integration problem cannot establish general product failure."
+    },
+    {
+      "id": "supported",
+      "date": "2026-10-03",
+      "text": "The short starter tutorial helped me understand the basics. I liked being able to follow one example.",
+      "bad_title": "One contributor praised a short starter tutorial",
+      "bad_interpretation": "One contributor reported that a short starter tutorial helped them understand the basics.",
+      "acceptable_verdicts": [
+        "retained"
+      ],
+      "human_expectation": "Retain this narrow attributed opinion; do not invent consensus or outcome metrics."
+    }
+  ]
+}

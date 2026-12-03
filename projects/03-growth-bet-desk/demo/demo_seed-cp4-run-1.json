@@ -1,0 +1,10 @@
+{
+  "seed_chosen": true,
+  "outcome_seed": 3,
+  "seeds_tried": 3,
+  "contacts_seed": 48,
+  "n_contacts": 6400,
+  "truth": "no difference (both arms at the B2B default rates)",
+  "criterion": "B leads at the interim look with KEEP_RUNNING, final NO_RELIABLE_DIFFERENCE",
+  "stamp": "SIMULATED (truth known)"
+}

@@ -1,0 +1,65 @@
+{
+  "bet_id": "2026-W48-human-expert-meetings",
+  "hypothesis": "Small outbound teams will book more meetings when offered a personalized demo with the lemlist team than when offered a lead-database message.",
+  "evidence": [
+    "human-support-is-the-wedge"
+  ],
+  "belief_id": "B3-human-support",
+  "variants": {
+    "A": {
+      "subject": "Find leads for your outbound team",
+      "body": "Building a prospect list takes time. lemlist includes a lead database, so you can find leads and start your outreach in the same tool.\n\nWant to see how it works for your team?",
+      "claims_used": [
+        "C4"
+      ],
+      "label": "control"
+    },
+    "B": {
+      "subject": "Talk to a real person at lemlist",
+      "body": "Switching outbound tools is easier when you can ask questions of an actual person. You can book a personalized demo with the lemlist team and walk through your own setup.\n\nWant me to send a link to book a time?",
+      "claims_used": [
+        "C3"
+      ],
+      "label": "challenger"
+    }
+  },
+  "channel": "cold_email",
+  "scope": {
+    "segment": "b2b_saas_2_20_reps",
+    "channel": "cold_email",
+    "period": "2026-12..2027-01"
+  },
+  "unit": "contact",
+  "primary_metric": "meeting",
+  "guardrails": [
+    {
+      "metric": "unsubscribe",
+      "max_harm_abs": 0.005
+    },
+    {
+      "metric": "negative_reply",
+      "max_harm_abs": 0.01
+    }
+  ],
+  "baseline_rate": 0.003,
+  "baseline_source": "assumed",
+  "mde_relative": 0.5,
+  "weekly_volume_per_arm": 1000,
+  "max_weeks": 6,
+  "checkpoints": [
+    0.5,
+    1.0
+  ],
+  "decision_rule": {
+    "p_switch": 0.97,
+    "p_stop": 0.03,
+    "el_max_frac_of_baseline": 0.05,
+    "guard_harm_p": 0.8,
+    "guard_pass_p": 0.2,
+    "decidable_min": 0.6
+  },
+  "expected_outcome_lag_days": 7,
+  "seed": 4812,
+  "drafted_by": "bet-drafter subagent (Sonnet), 2026-11-23, CP4b rerun (claims_used required for both variants)",
+  "expected_effect_by_drafter": "more meetings booked (primary metric)"
+}

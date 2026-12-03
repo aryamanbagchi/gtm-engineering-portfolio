@@ -1,0 +1,5 @@
+{"name": "generic", "untested": false,
+ "note": "Generic per-contact CSV: contact_id, arm_sent (A/B), sent_at (YYYY-MM-DD), one 0/1 column per metric. Aggregate mode: arm, sent, sent_at, one count column per metric.",
+ "columns": {"contact_id": "contact_id", "arm_sent": "arm_sent", "sent_at": "sent_at", "arm": "arm", "sent": "sent", "stamp": "stamp",
+             "reply": "reply", "positive_reply": "positive_reply", "click": "click", "open": "open", "meeting": "meeting",
+             "unsubscribe": "unsubscribe", "negative_reply": "negative_reply", "spam_complaint": "spam_complaint"}}

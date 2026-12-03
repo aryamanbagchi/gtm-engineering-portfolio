@@ -1,0 +1,22 @@
+{
+  "title": "Deal B · observed outcome",
+  "kind": "deal_outcome",
+  "text": "Deal B remains stalled after the proposal ownership section changed. The recorded reason is missing ongoing operational support. This is an observation in a synthetic scenario, not a controlled experiment.",
+  "deal_id": "deal-b",
+  "segment": "Small B2B services",
+  "published_at": "2026-10-16",
+  "visibility": "internal",
+  "synthetic": true,
+  "unit": "feedback_item",
+  "collection_group": "deal-b",
+  "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result.",
+  "role": "customer",
+  "id": "s_f2063125d62c7660187b",
+  "collected_at": "2026-11-12T01:13:01+00:00",
+  "previous_version": null,
+  "possible_duplicate": null,
+  "text_sha256": "3e63b28aff3056646e783efb02d8779e428949e022ce138f492798055a1d8f3d",
+  "at": "2026-11-12T01:13:01+00:00",
+  "seq": 26,
+  "event_type": "source"
+}

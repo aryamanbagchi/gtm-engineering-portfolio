@@ -1,0 +1,361 @@
+{
+ "target": "lemlist",
+ "status": "CONFIRMED by Aryaman on 16 Nov 2026 (with CP1 review must-fixes 1-4). Recorded as rules/v1.json by desk.py init.",
+ "drafted_from": [
+  "projects/01-customer-intelligence-by-claude/workspace/lemlist/BRIEF.md (run r_65abd40a604ed7a2, 2026-11-15)",
+  "projects/01-customer-intelligence-by-claude/workspace/lemlist/COMPANY.md",
+  "projects/02-buying-signals/review/00-feasibility-REVIEW.md",
+  "projects/02-buying-signals/review/01-icp-and-scoring-REVIEW.md"
+ ],
+ "product_summary": "Outbound sales platform: lead database + multichannel sequences (email, LinkedIn, calls, WhatsApp, SMS) + deliverability. Sold to B2B sales teams, SDRs, founders and agencies; segment in the brief: small B2B outbound teams (2-20 sellers) at B2B SaaS companies and lead-gen agencies.",
+ "fit": {
+  "max_points": 40,
+  "unknown_scores_zero": true,
+  "evidence_required": "Every fit point needs a verbatim quote (>=5 words) from a saved snapshot of the company's own job post or website, or a structured provider field. No evidence = 0 points, shown as 'unknown'.",
+  "rules": [
+   {
+    "id": "b2b_seller",
+    "points": 10,
+    "test": "Company sells to businesses (customers described as companies, teams, banks, retailers, etc.)."
+   },
+   {
+    "id": "outbound_motion",
+    "points": 10,
+    "test": "Post or site describes cold/outbound prospecting, sequences, or SDR/BDR pipeline generation done by the company itself."
+   },
+   {
+    "id": "size_small",
+    "points": 8,
+    "test": "Stated headcount 1-50, or provider headcount 1-50."
+   },
+   {
+    "id": "size_mid",
+    "points": 5,
+    "test": "Stated or provider headcount 51-200. (size_small and size_mid are mutually exclusive.)"
+   },
+   {
+    "id": "multichannel_need",
+    "points": 6,
+    "test": "Outreach named on two or more channels lemlist sequences cover: email, LinkedIn, phone/calls, WhatsApp, SMS. May share its quote with outbound_motion: the two rules test different things (doing outbound vs. how many channels). This is the ONLY allowed quote-sharing pair."
+   },
+   {
+    "id": "uses_outbound_tooling",
+    "points": 6,
+    "test": "Post names any sequencing or prospecting-data tool (competitor or not), showing tool-based outbound. Evidence must come from the company's own site or a DIFFERENT post than any hiring_outbound post that already earns tool_named (CP1 review must-fix 1: one line of evidence never counts twice)."
+   },
+   {
+    "id": "outbound_agency",
+    "points": 4,
+    "test": "Company is a lead-gen / outsourced-SDR / outbound agency hiring for ITSELF. lemlist's brief names lead-gen agencies as a core audience, so this ADDS fit; it is never an exclusion."
+   }
+  ],
+  "rule_sum_note": "Rules can sum to 44; fit is capped at 40.",
+  "thresholds": {
+   "min_fit_to_rank": 15,
+   "min_fit_for_sales_leader_hiring": 20,
+   "min_fit_for_funding_without_other_signal": 30
+  },
+  "one_quote_one_rule": "A quote supports at most one fit rule (except the outbound_motion + multichannel_need pair) and at most one signal component."
+ },
+ "signals": {
+  "max_points": 60,
+  "decay": "contribution = weight * 0.5 ** (age_days / half_life_days); 0 and listed as expired when age_days > max_age_days",
+  "age_days": "integer days between the posted date (UTC calendar date) and the run date (UTC calendar date)",
+  "types": {
+   "hiring_outbound": {
+    "weight": 30,
+    "half_life_days": 30,
+    "max_age_days": 90,
+    "type_cap": 35,
+    "titles": "SDR, BDR, Sales/Business Development Representative, Outbound, Growth (sales-side), Lead Generation, Appointment Setter, SDR Manager"
+   },
+   "tool_named": {
+    "weight": 8,
+    "half_life_days": 30,
+    "max_age_days": 90,
+    "type_cap": 8,
+    "rule": "Bonus attached to a hiring_outbound post that names a competitor tool. Ages with that post. lemlist itself never adds score: it sets mentions_lemlist (neutral flag) or probable_existing_customer.",
+    "tools": [
+     "Apollo",
+     "Instantly",
+     "Smartlead",
+     "Outreach",
+     "Salesloft",
+     "La Growth Machine",
+     "HeyReach",
+     "Reply.io",
+     "Woodpecker"
+    ]
+   },
+   "sales_leader_hiring": {
+    "weight": 18,
+    "half_life_days": 45,
+    "max_age_days": 120,
+    "type_cap": 18,
+    "titles": "Head of Sales, VP Sales, Sales Director, first sales hire / Founding AE, Head of Growth (sales-side)",
+    "gate": "counts only when fit_score >= min_fit_for_sales_leader_hiring (20)"
+   },
+   "funding": {
+    "weight": 12,
+    "half_life_days": 60,
+    "max_age_days": 180,
+    "type_cap": 12,
+    "stages": [
+     "pre_seed",
+     "seed",
+     "series_a"
+    ],
+    "gate": "BONUS ONLY: counts when the account also has a live hiring_outbound or sales_leader_hiring signal, or fit_score >= 30. Otherwise the account goes to the Watch list, not the ranked list.",
+    "collection_limit": "max 1 Fireround page (50 rows) per run; built last; cut first if credits are tight"
+   }
+  },
+  "multipliers": {
+   "undated": "No posted date: no decay; contribution = 0.5 * weight; labelled 'undated'.",
+   "approximate_date": "Relative dates ('13 days ago') are anchored to fetched_at and given +1 day (treated as older), labelled 'approximate'.",
+   "board_status_unverified": 0.8,
+   "board_status_open": 1.0,
+   "skeptic_downgrade": 0.5,
+   "board_status_unknown": 0.8
+  },
+  "account_caps": {
+   "inferred_slug_domain": "When domain_source = inferred_slug, signal_score is capped at 30 (half of 60) until the domain is verified by the company's own page or a provider.",
+   "total": 60
+  },
+  "dedupe": "One signal per company per role family per run: the same title posted in several cities counts once (freshest posting kept, the others listed as duplicates).",
+  "rounding": "Decimal with ROUND_HALF_UP to 0.1 at each contribution, then summed (never Python round())."
+ },
+ "score": {
+  "formula": "score = fit_score (0-40) + signal_score (0-60), each rounded to 1 decimal after summing rounded contributions",
+  "tie_break": [
+   "score desc",
+   "freshest live signal date desc",
+   "domain asc"
+  ],
+  "ranked_list": "not excluded AND fit_score >= 15 AND at least one live non-funding signal (or funding allowed by its gate)",
+  "attention_threshold": 50,
+  "skeptic_review": "top 15 ranked + every account with score 40-55 (borderline band)"
+ },
+ "domains": {
+  "domain_source_values": [
+   "board",
+   "provider",
+   "company_page",
+   "inferred_slug",
+   "search"
+  ],
+  "normalise": "lowercase; strip scheme, www., ports, paths, query strings and tracking parameters; reduce to registrable domain (careers.acme.com -> acme.com)",
+  "blocked_hosts": [
+   "pr.report",
+   "prnewswire.com",
+   "globenewswire.com",
+   "businesswire.com",
+   "accessnewswire.com",
+   "einpresswire.com",
+   "indeed.com",
+   "glassdoor.com",
+   "linkedin.com",
+   "workable.com",
+   "jobs.workable.com",
+   "apply.workable.com",
+   "greenhouse.io",
+   "lever.co",
+   "ashbyhq.com",
+   "smartrecruiters.com",
+   "myworkdayjobs.com",
+   "icims.com",
+   "facebook.com",
+   "instagram.com",
+   "youtube.com",
+   "crunchbase.com",
+   "fireround.dev",
+   "techcrunch.com",
+   "tech.eu",
+   "bamboohr.com",
+   "recruitee.com",
+   "teamtailor.com",
+   "personio.de",
+   "personio.com",
+   "breezy.hr",
+   "jazzhr.com",
+   "wellfound.com",
+   "workatastartup.com",
+   "ycombinator.com",
+   "welcometothejungle.com",
+   "otta.com",
+   "builtin.com"
+  ],
+  "blocked_match": "registrable domain after normalising (jobs.ashbyhq.com -> ashbyhq.com)"
+ },
+ "exclusions_before_scoring": [
+  {
+   "code": "self",
+   "rule": "domain is lemlist.com or a lemlist subdomain"
+  },
+  {
+   "code": "competitor_or_adjacent_vendor",
+   "rule": "named competitor (Instantly, Apollo, La Growth Machine, Smartlead, Outreach, Salesloft, HeyReach, Reply.io, Woodpecker) OR company sells outbound / sales-data / AI-SDR tooling",
+   "named_domains": [
+    "instantly.ai",
+    "apollo.io",
+    "lagrowthmachine.com",
+    "smartlead.ai",
+    "outreach.io",
+    "salesloft.com",
+    "heyreach.io",
+    "reply.io",
+    "woodpecker.co"
+   ]
+  },
+  {
+   "code": "known_public_customer",
+   "rule": "named on lemlist's own site as a customer",
+   "note": "PUBLIC COPY: fictional stand-ins for the customers named in lemlist's homepage case studies (Project 1 sources-company.json). Domains are INFERRED until checked; they still exclude, and DESK.md shows them as inferred.",
+   "domains": [
+    {
+     "domain": "voicelab.example",
+     "status": "inferred"
+    },
+    {
+     "domain": "spendwise.example",
+     "status": "inferred"
+    },
+    {
+     "domain": "ledgerlane.example",
+     "status": "inferred"
+    }
+   ]
+  },
+  {
+   "code": "staffing_on_behalf",
+   "rule": "staffing / recruiting / outsourcing marketplace posting for an UNNAMED client: the real buyer is unknown"
+  },
+  {
+   "code": "title_false_positive",
+   "rule": "title matched a keyword but is not a sales role: radio/telecom 'SDR' (DSP, RF, software-defined radio), place names ('Hilton Head'), enablement/trainer roles, retail 'Sales Advisor/Associate' in stores, inbound-only SDR roles"
+  },
+  {
+   "code": "blocked_domain_host",
+   "rule": "only domain found is a press-release, aggregator, job-board or social host"
+  },
+  {
+   "code": "company_unresolved",
+   "rule": "no company name and no usable domain after board-slug parsing"
+  }
+ ],
+ "after_scoring_outcomes": [
+  {
+   "code": "stale_or_evergreen",
+   "rule": "posted_at older than 365 days but still listed open, OR same company+title seen in earlier runs for longer than max_age_days (from run 2)"
+  },
+  {
+   "code": "signal_expired",
+   "rule": "every signal on the account is older than its max_age_days"
+  },
+  {
+   "code": "below_fit_threshold",
+   "rule": "fit_score < 15, or a sales_leader_hiring-only account with fit < 20"
+  },
+  {
+   "code": "funding_only_watch",
+   "rule": "funding is the only live signal and fit < 30 -> Watch list (shown, not ranked)"
+  },
+  {
+   "code": "probable_existing_customer",
+   "rule": "a post names lemlist as THE tool used or required (not one item in an 'X, Y, lemlist or similar' list) -> 'Probably already lemlist customers' section with evidence link; not scored"
+  },
+  {
+   "code": "duplicate_merged",
+   "rule": "same role family at the same company in several postings or under several company spellings -> merged, not dropped"
+  },
+  {
+   "code": "not_evaluated_budget",
+   "rule": "candidate not scraped this run because the scrape budget ran out (pre-rank by signal-only score). Shown as a count, never as dropped."
+  },
+  {
+   "code": "no_verified_signal",
+   "rule": "account evaluated but none of its signals has a verified quote"
+  }
+ ],
+ "skeptic_reason_codes": [
+  "skeptic_not_in_snapshot",
+  "skeptic_wrong_company",
+  "skeptic_repost",
+  "skeptic_stale",
+  "skeptic_competitor_or_vendor",
+  "skeptic_existing_customer",
+  "skeptic_staffing_on_behalf",
+  "skeptic_not_a_sales_role"
+ ],
+ "angles": {
+  "rule": "Each kept account gets exactly one of these IDs, or 'no_angle'. The model may not invent an angle or a product claim. The angle line must stay conditional, because the source findings are hedged in the brief.",
+  "allowed_ids": [
+   "execution-layer-not-database",
+   "bill-creep-drives-instantly-switch",
+   "human-support-is-the-wedge",
+   "complexity-vs-one-session-promise",
+   "instantly-lockin-and-upsell",
+   "workflow-breakage-risk"
+  ],
+  "excluded_ids": {
+   "deliverability-at-scale-gap": "dropped by the Project 1 skeptic; not an angle"
+  },
+  "hints_not_rules": {
+   "post names Instantly": [
+    "instantly-lockin-and-upsell",
+    "bill-creep-drives-instantly-switch"
+   ],
+   "post names Apollo or a data tool, or multichannel incl. LinkedIn/WhatsApp": [
+    "execution-layer-not-database"
+   ],
+   "founder-led / first sales hire / tiny team": [
+    "complexity-vs-one-session-promise",
+    "human-support-is-the-wedge"
+   ],
+   "new sales leader building a team": [
+    "human-support-is-the-wedge",
+    "execution-layer-not-database"
+   ]
+  }
+ },
+ "run_limits": {
+  "firecrawl_calls_max": 60,
+  "model_extractions_max": 40,
+  "credit_guard": 300,
+  "on_guard": "stop collecting, score what is in hand, print 'stopped at credit guard', log credits per step in DESK.md",
+  "scrape_budget": 30
+ },
+ "personal_data": {
+  "allowed": "company name, domain, country, role titles, dates, verbatim company-level quotes",
+  "rejected_fields": [
+   "person_name",
+   "first_name",
+   "last_name",
+   "full_name",
+   "email",
+   "phone",
+   "mobile",
+   "linkedin_url",
+   "profile_url",
+   "twitter",
+   "address"
+  ],
+  "note": "Quotes are also screened: a quote containing an email address or phone number is rejected."
+ },
+ "geography": "No country filter in v1; country recorded for the founder to filter.",
+ "target_domain": "lemlist.com",
+ "exclusions_by_domain": {},
+ "flags": {
+  "mentions_lemlist": "a post or page mentions lemlist as one option among tools (e.g. 'Apollo, Lemlist, Instantly o similar'): neutral flag shown in the table; adds no score"
+ },
+ "prerank": {
+  "rule": "Before any scraping, order candidates by signal-only score from search rows (no fit, no gates, no quotes). Scrape only the top scrape_budget accounts without existing fit evidence. Funding-only candidates are not scraped (they go to Watch).",
+  "scrape_budget": 30
+ },
+ "review_answers_cp1": {
+  "leader_only_accounts": "ranked (ClearLedger-type stays visible below the 50 line)",
+  "hiring_max_age": "90 days kept",
+  "company_unresolved": "no credits spent resolving in v1",
+  "agency_share": "report at CP3"
+ },
+ "_fixture_note": "FIXTURE COPY of the confirmed lemlist ICP (workspace/lemlist/ICP.json, 16 Nov 2026) so tests run without the git-ignored workspace. ANONYMISED for the public repo: company names, domains, posting URLs/IDs and page wording replaced with consistent fictional ones; structure, dates and counts kept so the tests check the same behaviour."
+}

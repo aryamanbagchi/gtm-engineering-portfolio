@@ -1,0 +1,24 @@
+{
+  "source": "platform.claude.com/docs/en/about-claude/pricing (list prices, standard API, prompts up to 100k tokens)",
+  "checked": "2026-11-17",
+  "assumption": {
+    "input_share": 0.9,
+    "text": "blended at 90% input / 10% output tokens, list prices, no cache or batch discount (agent runs are mostly input/context, so this is a rough upper-middle estimate)"
+  },
+  "models": {
+    "claude-opus-5-5": {
+      "input": 4.0,
+      "output": 20.0
+    },
+    "claude-sonnet-5-5": {
+      "input": 2.0,
+      "output": 10.0
+    },
+    "claude-haiku-5-5": {
+      "input": 0.1,
+      "output": 0.5
+    }
+  },
+  "copied_from": "projects/02-buying-signals/tools/model_prices.json on 2026-11-18 (unchanged values)",
+  "note_p3": "Project 3 makes no paid calls: models run as Claude Code subagents on Aryaman's plan. These prices only give an API-equivalent $ figure."
+}

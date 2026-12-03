@@ -1,0 +1,22 @@
+{
+  "title": "Deal B · sales call",
+  "kind": "sales_call",
+  "text": "Buyer: The implementation sounds useful, but we do not want an unsupported workflow. Please explain who owns maintenance after launch.",
+  "deal_id": "deal-b",
+  "segment": "Small B2B services",
+  "published_at": "2026-10-01",
+  "visibility": "internal",
+  "synthetic": true,
+  "unit": "feedback_item",
+  "collection_group": "deal-b",
+  "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result.",
+  "role": "customer",
+  "id": "s_33924c9ba721014337d0",
+  "collected_at": "2026-11-12T01:13:01+00:00",
+  "previous_version": null,
+  "possible_duplicate": null,
+  "text_sha256": "edb5618625bc417c13957a5c38fda6c955fc759ea4f98d897113d5b70a9ee6d5",
+  "at": "2026-11-12T01:13:01+00:00",
+  "seq": 10,
+  "event_type": "source"
+}

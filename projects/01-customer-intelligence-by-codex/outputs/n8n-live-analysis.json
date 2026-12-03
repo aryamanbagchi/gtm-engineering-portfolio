@@ -1,0 +1,880 @@
+{
+  "id": "run_fe81733004674654",
+  "created_at": "2026-11-11T20:25:50.845428+00:00",
+  "status": "completed",
+  "mode": "openai",
+  "stage": "Saved",
+  "prompt_version": "evidence-first-v2-passage-selection",
+  "snapshot": {
+    "id": "study_c6981f0cf618477e",
+    "created_at": "2026-11-11T20:20:34.269208+00:00",
+    "company": {
+      "name": "n8n · Public evidence study",
+      "audience": "Exploratory segment: people learning workflow automation, including technically inexperienced builders. This is a researcher-selected segment, not a verified company-wide ICP.",
+      "context": "Compare current supplied homepage messaging with a small purposive collection of historical public forum posts. Include helpful resources and maintenance trade-offs; do not treat old complaints as current facts. No commercial outcomes are measured."
+    },
+    "sources": [
+      {
+        "title": "n8n · Homepage positioning",
+        "kind": "homepage",
+        "text": "n8n is the platform for agents and workflows you can follow.\n\nOpen any step, see what it does, and explain to anyone who runs it.",
+        "url": "https://n8n.io/",
+        "published_at": "",
+        "collected_at": "2026-11-12",
+        "provenance": "Selected verbatim excerpt retrieved with Firecrawl on 12 November 2026; not a full page. Retriever cache timestamp: 2026-11-11T19:08:31.265Z. Official product source excerpt; describes supplied messaging, not independent performance verification. No affiliation or endorsement. Copyright remains with n8n.",
+        "synthetic": false,
+        "unit": "document",
+        "collection_group": "",
+        "retrieved_at": "2026-11-11T20:20:34.279236+00:00",
+        "raw_response_sha256": null,
+        "ingestion": "supplied text preserved verbatim",
+        "resolved_url": "https://n8n.io/",
+        "role": "company",
+        "id": "src_74c32ce3207749769956",
+        "text_sha256": "5409f22abfc4a146c7edc62b0bf1a853132bed9faf4b7c2009ac2ef900fbcfc0"
+      },
+      {
+        "title": "n8n · Current hosting documentation",
+        "kind": "product_docs",
+        "text": "You can self-host n8n on your own infrastructure, on-premises, or in a private cloud, using Docker Compose, one-line setup, or other deployment methods.",
+        "url": "https://docs.n8n.io/hosting/",
+        "published_at": "",
+        "collected_at": "2026-11-12",
+        "provenance": "Selected verbatim excerpt retrieved with Firecrawl on 12 November 2026; not a full page. Retriever cache timestamp: 2026-11-11T10:36:39.410Z. Official product source excerpt; describes supplied messaging, not independent performance verification. No affiliation or endorsement. Copyright remains with n8n.",
+        "synthetic": false,
+        "unit": "document",
+        "collection_group": "",
+        "retrieved_at": "2026-11-11T20:20:34.281614+00:00",
+        "raw_response_sha256": null,
+        "ingestion": "supplied text preserved verbatim",
+        "resolved_url": "https://docs.n8n.io/hosting/",
+        "role": "company",
+        "id": "src_f6a63725b97a6848ac99",
+        "text_sha256": "1614b03aefd8d2a7acd61951de75bfe486f9fffc9bfd2d3f8117f1e56b79276c"
+      },
+      {
+        "title": "forum-user-17 · Historical self-hosting barrier",
+        "kind": "discussion",
+        "text": "However, as a person who doesn’t have that much coding experience, I was quite upset by the fact that n8n has a steep learning curve — mainly due to the fact that there are no easy step-by-step guides on how to self-host n8n on the cloud or even local machine (though, I need a cloud-based solution because my laptop doesn’t always have the internet connection!) cheap and easy.",
+        "url": "https://community.n8n.io/t/an-easy-step-by-step-guide-on-how-to-self-host-n8n/6505/1",
+        "published_at": "2021-06-28",
+        "collected_at": "2026-11-12",
+        "provenance": "Selected verbatim excerpt retrieved with Firecrawl on 12 November 2026; not a full page. Public forum opinion; author handle is in the title. Customer/payment status unverified. Copyright remains with the author; no blanket redistribution permission established. Narrow attributed portfolio excerpt; reassess rights before publication.",
+        "synthetic": false,
+        "unit": "feedback_item",
+        "collection_group": "https://community.n8n.io/t/an-easy-step-by-step-guide-on-how-to-self-host-n8n/6505",
+        "retrieved_at": "2026-11-11T20:20:34.283564+00:00",
+        "raw_response_sha256": null,
+        "ingestion": "supplied text preserved verbatim",
+        "resolved_url": "https://community.n8n.io/t/an-easy-step-by-step-guide-on-how-to-self-host-n8n/6505/1",
+        "role": "customer",
+        "id": "src_0e9d824a2d5a97196036",
+        "text_sha256": "f4b12efef729210f4d98579cd035e8271b2726940d43d5e3aac326bbdbae102a"
+      },
+      {
+        "title": "forum-user-17 · Historical affordability objection",
+        "kind": "discussion",
+        "text": "Not everyone can afford n8n cloud. Currently, I reside in Russia and I’m just starting out as a web designer and developer — I cannot afford nin cloud, so what should I do if I want to use it? Right, I need to find a guide to understand and learn how to host it myself.",
+        "url": "https://community.n8n.io/t/an-easy-step-by-step-guide-on-how-to-self-host-n8n/6505/7",
+        "published_at": "2021-06-28",
+        "collected_at": "2026-11-12",
+        "provenance": "Selected verbatim excerpt retrieved with Firecrawl on 12 November 2026; not a full page. Public forum opinion; author handle is in the title. Customer/payment status unverified. Copyright remains with the author; no blanket redistribution permission established. Narrow attributed portfolio excerpt; reassess rights before publication.",
+        "synthetic": false,
+        "unit": "feedback_item",
+        "collection_group": "https://community.n8n.io/t/an-easy-step-by-step-guide-on-how-to-self-host-n8n/6505",
+        "retrieved_at": "2026-11-11T20:20:34.285277+00:00",
+        "raw_response_sha256": null,
+        "ingestion": "supplied text preserved verbatim",
+        "resolved_url": "https://community.n8n.io/t/an-easy-step-by-step-guide-on-how-to-self-host-n8n/6505/7",
+        "role": "customer",
+        "id": "src_2cac25b2d1a138f70d24",
+        "text_sha256": "4c92d858507768bbef7cac17d438d05760275cf2babfb34ec189323eef7bbe62"
+      },
+      {
+        "title": "n8n founder (forum) · Maintenance qualification (founder reply)",
+        "kind": "discussion",
+        "text": "It is one thing to use a no-code/low-code tool, but self-hosting it is something else. They are after all complicated pieces of software that have to be configured and maintained.",
+        "url": "https://community.n8n.io/t/an-easy-step-by-step-guide-on-how-to-self-host-n8n/6505/8",
+        "published_at": "2021-06-28",
+        "collected_at": "2026-11-12",
+        "provenance": "Selected verbatim excerpt retrieved with Firecrawl on 12 November 2026; not a full page. Public forum opinion; author handle is in the title. Customer/payment status unverified. Copyright remains with the author; no blanket redistribution permission established. Narrow attributed portfolio excerpt; reassess rights before publication.",
+        "synthetic": false,
+        "unit": "feedback_item",
+        "collection_group": "https://community.n8n.io/t/an-easy-step-by-step-guide-on-how-to-self-host-n8n/6505",
+        "retrieved_at": "2026-11-11T20:20:34.289531+00:00",
+        "raw_response_sha256": null,
+        "ingestion": "supplied text preserved verbatim",
+        "resolved_url": "https://community.n8n.io/t/an-easy-step-by-step-guide-on-how-to-self-host-n8n/6505/8",
+        "role": "customer",
+        "id": "src_65224495c7a3b74c3e3e",
+        "text_sha256": "f2e3339ffb01c78bf6ef877f6396813b0c6f2eaee658d411419b2323c5b2552d"
+      },
+      {
+        "title": "forum-user-18 · A manageable first workflow",
+        "kind": "discussion",
+        "text": "I’m new to n8n and want a simple assignment I can tackle today that really teaches the fundamentals. Could anyone please suggest the one most foundational workflow idea that will help a student like me understand the concepts without getting overwhelmed?",
+        "url": "https://community.n8n.io/t/if-an-n8n-beginner-could-only-build-one-foundational-automation-what-should-it-be/227621/1",
+        "published_at": "2025-11-27",
+        "collected_at": "2026-11-12",
+        "provenance": "Selected verbatim excerpt retrieved with Firecrawl on 12 November 2026; not a full page. Public forum opinion; author handle is in the title. Customer/payment status unverified. Copyright remains with the author; no blanket redistribution permission established. Narrow attributed portfolio excerpt; reassess rights before publication.",
+        "synthetic": false,
+        "unit": "feedback_item",
+        "collection_group": "https://community.n8n.io/t/if-an-n8n-beginner-could-only-build-one-foundational-automation-what-should-it-be/227621",
+        "retrieved_at": "2026-11-11T20:20:34.292773+00:00",
+        "raw_response_sha256": null,
+        "ingestion": "supplied text preserved verbatim",
+        "resolved_url": "https://community.n8n.io/t/if-an-n8n-beginner-could-only-build-one-foundational-automation-what-should-it-be/227621/1",
+        "role": "customer",
+        "id": "src_8815c42e51e29c85b500",
+        "text_sha256": "5b7d5f4f63690185287679cad71d6ff2a928c2534d7b701c349c18aceb7650ff"
+      },
+      {
+        "title": "forum-user-05 · Helpful existing courses",
+        "kind": "discussion",
+        "text": "These courses are short, clear, and focused directly on the core concepts of n8n, no fluff.\n\nLevel 1 is foundational and gives you exactly what you need..",
+        "url": "https://community.n8n.io/t/if-an-n8n-beginner-could-only-build-one-foundational-automation-what-should-it-be/227621/2",
+        "published_at": "2025-11-27",
+        "collected_at": "2026-11-12",
+        "provenance": "Selected verbatim excerpt retrieved with Firecrawl on 12 November 2026; not a full page. Public forum opinion; author handle is in the title. Customer/payment status unverified. Copyright remains with the author; no blanket redistribution permission established. Narrow attributed portfolio excerpt; reassess rights before publication. Reply recommends Level 1/2 text courses and beginner/advanced videos; opinion about their clarity.",
+        "synthetic": false,
+        "unit": "feedback_item",
+        "collection_group": "https://community.n8n.io/t/if-an-n8n-beginner-could-only-build-one-foundational-automation-what-should-it-be/227621",
+        "retrieved_at": "2026-11-11T20:20:34.297661+00:00",
+        "raw_response_sha256": null,
+        "ingestion": "supplied text preserved verbatim",
+        "resolved_url": "https://community.n8n.io/t/if-an-n8n-beginner-could-only-build-one-foundational-automation-what-should-it-be/227621/2",
+        "role": "customer",
+        "id": "src_cfe36a9d4348c9d3ee27",
+        "text_sha256": "f046238f8d2d6242c9c0e9c350edef839b67b79d39634b58d2044b4fc579624c"
+      },
+      {
+        "title": "forum-user-20 · Voice agent learning barrier",
+        "kind": "discussion",
+        "text": "I’ve tried watching multiple videos and piecing them together, but I still couldn’t get the AI agent working properly. So far, I’ve only completed the Level 1 course with n8n.",
+        "url": "https://community.n8n.io/t/complete-beginner-struggling-with-n8n-vapi-for-ai-voice-agent-any-guidance/80185/1",
+        "published_at": "2025-02-20",
+        "collected_at": "2026-11-12",
+        "provenance": "Selected verbatim excerpt retrieved with Firecrawl on 12 November 2026; not a full page. Public forum opinion; author handle is in the title. Customer/payment status unverified. Copyright remains with the author; no blanket redistribution permission established. Narrow attributed portfolio excerpt; reassess rights before publication. Original post asks about n8n + Vapi integration. Do not attribute every difficulty to n8n alone.",
+        "synthetic": false,
+        "unit": "feedback_item",
+        "collection_group": "https://community.n8n.io/t/complete-beginner-struggling-with-n8n-vapi-for-ai-voice-agent-any-guidance/80185",
+        "retrieved_at": "2026-11-11T20:20:34.301159+00:00",
+        "raw_response_sha256": null,
+        "ingestion": "supplied text preserved verbatim",
+        "resolved_url": "https://community.n8n.io/t/complete-beginner-struggling-with-n8n-vapi-for-ai-voice-agent-any-guidance/80185/1",
+        "role": "customer",
+        "id": "src_d5f71c57e6a4cd72f43a",
+        "text_sha256": "8b7fbb9bc4a84a992823c96b6bf1b529c2b78a72b6b501044d3c926e61bd422e"
+      },
+      {
+        "title": "forum-user-19 · Start with one requirement",
+        "kind": "discussion",
+        "text": "My advise would be to start small and create workflows that just focus on one requirement at a time. Break everything into small pieces. If you get stuck with something specific then we can more easily help on the forum.",
+        "url": "https://community.n8n.io/t/complete-beginner-struggling-with-n8n-vapi-for-ai-voice-agent-any-guidance/80185/3",
+        "published_at": "2025-02-21",
+        "collected_at": "2026-11-12",
+        "provenance": "Selected verbatim excerpt retrieved with Firecrawl on 12 November 2026; not a full page. Public forum opinion; author handle is in the title. Customer/payment status unverified. Copyright remains with the author; no blanket redistribution permission established. Narrow attributed portfolio excerpt; reassess rights before publication.",
+        "synthetic": false,
+        "unit": "feedback_item",
+        "collection_group": "https://community.n8n.io/t/complete-beginner-struggling-with-n8n-vapi-for-ai-voice-agent-any-guidance/80185",
+        "retrieved_at": "2026-11-11T20:20:34.305816+00:00",
+        "raw_response_sha256": null,
+        "ingestion": "supplied text preserved verbatim",
+        "resolved_url": "https://community.n8n.io/t/complete-beginner-struggling-with-n8n-vapi-for-ai-voice-agent-any-guidance/80185/3",
+        "role": "customer",
+        "id": "src_7e33a599ea1cf9f3500b",
+        "text_sha256": "9de34c36b5ba0757139f864c4e227db1900069af6e139f1d110a10616666242f"
+      }
+    ],
+    "imports": [
+      {
+        "input": {
+          "title": "n8n · Homepage positioning",
+          "kind": "homepage",
+          "text": "n8n is the platform for agents and workflows you can follow.\n\nOpen any step, see what it does, and explain to anyone who runs it.",
+          "url": "https://n8n.io/",
+          "published_at": "",
+          "collected_at": "2026-11-12",
+          "provenance": "Selected verbatim excerpt retrieved with Firecrawl on 12 November 2026; not a full page. Retriever cache timestamp: 2026-11-11T19:08:31.265Z. Official product source excerpt; describes supplied messaging, not independent performance verification. No affiliation or endorsement. Copyright remains with n8n.",
+          "synthetic": false,
+          "unit": "document",
+          "collection_group": ""
+        },
+        "status": "processed",
+        "source_id": "src_74c32ce3207749769956",
+        "message": "Original text saved; ready for analysis",
+        "id": "import_f06560f55e2042b5",
+        "created_at": "2026-11-11T20:20:34.281013+00:00"
+      },
+      {
+        "input": {
+          "title": "n8n · Current hosting documentation",
+          "kind": "product_docs",
+          "text": "You can self-host n8n on your own infrastructure, on-premises, or in a private cloud, using Docker Compose, one-line setup, or other deployment methods.",
+          "url": "https://docs.n8n.io/hosting/",
+          "published_at": "",
+          "collected_at": "2026-11-12",
+          "provenance": "Selected verbatim excerpt retrieved with Firecrawl on 12 November 2026; not a full page. Retriever cache timestamp: 2026-11-11T10:36:39.410Z. Official product source excerpt; describes supplied messaging, not independent performance verification. No affiliation or endorsement. Copyright remains with n8n.",
+          "synthetic": false,
+          "unit": "document",
+          "collection_group": ""
+        },
+        "status": "processed",
+        "source_id": "src_f6a63725b97a6848ac99",
+        "message": "Original text saved; ready for analysis",
+        "id": "import_8f81cad8aa0f4c6a",
+        "created_at": "2026-11-11T20:20:34.282920+00:00"
+      },
+      {
+        "input": {
+          "title": "forum-user-17 · Historical self-hosting barrier",
+          "kind": "discussion",
+          "text": "However, as a person who doesn’t have that much coding experience, I was quite upset by the fact that n8n has a steep learning curve — mainly due to the fact that there are no easy step-by-step guides on how to self-host n8n on the cloud or even local machine (though, I need a cloud-based solution because my laptop doesn’t always have the internet connection!) cheap and easy.",
+          "url": "https://community.n8n.io/t/an-easy-step-by-step-guide-on-how-to-self-host-n8n/6505/1",
+          "published_at": "2021-06-28",
+          "collected_at": "2026-11-12",
+          "provenance": "Selected verbatim excerpt retrieved with Firecrawl on 12 November 2026; not a full page. Public forum opinion; author handle is in the title. Customer/payment status unverified. Copyright remains with the author; no blanket redistribution permission established. Narrow attributed portfolio excerpt; reassess rights before publication.",
+          "synthetic": false,
+          "unit": "feedback_item",
+          "collection_group": "https://community.n8n.io/t/an-easy-step-by-step-guide-on-how-to-self-host-n8n/6505"
+        },
+        "status": "processed",
+        "source_id": "src_0e9d824a2d5a97196036",
+        "message": "Original text saved; ready for analysis",
+        "id": "import_f15919df8b124a65",
+        "created_at": "2026-11-11T20:20:34.284564+00:00"
+      },
+      {
+        "input": {
+          "title": "forum-user-17 · Historical affordability objection",
+          "kind": "discussion",
+          "text": "Not everyone can afford n8n cloud. Currently, I reside in Russia and I’m just starting out as a web designer and developer — I cannot afford nin cloud, so what should I do if I want to use it? Right, I need to find a guide to understand and learn how to host it myself.",
+          "url": "https://community.n8n.io/t/an-easy-step-by-step-guide-on-how-to-self-host-n8n/6505/7",
+          "published_at": "2021-06-28",
+          "collected_at": "2026-11-12",
+          "provenance": "Selected verbatim excerpt retrieved with Firecrawl on 12 November 2026; not a full page. Public forum opinion; author handle is in the title. Customer/payment status unverified. Copyright remains with the author; no blanket redistribution permission established. Narrow attributed portfolio excerpt; reassess rights before publication.",
+          "synthetic": false,
+          "unit": "feedback_item",
+          "collection_group": "https://community.n8n.io/t/an-easy-step-by-step-guide-on-how-to-self-host-n8n/6505"
+        },
+        "status": "processed",
+        "source_id": "src_2cac25b2d1a138f70d24",
+        "message": "Original text saved; ready for analysis",
+        "id": "import_86e4aeda46be43cf",
+        "created_at": "2026-11-11T20:20:34.288362+00:00"
+      },
+      {
+        "input": {
+          "title": "n8n founder (forum) · Maintenance qualification (founder reply)",
+          "kind": "discussion",
+          "text": "It is one thing to use a no-code/low-code tool, but self-hosting it is something else. They are after all complicated pieces of software that have to be configured and maintained.",
+          "url": "https://community.n8n.io/t/an-easy-step-by-step-guide-on-how-to-self-host-n8n/6505/8",
+          "published_at": "2021-06-28",
+          "collected_at": "2026-11-12",
+          "provenance": "Selected verbatim excerpt retrieved with Firecrawl on 12 November 2026; not a full page. Public forum opinion; author handle is in the title. Customer/payment status unverified. Copyright remains with the author; no blanket redistribution permission established. Narrow attributed portfolio excerpt; reassess rights before publication.",
+          "synthetic": false,
+          "unit": "feedback_item",
+          "collection_group": "https://community.n8n.io/t/an-easy-step-by-step-guide-on-how-to-self-host-n8n/6505"
+        },
+        "status": "processed",
+        "source_id": "src_65224495c7a3b74c3e3e",
+        "message": "Original text saved; ready for analysis",
+        "id": "import_8058612845a14081",
+        "created_at": "2026-11-11T20:20:34.292243+00:00"
+      },
+      {
+        "input": {
+          "title": "forum-user-18 · A manageable first workflow",
+          "kind": "discussion",
+          "text": "I’m new to n8n and want a simple assignment I can tackle today that really teaches the fundamentals. Could anyone please suggest the one most foundational workflow idea that will help a student like me understand the concepts without getting overwhelmed?",
+          "url": "https://community.n8n.io/t/if-an-n8n-beginner-could-only-build-one-foundational-automation-what-should-it-be/227621/1",
+          "published_at": "2025-11-27",
+          "collected_at": "2026-11-12",
+          "provenance": "Selected verbatim excerpt retrieved with Firecrawl on 12 November 2026; not a full page. Public forum opinion; author handle is in the title. Customer/payment status unverified. Copyright remains with the author; no blanket redistribution permission established. Narrow attributed portfolio excerpt; reassess rights before publication.",
+          "synthetic": false,
+          "unit": "feedback_item",
+          "collection_group": "https://community.n8n.io/t/if-an-n8n-beginner-could-only-build-one-foundational-automation-what-should-it-be/227621"
+        },
+        "status": "processed",
+        "source_id": "src_8815c42e51e29c85b500",
+        "message": "Original text saved; ready for analysis",
+        "id": "import_c81aa9f516ee4253",
+        "created_at": "2026-11-11T20:20:34.297258+00:00"
+      },
+      {
+        "input": {
+          "title": "forum-user-05 · Helpful existing courses",
+          "kind": "discussion",
+          "text": "These courses are short, clear, and focused directly on the core concepts of n8n, no fluff.\n\nLevel 1 is foundational and gives you exactly what you need..",
+          "url": "https://community.n8n.io/t/if-an-n8n-beginner-could-only-build-one-foundational-automation-what-should-it-be/227621/2",
+          "published_at": "2025-11-27",
+          "collected_at": "2026-11-12",
+          "provenance": "Selected verbatim excerpt retrieved with Firecrawl on 12 November 2026; not a full page. Public forum opinion; author handle is in the title. Customer/payment status unverified. Copyright remains with the author; no blanket redistribution permission established. Narrow attributed portfolio excerpt; reassess rights before publication. Reply recommends Level 1/2 text courses and beginner/advanced videos; opinion about their clarity.",
+          "synthetic": false,
+          "unit": "feedback_item",
+          "collection_group": "https://community.n8n.io/t/if-an-n8n-beginner-could-only-build-one-foundational-automation-what-should-it-be/227621"
+        },
+        "status": "processed",
+        "source_id": "src_cfe36a9d4348c9d3ee27",
+        "message": "Original text saved; ready for analysis",
+        "id": "import_807e105fe84a4481",
+        "created_at": "2026-11-11T20:20:34.300741+00:00"
+      },
+      {
+        "input": {
+          "title": "forum-user-20 · Voice agent learning barrier",
+          "kind": "discussion",
+          "text": "I’ve tried watching multiple videos and piecing them together, but I still couldn’t get the AI agent working properly. So far, I’ve only completed the Level 1 course with n8n.",
+          "url": "https://community.n8n.io/t/complete-beginner-struggling-with-n8n-vapi-for-ai-voice-agent-any-guidance/80185/1",
+          "published_at": "2025-02-20",
+          "collected_at": "2026-11-12",
+          "provenance": "Selected verbatim excerpt retrieved with Firecrawl on 12 November 2026; not a full page. Public forum opinion; author handle is in the title. Customer/payment status unverified. Copyright remains with the author; no blanket redistribution permission established. Narrow attributed portfolio excerpt; reassess rights before publication. Original post asks about n8n + Vapi integration. Do not attribute every difficulty to n8n alone.",
+          "synthetic": false,
+          "unit": "feedback_item",
+          "collection_group": "https://community.n8n.io/t/complete-beginner-struggling-with-n8n-vapi-for-ai-voice-agent-any-guidance/80185"
+        },
+        "status": "processed",
+        "source_id": "src_d5f71c57e6a4cd72f43a",
+        "message": "Original text saved; ready for analysis",
+        "id": "import_96844a6e023c479a",
+        "created_at": "2026-11-11T20:20:34.305354+00:00"
+      },
+      {
+        "input": {
+          "title": "forum-user-19 · Start with one requirement",
+          "kind": "discussion",
+          "text": "My advise would be to start small and create workflows that just focus on one requirement at a time. Break everything into small pieces. If you get stuck with something specific then we can more easily help on the forum.",
+          "url": "https://community.n8n.io/t/complete-beginner-struggling-with-n8n-vapi-for-ai-voice-agent-any-guidance/80185/3",
+          "published_at": "2025-02-21",
+          "collected_at": "2026-11-12",
+          "provenance": "Selected verbatim excerpt retrieved with Firecrawl on 12 November 2026; not a full page. Public forum opinion; author handle is in the title. Customer/payment status unverified. Copyright remains with the author; no blanket redistribution permission established. Narrow attributed portfolio excerpt; reassess rights before publication.",
+          "synthetic": false,
+          "unit": "feedback_item",
+          "collection_group": "https://community.n8n.io/t/complete-beginner-struggling-with-n8n-vapi-for-ai-voice-agent-any-guidance/80185"
+        },
+        "status": "processed",
+        "source_id": "src_7e33a599ea1cf9f3500b",
+        "message": "Original text saved; ready for analysis",
+        "id": "import_4ffa5ccbd14949b8",
+        "created_at": "2026-11-11T20:20:34.317946+00:00"
+      }
+    ]
+  },
+  "error": null,
+  "completed_at": "2026-11-11T20:26:05.484743+00:00",
+  "result": {
+    "findings": [
+      {
+        "id": "f1",
+        "category": "problem",
+        "title": "Steep learning curve for self-hosting among non-technical users",
+        "interpretation": "Non-technical users find it difficult to self-host n8n due to a lack of easy, step-by-step guides, which creates a steep learning curve and frustration.",
+        "evidence": [
+          {
+            "source_id": "src_0e9d824a2d5a97196036",
+            "quote": "However, as a person who doesn’t have that much coding experience, I was quite upset by the fact that n8n has a steep learning curve — mainly due to the fact that there are no easy step-by-step guides on how to self-host n8n on the cloud or even local machine (though, I need a cloud-based solution because my laptop doesn’t always have the internet connection!) cheap and easy.",
+            "start": 0,
+            "end": 378,
+            "context": "However, as a person who doesn’t have that much coding experience, I was quite upset by the fact that n8n has a steep learning curve — mainly due to the fact that there are no easy step-by-step guides on how to self-host n8n on the cloud or even local machine (though, I need a cloud-based solution because my laptop doesn’t always have the internet connection!) cheap and easy.",
+            "title": "forum-user-17 · Historical self-hosting barrier",
+            "synthetic": false
+          }
+        ],
+        "counterevidence": [],
+        "qualification": "This is based on a historical 2021 post; recent improvements or guides are not indicated in the supplied sources.",
+        "support_records": 1,
+        "support_sources": 1,
+        "mentions": 1,
+        "status": "Collection observation"
+      },
+      {
+        "id": "f2",
+        "category": "buying_objection",
+        "title": "Cost barrier to using n8n cloud for beginners and those in less affluent regions",
+        "interpretation": "Some users starting out in fields like web design or in regions with lower purchasing power cannot afford n8n cloud and therefore need guidance on self-hosting alternatives.",
+        "evidence": [
+          {
+            "source_id": "src_2cac25b2d1a138f70d24",
+            "quote": "Not everyone can afford n8n cloud.",
+            "start": 0,
+            "end": 34,
+            "context": "Not everyone can afford n8n cloud. Currently, I reside in Russia and I’m just starting out as a web designer and developer — I cannot afford nin cloud, so what should I do if I want to use it? Right, I need to find",
+            "title": "forum-user-17 · Historical affordability objection",
+            "synthetic": false
+          },
+          {
+            "source_id": "src_2cac25b2d1a138f70d24",
+            "quote": "Currently, I reside in Russia and I’m just starting out as a web designer and developer — I cannot afford nin cloud, so what should I do if I want to use it?",
+            "start": 35,
+            "end": 192,
+            "context": "Not everyone can afford n8n cloud. Currently, I reside in Russia and I’m just starting out as a web designer and developer — I cannot afford nin cloud, so what should I do if I want to use it? Right, I need to find a guide to understand and learn how to host it myself.",
+            "title": "forum-user-17 · Historical affordability objection",
+            "synthetic": false
+          },
+          {
+            "source_id": "src_2cac25b2d1a138f70d24",
+            "quote": "Right, I need to find a guide to understand and learn how to host it myself.",
+            "start": 193,
+            "end": 269,
+            "context": "can afford n8n cloud. Currently, I reside in Russia and I’m just starting out as a web designer and developer — I cannot afford nin cloud, so what should I do if I want to use it? Right, I need to find a guide to understand and learn how to host it myself.",
+            "title": "forum-user-17 · Historical affordability objection",
+            "synthetic": false
+          }
+        ],
+        "counterevidence": [],
+        "qualification": "The objection is expressed by one contributor in 2021; current pricing or discounts are not described.",
+        "support_records": 1,
+        "support_sources": 1,
+        "mentions": 3,
+        "status": "Collection observation"
+      },
+      {
+        "id": "f3",
+        "category": "desired_outcome",
+        "title": "Need for simple, foundational learning tools for beginners",
+        "interpretation": "Beginners want straightforward assignments or courses that teach foundational workflow concepts without overwhelming complexity, helping them learn effectively.",
+        "evidence": [
+          {
+            "source_id": "src_8815c42e51e29c85b500",
+            "quote": "I’m new to n8n and want a simple assignment I can tackle today that really teaches the fundamentals.",
+            "start": 0,
+            "end": 100,
+            "context": "I’m new to n8n and want a simple assignment I can tackle today that really teaches the fundamentals. Could anyone please suggest the one most foundational workflow idea that will help a student like me understand the concepts without getting overwhelmed?",
+            "title": "forum-user-18 · A manageable first workflow",
+            "synthetic": false
+          },
+          {
+            "source_id": "src_8815c42e51e29c85b500",
+            "quote": "Could anyone please suggest the one most foundational workflow idea that will help a student like me understand the concepts without getting overwhelmed?",
+            "start": 101,
+            "end": 254,
+            "context": "I’m new to n8n and want a simple assignment I can tackle today that really teaches the fundamentals. Could anyone please suggest the one most foundational workflow idea that will help a student like me understand the concepts without getting overwhelmed?",
+            "title": "forum-user-18 · A manageable first workflow",
+            "synthetic": false
+          },
+          {
+            "source_id": "src_cfe36a9d4348c9d3ee27",
+            "quote": "These courses are short, clear, and focused directly on the core concepts of n8n, no fluff.",
+            "start": 0,
+            "end": 91,
+            "context": "These courses are short, clear, and focused directly on the core concepts of n8n, no fluff.\n\nLevel 1 is foundational and gives you exactly what you need..",
+            "title": "forum-user-05 · Helpful existing courses",
+            "synthetic": false
+          },
+          {
+            "source_id": "src_cfe36a9d4348c9d3ee27",
+            "quote": "Level 1 is foundational and gives you exactly what you need..",
+            "start": 93,
+            "end": 154,
+            "context": "These courses are short, clear, and focused directly on the core concepts of n8n, no fluff.\n\nLevel 1 is foundational and gives you exactly what you need..",
+            "title": "forum-user-05 · Helpful existing courses",
+            "synthetic": false
+          }
+        ],
+        "counterevidence": [],
+        "qualification": "One or few users express this need; no quantitative data provided.",
+        "support_records": 2,
+        "support_sources": 1,
+        "mentions": 4,
+        "status": "Collection observation"
+      },
+      {
+        "id": "f4",
+        "category": "problem",
+        "title": "Difficulty in successfully implementing advanced features like AI voice agents",
+        "interpretation": "Some beginners, even after completing foundational courses, struggle to integrate and get advanced features like AI voice agents to work properly, indicating a gap in learning or documentation.",
+        "evidence": [
+          {
+            "source_id": "src_d5f71c57e6a4cd72f43a",
+            "quote": "I’ve tried watching multiple videos and piecing them together, but I still couldn’t get the AI agent working properly.",
+            "start": 0,
+            "end": 118,
+            "context": "I’ve tried watching multiple videos and piecing them together, but I still couldn’t get the AI agent working properly. So far, I’ve only completed the Level 1 course with n8n.",
+            "title": "forum-user-20 · Voice agent learning barrier",
+            "synthetic": false
+          },
+          {
+            "source_id": "src_d5f71c57e6a4cd72f43a",
+            "quote": "So far, I’ve only completed the Level 1 course with n8n.",
+            "start": 119,
+            "end": 175,
+            "context": "I’ve tried watching multiple videos and piecing them together, but I still couldn’t get the AI agent working properly. So far, I’ve only completed the Level 1 course with n8n.",
+            "title": "forum-user-20 · Voice agent learning barrier",
+            "synthetic": false
+          }
+        ],
+        "counterevidence": [],
+        "qualification": "This relates to one specific integration and expresses a personal struggle; may not reflect all users' experiences.",
+        "support_records": 1,
+        "support_sources": 1,
+        "mentions": 2,
+        "status": "Collection observation"
+      },
+      {
+        "id": "f5",
+        "category": "customer_language",
+        "title": "Advice to start with small, manageable workflow tasks",
+        "interpretation": "Experienced community members suggest beginners start with small, discrete requirements and workflows to avoid overwhelm and gain incremental progress, facilitating easier help from community.",
+        "evidence": [
+          {
+            "source_id": "src_7e33a599ea1cf9f3500b",
+            "quote": "My advise would be to start small and create workflows that just focus on one requirement at a time.",
+            "start": 0,
+            "end": 100,
+            "context": "My advise would be to start small and create workflows that just focus on one requirement at a time. Break everything into small pieces. If you get stuck with something specific then we can more easily help on the forum.",
+            "title": "forum-user-19 · Start with one requirement",
+            "synthetic": false
+          },
+          {
+            "source_id": "src_7e33a599ea1cf9f3500b",
+            "quote": "Break everything into small pieces.",
+            "start": 101,
+            "end": 136,
+            "context": "My advise would be to start small and create workflows that just focus on one requirement at a time. Break everything into small pieces. If you get stuck with something specific then we can more easily help on the forum.",
+            "title": "forum-user-19 · Start with one requirement",
+            "synthetic": false
+          },
+          {
+            "source_id": "src_7e33a599ea1cf9f3500b",
+            "quote": "If you get stuck with something specific then we can more easily help on the forum.",
+            "start": 137,
+            "end": 220,
+            "context": "My advise would be to start small and create workflows that just focus on one requirement at a time. Break everything into small pieces. If you get stuck with something specific then we can more easily help on the forum.",
+            "title": "forum-user-19 · Start with one requirement",
+            "synthetic": false
+          }
+        ],
+        "counterevidence": [],
+        "qualification": "This is advice from one user, not a verified learning path recommended by n8n.",
+        "support_records": 1,
+        "support_sources": 1,
+        "mentions": 3,
+        "status": "Collection observation"
+      }
+    ],
+    "opportunities": [
+      {
+        "id": "o2",
+        "finding_ids": [
+          "f3",
+          "f5"
+        ],
+        "title": "Offer a clear recommended first project and learning pathway for beginners",
+        "concern": "Beginners seek simple, foundational workflow examples that teach core concepts without overwhelming complexity, and advice to start small is common community wisdom.",
+        "website_evidence": [
+          {
+            "source_id": "src_74c32ce3207749769956",
+            "quote": "Open any step, see what it does, and explain to anyone who runs it.",
+            "start": 62,
+            "end": 129,
+            "context": "n8n is the platform for agents and workflows you can follow.\n\nOpen any step, see what it does, and explain to anyone who runs it.",
+            "title": "n8n · Homepage positioning",
+            "synthetic": false
+          }
+        ],
+        "rationale": "Homepage messaging encourages understanding of workflows but lacks explicit beginner learning paths or example projects. Providing a clear 'Your first workflow' tutorial or starter template with step explanations could help new users learn more effectively and build confidence.",
+        "experiment_type": "headline",
+        "proposed_copy": "\"Get started: Build your first simple workflow and learn the fundamentals step-by-step.\"",
+        "evaluation": "Test engagement metrics on a beginner tutorial page with clear messaging, and collect beginner user feedback on perceived ease and confidence gains.",
+        "qualification": "Current homepage text is brief and does not specify educational content or beginner projects. Draft hypothesis, not a validated product claim. Verify every promise before publication.",
+        "priority": "Review for a test",
+        "priority_reason": "2 supporting source groups; no counterevidence attached (not proof of consensus). Priority is a review rule, not predicted impact."
+      }
+    ],
+    "claim_checks": [
+      {
+        "claim": "You can self-host n8n easily with methods like Docker Compose and one-line setups.",
+        "customer_evidence": [
+          {
+            "source_id": "src_0e9d824a2d5a97196036",
+            "quote": "However, as a person who doesn’t have that much coding experience, I was quite upset by the fact that n8n has a steep learning curve — mainly due to the fact that there are no easy step-by-step guides on how to self-host n8n on the cloud or even local machine (though, I need a cloud-based solution because my laptop doesn’t always have the internet connection!) cheap and easy.",
+            "start": 0,
+            "end": 378,
+            "context": "However, as a person who doesn’t have that much coding experience, I was quite upset by the fact that n8n has a steep learning curve — mainly due to the fact that there are no easy step-by-step guides on how to self-host n8n on the cloud or even local machine (though, I need a cloud-based solution because my laptop doesn’t always have the internet connection!) cheap and easy.",
+            "title": "forum-user-17 · Historical self-hosting barrier",
+            "synthetic": false
+          }
+        ],
+        "product_evidence": [
+          {
+            "source_id": "src_f6a63725b97a6848ac99",
+            "quote": "You can self-host n8n on your own infrastructure, on-premises, or in a private cloud, using Docker Compose, one-line setup, or other deployment methods.",
+            "start": 0,
+            "end": 152,
+            "context": "You can self-host n8n on your own infrastructure, on-premises, or in a private cloud, using Docker Compose, one-line setup, or other deployment methods.",
+            "title": "n8n · Current hosting documentation",
+            "synthetic": false
+          }
+        ],
+        "assessment": "contradicted_by_supplied_product_text",
+        "explanation": "The product docs state that self-hosting is possible with Docker Compose and one-line setup. However, a customer reports in 2021 that self-hosting has a steep learning curve and lacks easy guides to do so cheaply and easily, indicating that 'easy' is not experienced by all.",
+        "qualification": "This is an interpretation of supplied text. Citation validity does not prove the factual assessment; verify date, authority and scope.",
+        "review_status": "Unverified · human fact check required"
+      }
+    ],
+    "limitations": [
+      "The homepage text excerpts are minimal and do not show full current educational or hosting resources, limiting understanding of current beginner support.",
+      "Customer feedback is from a limited number of forum posts, some dated (2021), and may not reflect improvements made since then.",
+      "No direct evidence on actual effectiveness or detailed content of learning resources or guides is provided.",
+      "No commercial outcome data or broad user surveys are included to generalize findings beyond individual contributors.",
+      "This is a selected collection, not a representative customer survey. Frequency here does not establish prevalence.",
+      "Unique customers are unknown; posts, records, mentions and original source groups are different units.",
+      "Exact quote verification checks attribution, not the correctness of interpretation or factual claims.",
+      "Only supplied homepage passages were compared. Missing text is not evidence that the whole website omits a topic.",
+      "No revenue, conversion improvement, customers or production adoption is claimed for this prototype.",
+      "5 records are over a year old. Historical complaints cannot establish a present-day product gap."
+    ],
+    "validation_issues": [
+      {
+        "type": "rejected_opportunity",
+        "id": "o1",
+        "reason": "Reference is missing or uses the wrong source type"
+      },
+      {
+        "type": "rejected_opportunity",
+        "id": "o3",
+        "reason": "Reference is missing or uses the wrong source type"
+      }
+    ],
+    "coverage": {
+      "customer_records": 7,
+      "cited_customer_records": 6,
+      "uncited_source_ids": [
+        "src_65224495c7a3b74c3e3e"
+      ]
+    },
+    "counts": {
+      "records": 9,
+      "sources": 5,
+      "feedback_items": 7,
+      "customer_documents": 0,
+      "unique_customers": null,
+      "synthetic_records": 0,
+      "mentions": 13
+    }
+  },
+  "provider": {
+    "model": "gpt-4.1-mini",
+    "usage": {
+      "input_tokens": 6205,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "output_tokens": 1642,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 7847
+    },
+    "response_id": "resp_0ba72451921a8227016af4cf4f7e6087d29f809ea9a554a491",
+    "citation_method": "enum-constrained passage selection"
+  },
+  "raw_output": {
+    "findings": [
+      {
+        "id": "f1",
+        "category": "problem",
+        "title": "Steep learning curve for self-hosting among non-technical users",
+        "interpretation": "Non-technical users find it difficult to self-host n8n due to a lack of easy, step-by-step guides, which creates a steep learning curve and frustration.",
+        "evidence": [
+          {
+            "source_id": "src_0e9d824a2d5a97196036",
+            "quote": "However, as a person who doesn’t have that much coding experience, I was quite upset by the fact that n8n has a steep learning curve — mainly due to the fact that there are no easy step-by-step guides on how to self-host n8n on the cloud or even local machine (though, I need a cloud-based solution because my laptop doesn’t always have the internet connection!) cheap and easy."
+          }
+        ],
+        "counterevidence": [],
+        "qualification": "This is based on a historical 2021 post; recent improvements or guides are not indicated in the supplied sources."
+      },
+      {
+        "id": "f2",
+        "category": "buying_objection",
+        "title": "Cost barrier to using n8n cloud for beginners and those in less affluent regions",
+        "interpretation": "Some users starting out in fields like web design or in regions with lower purchasing power cannot afford n8n cloud and therefore need guidance on self-hosting alternatives.",
+        "evidence": [
+          {
+            "source_id": "src_2cac25b2d1a138f70d24",
+            "quote": "Not everyone can afford n8n cloud."
+          },
+          {
+            "source_id": "src_2cac25b2d1a138f70d24",
+            "quote": "Currently, I reside in Russia and I’m just starting out as a web designer and developer — I cannot afford nin cloud, so what should I do if I want to use it?"
+          },
+          {
+            "source_id": "src_2cac25b2d1a138f70d24",
+            "quote": "Right, I need to find a guide to understand and learn how to host it myself."
+          }
+        ],
+        "counterevidence": [],
+        "qualification": "The objection is expressed by one contributor in 2021; current pricing or discounts are not described."
+      },
+      {
+        "id": "f3",
+        "category": "desired_outcome",
+        "title": "Need for simple, foundational learning tools for beginners",
+        "interpretation": "Beginners want straightforward assignments or courses that teach foundational workflow concepts without overwhelming complexity, helping them learn effectively.",
+        "evidence": [
+          {
+            "source_id": "src_8815c42e51e29c85b500",
+            "quote": "I’m new to n8n and want a simple assignment I can tackle today that really teaches the fundamentals."
+          },
+          {
+            "source_id": "src_8815c42e51e29c85b500",
+            "quote": "Could anyone please suggest the one most foundational workflow idea that will help a student like me understand the concepts without getting overwhelmed?"
+          },
+          {
+            "source_id": "src_cfe36a9d4348c9d3ee27",
+            "quote": "These courses are short, clear, and focused directly on the core concepts of n8n, no fluff."
+          },
+          {
+            "source_id": "src_cfe36a9d4348c9d3ee27",
+            "quote": "Level 1 is foundational and gives you exactly what you need.."
+          }
+        ],
+        "counterevidence": [],
+        "qualification": "One or few users express this need; no quantitative data provided."
+      },
+      {
+        "id": "f4",
+        "category": "problem",
+        "title": "Difficulty in successfully implementing advanced features like AI voice agents",
+        "interpretation": "Some beginners, even after completing foundational courses, struggle to integrate and get advanced features like AI voice agents to work properly, indicating a gap in learning or documentation.",
+        "evidence": [
+          {
+            "source_id": "src_d5f71c57e6a4cd72f43a",
+            "quote": "I’ve tried watching multiple videos and piecing them together, but I still couldn’t get the AI agent working properly."
+          },
+          {
+            "source_id": "src_d5f71c57e6a4cd72f43a",
+            "quote": "So far, I’ve only completed the Level 1 course with n8n."
+          }
+        ],
+        "counterevidence": [],
+        "qualification": "This relates to one specific integration and expresses a personal struggle; may not reflect all users' experiences."
+      },
+      {
+        "id": "f5",
+        "category": "customer_language",
+        "title": "Advice to start with small, manageable workflow tasks",
+        "interpretation": "Experienced community members suggest beginners start with small, discrete requirements and workflows to avoid overwhelm and gain incremental progress, facilitating easier help from community.",
+        "evidence": [
+          {
+            "source_id": "src_7e33a599ea1cf9f3500b",
+            "quote": "My advise would be to start small and create workflows that just focus on one requirement at a time."
+          },
+          {
+            "source_id": "src_7e33a599ea1cf9f3500b",
+            "quote": "Break everything into small pieces."
+          },
+          {
+            "source_id": "src_7e33a599ea1cf9f3500b",
+            "quote": "If you get stuck with something specific then we can more easily help on the forum."
+          }
+        ],
+        "counterevidence": [],
+        "qualification": "This is advice from one user, not a verified learning path recommended by n8n."
+      }
+    ],
+    "opportunities": [
+      {
+        "id": "o1",
+        "finding_ids": [
+          "f1",
+          "f2"
+        ],
+        "title": "Create and prominently link an easy, step-by-step self-hosting guide targeted at non-technical users",
+        "concern": "Historical posts show novices find self-hosting difficult without clear step-by-step documentation and need affordable options beyond n8n cloud.",
+        "website_evidence": [
+          {
+            "source_id": "src_74c32ce3207749769956",
+            "quote": "n8n is the platform for agents and workflows you can follow."
+          },
+          {
+            "source_id": "src_f6a63725b97a6848ac99",
+            "quote": "You can self-host n8n on your own infrastructure, on-premises, or in a private cloud, using Docker Compose, one-line setup, or other deployment methods."
+          }
+        ],
+        "rationale": "The homepage and docs mention self-hosting options but do not highlight accessible beginner-friendly tutorials addressing affordability and ease. Highlighting or creating such guides could reduce barriers for new users who cannot afford cloud plans or lack technical background.",
+        "experiment_type": "messaging",
+        "proposed_copy": "\"New to self-hosting? Follow our simple step-by-step guide designed for beginners to get started easily and affordably.\"",
+        "evaluation": "Measure if clicks and engagement on hosting docs and guides increase, and if forum questions about beginner hosting decrease after adding the guide and messaging.",
+        "qualification": "No current homepage excerpt explicitly shows if such beginner guides exist or are emphasized; older complaints may not reflect recent improvements."
+      },
+      {
+        "id": "o2",
+        "finding_ids": [
+          "f3",
+          "f5"
+        ],
+        "title": "Offer a clear recommended first project and learning pathway for beginners",
+        "concern": "Beginners seek simple, foundational workflow examples that teach core concepts without overwhelming complexity, and advice to start small is common community wisdom.",
+        "website_evidence": [
+          {
+            "source_id": "src_74c32ce3207749769956",
+            "quote": "Open any step, see what it does, and explain to anyone who runs it."
+          }
+        ],
+        "rationale": "Homepage messaging encourages understanding of workflows but lacks explicit beginner learning paths or example projects. Providing a clear 'Your first workflow' tutorial or starter template with step explanations could help new users learn more effectively and build confidence.",
+        "experiment_type": "headline",
+        "proposed_copy": "\"Get started: Build your first simple workflow and learn the fundamentals step-by-step.\"",
+        "evaluation": "Test engagement metrics on a beginner tutorial page with clear messaging, and collect beginner user feedback on perceived ease and confidence gains.",
+        "qualification": "Current homepage text is brief and does not specify educational content or beginner projects."
+      },
+      {
+        "id": "o3",
+        "finding_ids": [
+          "f4"
+        ],
+        "title": "Improve and consolidate advanced feature learning resources for integrations like AI voice agents",
+        "concern": "One user reports difficulty integrating AI voice agents despite completing level 1 courses, indicating possible gaps or fragmentation in advanced tutorial materials.",
+        "website_evidence": [
+          {
+            "source_id": "src_cfe36a9d4348c9d3ee27",
+            "quote": "These courses are short, clear, and focused directly on the core concepts of n8n, no fluff."
+          },
+          {
+            "source_id": "src_cfe36a9d4348c9d3ee27",
+            "quote": "Level 1 is foundational and gives you exactly what you need.."
+          }
+        ],
+        "rationale": "While beginner courses exist, advanced integration tutorials might need clearer organization or expansion to reduce user struggle with features like AI voice agents.",
+        "experiment_type": "FAQ",
+        "proposed_copy": "\"Q: How do I set up and troubleshoot AI voice agent integrations in n8n?\" followed by step-based guidance and common pitfalls.",
+        "evaluation": "Track reductions in forum questions about this integration and improved user success rates after launching enhanced FAQ content.",
+        "qualification": "This is based on a single user report; other users may not face the same issues."
+      }
+    ],
+    "claim_checks": [
+      {
+        "claim": "You can self-host n8n easily with methods like Docker Compose and one-line setups.",
+        "customer_evidence": [
+          {
+            "source_id": "src_0e9d824a2d5a97196036",
+            "quote": "However, as a person who doesn’t have that much coding experience, I was quite upset by the fact that n8n has a steep learning curve — mainly due to the fact that there are no easy step-by-step guides on how to self-host n8n on the cloud or even local machine (though, I need a cloud-based solution because my laptop doesn’t always have the internet connection!) cheap and easy."
+          }
+        ],
+        "product_evidence": [
+          {
+            "source_id": "src_f6a63725b97a6848ac99",
+            "quote": "You can self-host n8n on your own infrastructure, on-premises, or in a private cloud, using Docker Compose, one-line setup, or other deployment methods."
+          }
+        ],
+        "assessment": "contradicted_by_supplied_product_text",
+        "explanation": "The product docs state that self-hosting is possible with Docker Compose and one-line setup. However, a customer reports in 2021 that self-hosting has a steep learning curve and lacks easy guides to do so cheaply and easily, indicating that 'easy' is not experienced by all."
+      }
+    ],
+    "limitations": [
+      "The homepage text excerpts are minimal and do not show full current educational or hosting resources, limiting understanding of current beginner support.",
+      "Customer feedback is from a limited number of forum posts, some dated (2021), and may not reflect improvements made since then.",
+      "No direct evidence on actual effectiveness or detailed content of learning resources or guides is provided.",
+      "No commercial outcome data or broad user surveys are included to generalize findings beyond individual contributors."
+    ]
+  },
+  "review_notes": [
+    "Hand-check of f1: one 2021 contributor reports difficulty. The plural/present-tense interpretation overgeneralizes. Supplied current docs list deployment options; they do not prove subjective ease or absence of guides.",
+    "Hand-check of f2: one historical affordability account cannot establish regional purchasing power, current prices or a broader segment objection.",
+    "Hand-check of f3 and o2: the selected posts support interest in manageable first tasks; a favorable course reply qualifies a missing-resource interpretation. Only a homepage excerpt was inspected. Test message clarity before creating new resources.",
+    "Hand-check of the factual assessment: the model marked an ease claim contradicted by product text. The product excerpt only lists deployment methods; it establishes neither ease nor difficulty. Treat the assessment as not verified.",
+    "Before any copy experiment: confirm the proposed resource exists and is suitable, interview intended users, then pre-specify a controlled test, task-completion metric, guardrails and sample-size plan. Engagement alone does not prove customer value."
+  ]
+}

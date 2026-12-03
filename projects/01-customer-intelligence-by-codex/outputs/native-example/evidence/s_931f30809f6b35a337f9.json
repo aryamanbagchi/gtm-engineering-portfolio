@@ -1,0 +1,22 @@
+{
+  "title": "Deal C · price objection",
+  "kind": "sales_call",
+  "text": "Buyer: The project is outside this quarter’s budget. Even with support clarified we cannot fund this now.",
+  "deal_id": "deal-c",
+  "segment": "Small B2B services",
+  "published_at": "2026-10-01",
+  "visibility": "internal",
+  "synthetic": true,
+  "unit": "feedback_item",
+  "collection_group": "deal-c",
+  "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result.",
+  "role": "customer",
+  "id": "s_931f30809f6b35a337f9",
+  "collected_at": "2026-11-12T01:13:01+00:00",
+  "previous_version": null,
+  "possible_duplicate": null,
+  "text_sha256": "c3fc32a1de5fa0ecb8ab637831cbae452a370a6fde309b371f4267ce4ba8d25c",
+  "at": "2026-11-12T01:13:01+00:00",
+  "seq": 12,
+  "event_type": "source"
+}

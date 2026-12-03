@@ -1,0 +1,11 @@
+workspace/
+__pycache__/
+*.pyc
+*.tmp
+.env
+.env.*
+.DS_Store
+.claude/settings.local.json
+
+# Golden outputs hold real lemlist-run data (see tests/golden.py): never published.
+tests/fixtures/golden/

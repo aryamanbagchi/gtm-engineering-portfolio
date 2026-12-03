@@ -1,0 +1,8 @@
+{
+  "checked_at": "2026-11-11T20:28:39.597521+00:00",
+  "url": "https://example.com",
+  "status": "passed",
+  "text_characters": 171,
+  "response_hash": "25ddf2c883e0d1958ea971d279a7e4f0fd446724ee3db7db19dadabd4a62e484",
+  "scope": "Single static public HTML page only; does not establish support for other sites."
+}

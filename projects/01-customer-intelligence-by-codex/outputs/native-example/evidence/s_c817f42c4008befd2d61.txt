@@ -1,0 +1,1 @@
+The service includes discovery, one implementation project, testing, documentation and a handover workshop. Ongoing monitoring, incident response and maintenance after handover are not included. No recurring support package has been approved. The team has not validated capacity or pricing for ongoing support.

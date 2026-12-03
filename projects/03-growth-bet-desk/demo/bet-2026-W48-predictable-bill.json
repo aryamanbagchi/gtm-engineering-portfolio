@@ -1,0 +1,80 @@
+{
+  "bet_id": "2026-W48-predictable-bill",
+  "hypothesis": "Small outbound teams who worry about cost will reply more to a message about adding people and senders without rethinking their setup than to a lead-database message.",
+  "evidence": [
+    "bill-creep-drives-instantly-switch"
+  ],
+  "belief_id": "B2-price-predictability",
+  "variants": {
+    "A": {
+      "subject": "Find leads for your outbound team",
+      "body": "Building a prospect list takes time. lemlist includes a lead database, so you can find leads and start your outreach in the same tool.\n\nWant to see how it works for your team?",
+      "claims_used": [
+        "C4"
+      ],
+      "label": "control"
+    },
+    "B": {
+      "subject": "Growing your outbound team?",
+      "body": "Hiring another SDR shouldn't mean rethinking your setup. The lemlist Email plan lists unlimited users and senders, so your team can grow without adding friction.\n\nWorth a quick look if you're planning to scale outbound?",
+      "claims_used": [
+        "C1"
+      ],
+      "label": "challenger"
+    }
+  },
+  "channel": "cold_email",
+  "scope": {
+    "segment": "b2b_saas_2_20_reps",
+    "channel": "cold_email",
+    "period": "2026-12..2027-01"
+  },
+  "unit": "contact",
+  "primary_metric": "reply",
+  "guardrails": [
+    {
+      "metric": "unsubscribe",
+      "max_harm_abs": 0.005
+    },
+    {
+      "metric": "negative_reply",
+      "max_harm_abs": 0.01
+    }
+  ],
+  "baseline_rate": 0.03,
+  "baseline_source": "assumed",
+  "mde_relative": 0.5,
+  "weekly_volume_per_arm": 1000,
+  "max_weeks": 6,
+  "checkpoints": [
+    0.5,
+    1.0
+  ],
+  "decision_rule": {
+    "p_switch": 0.97,
+    "p_stop": 0.03,
+    "el_max_frac_of_baseline": 0.05,
+    "guard_harm_p": 0.8,
+    "guard_pass_p": 0.2,
+    "decidable_min": 0.6
+  },
+  "expected_outcome_lag_days": 7,
+  "seed": 4811,
+  "drafted_by": "bet-drafter subagent (Sonnet), 2026-11-23, CP4b rerun (claims_used required for both variants)",
+  "expected_effect_by_drafter": "higher reply rate from cost-sensitive small teams",
+  "demo": {
+    "seed_chosen": true,
+    "outcome_seed": 15,
+    "seeds_tried": 15,
+    "contacts_seed": 48,
+    "n_contacts": 6400,
+    "truth": "no difference",
+    "criterion": "B leads by >= 25% relative at the interim look (1,500 per arm) with KEEP_RUNNING; final NO_RELIABLE_DIFFERENCE",
+    "criterion_min_relative_lead": 0.25,
+    "aa_p_lead_at_least_criterion": 0.1443,
+    "aa_runs": 20000,
+    "aa_note": "P(B >= 1.25 x A and B > A) with both arms at 3%, 1,500 per arm, seeded 20261118",
+    "choose_seed_sha256": "b03476b4495ba93f3d9a1d8d978c03991a07078c90b45ac168757a546fa9e16a",
+    "stamp": "SIMULATED (truth known)"
+  }
+}

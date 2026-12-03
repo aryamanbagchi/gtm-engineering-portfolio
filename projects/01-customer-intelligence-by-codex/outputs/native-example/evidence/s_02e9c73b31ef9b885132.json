@@ -1,0 +1,22 @@
+{
+  "title": "Deal D · timing objection",
+  "kind": "sales_call",
+  "text": "Buyer: We are changing CRM systems. We need to finish the migration before starting automation; the proposal wording is clear.",
+  "deal_id": "deal-d",
+  "segment": "Small B2B services",
+  "published_at": "2026-10-01",
+  "visibility": "internal",
+  "synthetic": true,
+  "unit": "feedback_item",
+  "collection_group": "deal-d",
+  "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result.",
+  "role": "customer",
+  "id": "s_02e9c73b31ef9b885132",
+  "collected_at": "2026-11-12T01:13:01+00:00",
+  "previous_version": null,
+  "possible_duplicate": null,
+  "text_sha256": "4af67138000b6d48ec6ee320f2d877616b448014a53647d39aa8aa4c1ba7c3ae",
+  "at": "2026-11-12T01:13:01+00:00",
+  "seq": 14,
+  "event_type": "source"
+}

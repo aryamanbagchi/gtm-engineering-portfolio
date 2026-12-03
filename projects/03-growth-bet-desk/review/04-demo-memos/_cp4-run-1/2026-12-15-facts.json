@@ -1,0 +1,82 @@
+{
+  "aa_b_leads_interim": {
+    "source": "validation/calibration.json b_leads_interim (SIMULATED)",
+    "text": "46% to 49%",
+    "value": 0.46485
+  },
+  "aa_false_stop": {
+    "source": "validation/calibration.json (max over sizes, SIMULATED)",
+    "text": "5.0%",
+    "value": 0.0502
+  },
+  "aa_false_switch": {
+    "source": "validation/calibration.json (max over sizes, SIMULATED)",
+    "text": "4.9%",
+    "value": 0.0488
+  },
+  "api_equiv_usd": {
+    "source": "ledger.costs (API-equivalent, not charged)",
+    "text": "$0.26",
+    "value": 0.25706478
+  },
+  "hunch_acc": {
+    "source": "validation/hunch/final-scores.json (best model)",
+    "text": "7 in 10",
+    "value": 0.715
+  },
+  "memo_date": {
+    "source": "command argument",
+    "text": "2026-12-15",
+    "value": "2026-12-15"
+  },
+  "n_belief_changes": {
+    "source": "ledger.belief_versions since last memo",
+    "text": "0",
+    "value": 0
+  },
+  "n_belief_proposals": {
+    "source": "ledger.belief_proposals awaiting approval",
+    "text": "1",
+    "value": 1
+  },
+  "n_bets_ready": {
+    "source": "bets in draft with a decidable report",
+    "text": "0",
+    "value": 0
+  },
+  "n_verdicts": {
+    "source": "ledger.verdicts judged since last memo",
+    "text": "0",
+    "value": 0
+  },
+  "rule_p_switch": {
+    "source": "calibrated threshold t_cal",
+    "text": "97%",
+    "value": 0.97
+  },
+  "tokens": {
+    "source": "ledger.costs",
+    "text": "444,693",
+    "value": 444693
+  },
+  "val_desk_one_in": {
+    "source": "validation/final/results.json n=1000 judge_wrong_when_speaks, as betdesk.one_in(x)",
+    "text": "1 time in 100",
+    "value": 0.010183299389002037
+  },
+  "val_e": {
+    "source": "validation/final/results.json n=1000",
+    "text": "10",
+    "value": 10
+  },
+  "val_naive_one_in": {
+    "source": "validation/final/results.json n=1000 naive_wrong, as betdesk.one_in(x)",
+    "text": "1 time in 8",
+    "value": 0.12003000750187547
+  },
+  "validation_status": {
+    "source": "projects/03-growth-bet-desk/validation/final/results.json",
+    "text": "frozen",
+    "value": true
+  }
+}

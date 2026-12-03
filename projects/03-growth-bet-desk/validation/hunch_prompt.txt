@@ -1,0 +1,11 @@
+You are taking part in a measured test. Do not use any tools: no web search, no file reads, no code. Answer from your own judgement only.
+
+Below are pairs of headlines. In each pair, both headlines were shown, at random, to readers of the same US media website for the same story with the same image, and the site counted how many readers clicked each one.
+
+Which headline got more clicks from website readers? Answer with 1 or 2 for each item.
+
+Reply with one line per item and nothing else, in exactly this format:
+<item>: <1 or 2>
+
+Items:
+{ITEMS}

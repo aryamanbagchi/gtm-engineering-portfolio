@@ -1,0 +1,162 @@
+{
+  "aa_b_leads_interim": {
+    "source": "validation/calibration.json b_leads_interim (SIMULATED)",
+    "text": "46% to 49%",
+    "value": 0.46485
+  },
+  "aa_false_stop": {
+    "source": "validation/calibration.json (max over sizes, SIMULATED)",
+    "text": "5.0%",
+    "value": 0.0502
+  },
+  "aa_false_switch": {
+    "source": "validation/calibration.json (max over sizes, SIMULATED)",
+    "text": "4.9%",
+    "value": 0.0488
+  },
+  "api_equiv_usd": {
+    "source": "ledger.costs (API-equivalent, not charged)",
+    "text": "$0.47",
+    "value": 0.47296032
+  },
+  "b0_baseline": {
+    "source": "bet.json",
+    "text": "3.0%",
+    "value": 0.03
+  },
+  "b0_classic_n": {
+    "source": "stats.sample_size_two_prop",
+    "text": "2,515",
+    "value": 2515
+  },
+  "b0_p_answer": {
+    "source": "simulate.decidability (seeded, SIMULATED)",
+    "text": "89%",
+    "value": 0.891
+  },
+  "b0_weeks": {
+    "source": "simulate.decidability",
+    "text": "3",
+    "value": 3
+  },
+  "b1_baseline": {
+    "source": "bet.json",
+    "text": "0.3%",
+    "value": 0.003
+  },
+  "b1_classic_n": {
+    "source": "stats.sample_size_two_prop",
+    "text": "26,061",
+    "value": 26061
+  },
+  "b1_fix0_mde": {
+    "source": "simulate.suggest_fixes",
+    "text": "100%",
+    "value": 1.0
+  },
+  "b1_fix1_p": {
+    "source": "simulate.suggest_fixes",
+    "text": "99%",
+    "value": 0.993
+  },
+  "b1_fix2_w": {
+    "source": "stats.sample_size_two_prop",
+    "text": "27",
+    "value": 27
+  },
+  "b1_p_answer": {
+    "source": "simulate.decidability (seeded, SIMULATED)",
+    "text": "32%",
+    "value": 0.324
+  },
+  "b1_weeks": {
+    "source": "simulate.decidability",
+    "text": "6",
+    "value": 6
+  },
+  "cri_level": {
+    "source": "credible interval level",
+    "text": "90%",
+    "value": 0.9
+  },
+  "hunch_acc": {
+    "source": "validation/hunch/final-scores.json (best model)",
+    "text": "7 in 10",
+    "value": 0.715
+  },
+  "memo_date": {
+    "source": "command argument",
+    "text": "2026-11-23",
+    "value": "2026-11-23"
+  },
+  "n_belief_changes": {
+    "source": "ledger.belief_versions since last memo",
+    "text": "0",
+    "value": 0
+  },
+  "n_belief_proposals": {
+    "source": "ledger.belief_proposals awaiting approval",
+    "text": "0",
+    "value": 0
+  },
+  "n_bets_ready": {
+    "source": "bets in draft with a decidable report",
+    "text": "1",
+    "value": 1
+  },
+  "n_checkpoints": {
+    "source": "ledger.verdicts KEEP_RUNNING (interim results) since the last memo",
+    "text": "0",
+    "value": 0
+  },
+  "n_findings": {
+    "source": "P1 MEMORY.md active findings",
+    "text": "6",
+    "value": 6
+  },
+  "n_verdicts": {
+    "source": "ledger.verdicts (final, SWITCH or STOP_B) since the last memo",
+    "text": "0",
+    "value": 0
+  },
+  "outcomes": {
+    "source": "ledger.imports",
+    "text": "none",
+    "value": 0
+  },
+  "per_contacts": {
+    "source": "unit for cost of being wrong",
+    "text": "1,000",
+    "value": 1000
+  },
+  "rule_p_switch": {
+    "source": "calibrated threshold t_cal",
+    "text": "97%",
+    "value": 0.97
+  },
+  "tokens": {
+    "source": "ledger.costs",
+    "text": "592,508",
+    "value": 592508
+  },
+  "val_desk_one_in": {
+    "source": "validation/final/results.json n=1000 judge_wrong_when_speaks, as betdesk.one_in(x)",
+    "text": "1 time in 100",
+    "value": 0.010183299389002037
+  },
+  "val_e": {
+    "source": "validation/final/results.json n=1000",
+    "text": "10",
+    "value": 10
+  },
+  "val_naive_one_in": {
+    "source": "validation/final/results.json n=1000 naive_wrong, as betdesk.one_in(x)",
+    "text": "1 time in 8",
+    "value": 0.12003000750187547
+  },
+  "validation_status": {
+    "source": "projects/03-growth-bet-desk/validation/final/results.json",
+    "text": "frozen",
+    "value": true
+  }
+}

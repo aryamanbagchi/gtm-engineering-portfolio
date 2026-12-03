@@ -1,0 +1,2182 @@
+{
+  "label": "Synthetic two-round scenario; model analyses executed live; founder decisions scripted and labelled. No real outcomes.",
+  "study_id": "study_a27128b2eb074977",
+  "round_one": {
+    "id": "run_77662e5f820f41d1",
+    "created_at": "2026-11-11T23:20:01.716217+00:00",
+    "status": "completed",
+    "mode": "learning",
+    "stage": "Learning cycle saved",
+    "snapshot": {
+      "id": "study_a27128b2eb074977",
+      "created_at": "2026-11-11T23:20:01.692948+00:00",
+      "company": {
+        "name": "Fictional \u00b7 Northstar Automation",
+        "audience": "Operations leaders at small B2B service companies",
+        "context": "Entirely fictional service company and synthetic deal records. Implementation and handover only; no ongoing maintenance included. Demonstrate evidence and decision updates, not commercial results.",
+        "question": "Why are prospects hesitating after proposals, and should we change messaging or the service offer?"
+      },
+      "sources": [
+        {
+          "title": "Synthetic homepage",
+          "kind": "homepage",
+          "text": "We build automation for busy service teams. Connect your tools and focus on your clients.",
+          "url": "",
+          "published_at": "2026-10-01",
+          "collected_at": "2026-11-11T23:20:01.696190+00:00",
+          "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result.",
+          "synthetic": true,
+          "unit": "document",
+          "collection_group": "Synthetic homepage",
+          "deal_id": "",
+          "segment": "Small B2B services",
+          "visibility": "internal",
+          "retrieved_at": "2026-11-11T23:20:01.696190+00:00",
+          "raw_response_sha256": null,
+          "ingestion": "supplied text preserved verbatim",
+          "resolved_url": "",
+          "role": "company",
+          "id": "src_a4b3d0bf08a35ede63fa",
+          "text_sha256": "564092714d4f6081d22c0ba50c1c3c73634434ef9191bb8815bbb102a3d6f0f5"
+        },
+        {
+          "title": "Synthetic approved service brief",
+          "kind": "service_brief",
+          "text": "The service includes discovery, one implementation project, testing, documentation and a handover workshop. Ongoing monitoring, incident response and maintenance after handover are not included. No recurring support package has been approved. The team has not validated capacity or pricing for ongoing support.",
+          "url": "",
+          "published_at": "2026-10-01",
+          "collected_at": "2026-11-11T23:20:01.697594+00:00",
+          "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result.",
+          "synthetic": true,
+          "unit": "document",
+          "collection_group": "Synthetic approved service brief",
+          "deal_id": "",
+          "segment": "Small B2B services",
+          "visibility": "internal",
+          "retrieved_at": "2026-11-11T23:20:01.697594+00:00",
+          "raw_response_sha256": null,
+          "ingestion": "supplied text preserved verbatim",
+          "resolved_url": "",
+          "role": "company",
+          "id": "src_ae8acde2473b76f60c1b",
+          "text_sha256": "f22203e22c3e7c6e85c924eedb707b33c2a9410bd1256059d75c17f9b17b9056"
+        },
+        {
+          "title": "Synthetic proposal scope",
+          "kind": "proposal",
+          "text": "Implementation project: deliver the agreed workflow and documentation, then hand over to the client. The proposal does not explicitly state who handles incidents after handover.",
+          "url": "",
+          "published_at": "2026-10-01",
+          "collected_at": "2026-11-11T23:20:01.699325+00:00",
+          "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result.",
+          "synthetic": true,
+          "unit": "document",
+          "collection_group": "Synthetic proposal scope",
+          "deal_id": "",
+          "segment": "Small B2B services",
+          "visibility": "internal",
+          "retrieved_at": "2026-11-11T23:20:01.699325+00:00",
+          "raw_response_sha256": null,
+          "ingestion": "supplied text preserved verbatim",
+          "resolved_url": "",
+          "role": "customer",
+          "id": "src_760acecfa94b6c0eee03",
+          "text_sha256": "48735750522368000098c22b40be0fe8e2ff6167c6ff74c6c62546d849045acd"
+        },
+        {
+          "title": "Deal A \u00b7 sales call",
+          "kind": "sales_call",
+          "text": "Buyer: Who fixes the workflow when an API changes after delivery? We have no technical owner. Seller: We provide documentation at handover. Buyer: I need to understand what happens after that before signing.",
+          "url": "",
+          "published_at": "2026-10-01",
+          "collected_at": "2026-11-11T23:20:01.700141+00:00",
+          "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result.",
+          "synthetic": true,
+          "unit": "feedback_item",
+          "collection_group": "deal-a",
+          "deal_id": "deal-a",
+          "segment": "Small B2B services",
+          "visibility": "internal",
+          "retrieved_at": "2026-11-11T23:20:01.700141+00:00",
+          "raw_response_sha256": null,
+          "ingestion": "supplied text preserved verbatim",
+          "resolved_url": "",
+          "role": "customer",
+          "id": "src_0330480a1e1a5297ac64",
+          "text_sha256": "535bebd81b9e0bcbd7eece7050c9c77aa80379f875848ff54dd551e9d0ae0f7c"
+        },
+        {
+          "title": "Deal B \u00b7 sales call",
+          "kind": "sales_call",
+          "text": "Buyer: The implementation sounds useful, but we do not want an unsupported workflow. Please explain who owns maintenance after launch.",
+          "url": "",
+          "published_at": "2026-10-01",
+          "collected_at": "2026-11-11T23:20:01.701605+00:00",
+          "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result.",
+          "synthetic": true,
+          "unit": "feedback_item",
+          "collection_group": "deal-b",
+          "deal_id": "deal-b",
+          "segment": "Small B2B services",
+          "visibility": "internal",
+          "retrieved_at": "2026-11-11T23:20:01.701605+00:00",
+          "raw_response_sha256": null,
+          "ingestion": "supplied text preserved verbatim",
+          "resolved_url": "",
+          "role": "customer",
+          "id": "src_7722bb878db4154e6221",
+          "text_sha256": "edb5618625bc417c13957a5c38fda6c955fc759ea4f98d897113d5b70a9ee6d5"
+        },
+        {
+          "title": "Deal C \u00b7 price objection",
+          "kind": "sales_call",
+          "text": "Buyer: The project is outside this quarter\u2019s budget. Even with support clarified we cannot fund this now.",
+          "url": "",
+          "published_at": "2026-10-01",
+          "collected_at": "2026-11-11T23:20:01.703698+00:00",
+          "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result.",
+          "synthetic": true,
+          "unit": "feedback_item",
+          "collection_group": "deal-c",
+          "deal_id": "deal-c",
+          "segment": "Small B2B services",
+          "visibility": "internal",
+          "retrieved_at": "2026-11-11T23:20:01.703698+00:00",
+          "raw_response_sha256": null,
+          "ingestion": "supplied text preserved verbatim",
+          "resolved_url": "",
+          "role": "customer",
+          "id": "src_35e565fbad4b50470a78",
+          "text_sha256": "c3fc32a1de5fa0ecb8ab637831cbae452a370a6fde309b371f4267ce4ba8d25c"
+        },
+        {
+          "title": "Deal D \u00b7 timing objection",
+          "kind": "sales_call",
+          "text": "Buyer: We are changing CRM systems. We need to finish the migration before starting automation; the proposal wording is clear.",
+          "url": "",
+          "published_at": "2026-10-01",
+          "collected_at": "2026-11-11T23:20:01.705859+00:00",
+          "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result.",
+          "synthetic": true,
+          "unit": "feedback_item",
+          "collection_group": "deal-d",
+          "deal_id": "deal-d",
+          "segment": "Small B2B services",
+          "visibility": "internal",
+          "retrieved_at": "2026-11-11T23:20:01.705859+00:00",
+          "raw_response_sha256": null,
+          "ingestion": "supplied text preserved verbatim",
+          "resolved_url": "",
+          "role": "customer",
+          "id": "src_eabed41616c63ffde8dc",
+          "text_sha256": "4af67138000b6d48ec6ee320f2d877616b448014a53647d39aa8aa4c1ba7c3ae"
+        },
+        {
+          "title": "Deal E \u00b7 client review",
+          "kind": "client_review",
+          "text": "Client: The handover was clear. Our internal engineer owns maintenance and the documentation was enough for us. We did not expect ongoing support.",
+          "url": "",
+          "published_at": "2026-10-01",
+          "collected_at": "2026-11-11T23:20:01.708053+00:00",
+          "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result.",
+          "synthetic": true,
+          "unit": "feedback_item",
+          "collection_group": "deal-e",
+          "deal_id": "deal-e",
+          "segment": "Small B2B services",
+          "visibility": "internal",
+          "retrieved_at": "2026-11-11T23:20:01.708053+00:00",
+          "raw_response_sha256": null,
+          "ingestion": "supplied text preserved verbatim",
+          "resolved_url": "",
+          "role": "customer",
+          "id": "src_e46034fdee88fb13824f",
+          "text_sha256": "a08f415c91609e4b11dbc00dbd7374fc42dae8c15859308ac82b3b8ec7e9101d"
+        },
+        {
+          "title": "Deal F \u00b7 known status",
+          "kind": "deal_outcome",
+          "text": "Opportunity F is marked won in this synthetic scenario. The buyer already had an internal technical owner. No causal reason for the win was verified.",
+          "url": "",
+          "published_at": "2026-10-01",
+          "collected_at": "2026-11-11T23:20:01.712134+00:00",
+          "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result.",
+          "synthetic": true,
+          "unit": "feedback_item",
+          "collection_group": "deal-f",
+          "deal_id": "deal-f",
+          "segment": "Small B2B services",
+          "visibility": "internal",
+          "retrieved_at": "2026-11-11T23:20:01.712134+00:00",
+          "raw_response_sha256": null,
+          "ingestion": "supplied text preserved verbatim",
+          "resolved_url": "",
+          "role": "customer",
+          "id": "src_9d15b8a908af3246b413",
+          "text_sha256": "706569fb48143cabd2922216abd0e060b686255a53952eb9a1e58bd51e719669"
+        }
+      ],
+      "imports": [
+        {
+          "input": {
+            "title": "Synthetic homepage",
+            "kind": "homepage",
+            "text": "We build automation for busy service teams. Connect your tools and focus on your clients.",
+            "deal_id": "",
+            "segment": "Small B2B services",
+            "published_at": "2026-10-01",
+            "visibility": "internal",
+            "synthetic": true,
+            "unit": "document",
+            "collection_group": "Synthetic homepage",
+            "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result."
+          },
+          "status": "processed",
+          "source_id": "src_a4b3d0bf08a35ede63fa",
+          "message": "Original text saved; ready for analysis",
+          "id": "import_2331e353e0764dc5",
+          "created_at": "2026-11-11T23:20:01.697047+00:00"
+        },
+        {
+          "input": {
+            "title": "Synthetic approved service brief",
+            "kind": "service_brief",
+            "text": "The service includes discovery, one implementation project, testing, documentation and a handover workshop. Ongoing monitoring, incident response and maintenance after handover are not included. No recurring support package has been approved. The team has not validated capacity or pricing for ongoing support.",
+            "deal_id": "",
+            "segment": "Small B2B services",
+            "published_at": "2026-10-01",
+            "visibility": "internal",
+            "synthetic": true,
+            "unit": "document",
+            "collection_group": "Synthetic approved service brief",
+            "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result."
+          },
+          "status": "processed",
+          "source_id": "src_ae8acde2473b76f60c1b",
+          "message": "Original text saved; ready for analysis",
+          "id": "import_636282c899294901",
+          "created_at": "2026-11-11T23:20:01.698892+00:00"
+        },
+        {
+          "input": {
+            "title": "Synthetic proposal scope",
+            "kind": "proposal",
+            "text": "Implementation project: deliver the agreed workflow and documentation, then hand over to the client. The proposal does not explicitly state who handles incidents after handover.",
+            "deal_id": "",
+            "segment": "Small B2B services",
+            "published_at": "2026-10-01",
+            "visibility": "internal",
+            "synthetic": true,
+            "unit": "document",
+            "collection_group": "Synthetic proposal scope",
+            "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result."
+          },
+          "status": "processed",
+          "source_id": "src_760acecfa94b6c0eee03",
+          "message": "Original text saved; ready for analysis",
+          "id": "import_8001d7689d914b1e",
+          "created_at": "2026-11-11T23:20:01.699738+00:00"
+        },
+        {
+          "input": {
+            "title": "Deal A \u00b7 sales call",
+            "kind": "sales_call",
+            "text": "Buyer: Who fixes the workflow when an API changes after delivery? We have no technical owner. Seller: We provide documentation at handover. Buyer: I need to understand what happens after that before signing.",
+            "deal_id": "deal-a",
+            "segment": "Small B2B services",
+            "published_at": "2026-10-01",
+            "visibility": "internal",
+            "synthetic": true,
+            "unit": "feedback_item",
+            "collection_group": "deal-a",
+            "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result."
+          },
+          "status": "processed",
+          "source_id": "src_0330480a1e1a5297ac64",
+          "message": "Original text saved; ready for analysis",
+          "id": "import_1b3a43835c6543f6",
+          "created_at": "2026-11-11T23:20:01.700979+00:00"
+        },
+        {
+          "input": {
+            "title": "Deal B \u00b7 sales call",
+            "kind": "sales_call",
+            "text": "Buyer: The implementation sounds useful, but we do not want an unsupported workflow. Please explain who owns maintenance after launch.",
+            "deal_id": "deal-b",
+            "segment": "Small B2B services",
+            "published_at": "2026-10-01",
+            "visibility": "internal",
+            "synthetic": true,
+            "unit": "feedback_item",
+            "collection_group": "deal-b",
+            "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result."
+          },
+          "status": "processed",
+          "source_id": "src_7722bb878db4154e6221",
+          "message": "Original text saved; ready for analysis",
+          "id": "import_8807938b87aa4892",
+          "created_at": "2026-11-11T23:20:01.703272+00:00"
+        },
+        {
+          "input": {
+            "title": "Deal C \u00b7 price objection",
+            "kind": "sales_call",
+            "text": "Buyer: The project is outside this quarter\u2019s budget. Even with support clarified we cannot fund this now.",
+            "deal_id": "deal-c",
+            "segment": "Small B2B services",
+            "published_at": "2026-10-01",
+            "visibility": "internal",
+            "synthetic": true,
+            "unit": "feedback_item",
+            "collection_group": "deal-c",
+            "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result."
+          },
+          "status": "processed",
+          "source_id": "src_35e565fbad4b50470a78",
+          "message": "Original text saved; ready for analysis",
+          "id": "import_5c1bbedc9b4d48b5",
+          "created_at": "2026-11-11T23:20:01.705340+00:00"
+        },
+        {
+          "input": {
+            "title": "Deal D \u00b7 timing objection",
+            "kind": "sales_call",
+            "text": "Buyer: We are changing CRM systems. We need to finish the migration before starting automation; the proposal wording is clear.",
+            "deal_id": "deal-d",
+            "segment": "Small B2B services",
+            "published_at": "2026-10-01",
+            "visibility": "internal",
+            "synthetic": true,
+            "unit": "feedback_item",
+            "collection_group": "deal-d",
+            "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result."
+          },
+          "status": "processed",
+          "source_id": "src_eabed41616c63ffde8dc",
+          "message": "Original text saved; ready for analysis",
+          "id": "import_5c994185c95d410f",
+          "created_at": "2026-11-11T23:20:01.707675+00:00"
+        },
+        {
+          "input": {
+            "title": "Deal E \u00b7 client review",
+            "kind": "client_review",
+            "text": "Client: The handover was clear. Our internal engineer owns maintenance and the documentation was enough for us. We did not expect ongoing support.",
+            "deal_id": "deal-e",
+            "segment": "Small B2B services",
+            "published_at": "2026-10-01",
+            "visibility": "internal",
+            "synthetic": true,
+            "unit": "feedback_item",
+            "collection_group": "deal-e",
+            "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result."
+          },
+          "status": "processed",
+          "source_id": "src_e46034fdee88fb13824f",
+          "message": "Original text saved; ready for analysis",
+          "id": "import_8314fc495cd84379",
+          "created_at": "2026-11-11T23:20:01.710667+00:00"
+        },
+        {
+          "input": {
+            "title": "Deal F \u00b7 known status",
+            "kind": "deal_outcome",
+            "text": "Opportunity F is marked won in this synthetic scenario. The buyer already had an internal technical owner. No causal reason for the win was verified.",
+            "deal_id": "deal-f",
+            "segment": "Small B2B services",
+            "published_at": "2026-10-01",
+            "visibility": "internal",
+            "synthetic": true,
+            "unit": "feedback_item",
+            "collection_group": "deal-f",
+            "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result."
+          },
+          "status": "processed",
+          "source_id": "src_9d15b8a908af3246b413",
+          "message": "Original text saved; ready for analysis",
+          "id": "import_554d261a284d48ce",
+          "created_at": "2026-11-11T23:20:01.715211+00:00"
+        }
+      ],
+      "decisions": []
+    },
+    "error": null,
+    "public_research": false,
+    "retrieval": {
+      "selected_ids": [
+        "src_ae8acde2473b76f60c1b",
+        "src_a4b3d0bf08a35ede63fa",
+        "src_0330480a1e1a5297ac64",
+        "src_760acecfa94b6c0eee03",
+        "src_e46034fdee88fb13824f",
+        "src_eabed41616c63ffde8dc",
+        "src_7722bb878db4154e6221",
+        "src_9d15b8a908af3246b413",
+        "src_35e565fbad4b50470a78"
+      ],
+      "excluded_ids": [],
+      "character_budget": 14000
+    },
+    "previous_cycle_id": null,
+    "new_source_ids": [
+      "src_a4b3d0bf08a35ede63fa",
+      "src_ae8acde2473b76f60c1b",
+      "src_760acecfa94b6c0eee03",
+      "src_0330480a1e1a5297ac64",
+      "src_7722bb878db4154e6221",
+      "src_35e565fbad4b50470a78",
+      "src_eabed41616c63ffde8dc",
+      "src_e46034fdee88fb13824f",
+      "src_9d15b8a908af3246b413"
+    ],
+    "result": {
+      "summary": "This is a synthetic scenario with invented feedback from small B2B service company prospects. The most common source of hesitation after proposals is buyer uncertainty about ongoing support and workflow maintenance post-handover. Some buyers have no internal technical owner, leading to concerns about being left with an unsupported solution (p7, p8, p18, p19). In contrast, buyers with their own technical resources expressed satisfaction with the handover and documentation, and did not expect further support (p13, p14, p15, p21). There are also instances of timing (p16, p17) and budget objections (p23, p24) not directly related to support questions. The current offer explicitly excludes ongoing support (p2, p3, p4, p12), which is not always clear to all buyers at proposal stage.",
+      "recommendations": [
+        {
+          "id": "rec1",
+          "title": "Clarify Post-Handover Support Responsibility",
+          "observation": "Multiple buyers hesitated because they were unclear who would handle support and incidents after project handover, especially those without an internal technical owner.",
+          "action": "Add explicit language in proposals and sales messaging clarifying that ongoing monitoring, incident response, and maintenance are not included, and that the client is responsible for support post-handover.",
+          "rationale": "Increasing clarity may help prospects assess internal readiness and set expectations, reducing hesitation from fear of being unsupported.",
+          "evidence": [
+            {
+              "source_id": "src_0330480a1e1a5297ac64",
+              "quote": "Buyer: Who fixes the workflow when an API changes after delivery?",
+              "start": 0,
+              "end": 65,
+              "context": "Buyer: Who fixes the workflow when an API changes after delivery? We have no technical owner. Seller: We provide documentation at handover. Buyer: I need to understand what happens after that before signing.",
+              "title": "Deal A \u00b7 sales call",
+              "synthetic": true
+            },
+            {
+              "source_id": "src_0330480a1e1a5297ac64",
+              "quote": "We have no technical owner.",
+              "start": 66,
+              "end": 93,
+              "context": "Buyer: Who fixes the workflow when an API changes after delivery? We have no technical owner. Seller: We provide documentation at handover. Buyer: I need to understand what happens after that before signing.",
+              "title": "Deal A \u00b7 sales call",
+              "synthetic": true
+            },
+            {
+              "source_id": "src_0330480a1e1a5297ac64",
+              "quote": "Buyer: I need to understand what happens after that before signing.",
+              "start": 140,
+              "end": 207,
+              "context": "Buyer: Who fixes the workflow when an API changes after delivery? We have no technical owner. Seller: We provide documentation at handover. Buyer: I need to understand what happens after that before signing.",
+              "title": "Deal A \u00b7 sales call",
+              "synthetic": true
+            },
+            {
+              "source_id": "src_760acecfa94b6c0eee03",
+              "quote": "The proposal does not explicitly state who handles incidents after handover.",
+              "start": 101,
+              "end": 177,
+              "context": "Implementation project: deliver the agreed workflow and documentation, then hand over to the client. The proposal does not explicitly state who handles incidents after handover.",
+              "title": "Synthetic proposal scope",
+              "synthetic": true
+            },
+            {
+              "source_id": "src_7722bb878db4154e6221",
+              "quote": "Buyer: The implementation sounds useful, but we do not want an unsupported workflow.",
+              "start": 0,
+              "end": 84,
+              "context": "Buyer: The implementation sounds useful, but we do not want an unsupported workflow. Please explain who owns maintenance after launch.",
+              "title": "Deal B \u00b7 sales call",
+              "synthetic": true
+            },
+            {
+              "source_id": "src_7722bb878db4154e6221",
+              "quote": "Please explain who owns maintenance after launch.",
+              "start": 85,
+              "end": 134,
+              "context": "Buyer: The implementation sounds useful, but we do not want an unsupported workflow. Please explain who owns maintenance after launch.",
+              "title": "Deal B \u00b7 sales call",
+              "synthetic": true
+            }
+          ],
+          "counterevidence": [
+            {
+              "source_id": "src_e46034fdee88fb13824f",
+              "quote": "Client: The handover was clear.",
+              "start": 0,
+              "end": 31,
+              "context": "Client: The handover was clear. Our internal engineer owns maintenance and the documentation was enough for us. We did not expect ongoing support.",
+              "title": "Deal E \u00b7 client review",
+              "synthetic": true
+            },
+            {
+              "source_id": "src_e46034fdee88fb13824f",
+              "quote": "Our internal engineer owns maintenance and the documentation was enough for us.",
+              "start": 32,
+              "end": 111,
+              "context": "Client: The handover was clear. Our internal engineer owns maintenance and the documentation was enough for us. We did not expect ongoing support.",
+              "title": "Deal E \u00b7 client review",
+              "synthetic": true
+            },
+            {
+              "source_id": "src_e46034fdee88fb13824f",
+              "quote": "We did not expect ongoing support.",
+              "start": 112,
+              "end": 146,
+              "context": "Client: The handover was clear. Our internal engineer owns maintenance and the documentation was enough for us. We did not expect ongoing support.",
+              "title": "Deal E \u00b7 client review",
+              "synthetic": true
+            },
+            {
+              "source_id": "src_9d15b8a908af3246b413",
+              "quote": "The buyer already had an internal technical owner.",
+              "start": 56,
+              "end": 106,
+              "context": "Opportunity F is marked won in this synthetic scenario. The buyer already had an internal technical owner. No causal reason for the win was verified.",
+              "title": "Deal F \u00b7 known status",
+              "synthetic": true
+            }
+          ],
+          "uncertainty": "Unclear if explicit clarification will convert hesitant buyers or just filter out those who cannot self-support.",
+          "evaluation": "Supported for buyers without technical ownership; neutral or irrelevant for buyers with in-house capability.",
+          "status": "Synthetic demonstration"
+        },
+        {
+          "id": "rec2",
+          "title": "Screen for Buyer Technical Ownership Early",
+          "observation": "Some buyers have no technical owner and hesitate to proceed without clear support arrangements.",
+          "action": "Ask during qualification if the buyer has an internal technical owner and tailor messaging accordingly.",
+          "rationale": "Helps avoid surprises, enables better targeting, and improves proposal alignment to buyer context.",
+          "evidence": [
+            {
+              "source_id": "src_0330480a1e1a5297ac64",
+              "quote": "We have no technical owner.",
+              "start": 66,
+              "end": 93,
+              "context": "Buyer: Who fixes the workflow when an API changes after delivery? We have no technical owner. Seller: We provide documentation at handover. Buyer: I need to understand what happens after that before signing.",
+              "title": "Deal A \u00b7 sales call",
+              "synthetic": true
+            },
+            {
+              "source_id": "src_7722bb878db4154e6221",
+              "quote": "Buyer: The implementation sounds useful, but we do not want an unsupported workflow.",
+              "start": 0,
+              "end": 84,
+              "context": "Buyer: The implementation sounds useful, but we do not want an unsupported workflow. Please explain who owns maintenance after launch.",
+              "title": "Deal B \u00b7 sales call",
+              "synthetic": true
+            },
+            {
+              "source_id": "src_7722bb878db4154e6221",
+              "quote": "Please explain who owns maintenance after launch.",
+              "start": 85,
+              "end": 134,
+              "context": "Buyer: The implementation sounds useful, but we do not want an unsupported workflow. Please explain who owns maintenance after launch.",
+              "title": "Deal B \u00b7 sales call",
+              "synthetic": true
+            },
+            {
+              "source_id": "src_9d15b8a908af3246b413",
+              "quote": "The buyer already had an internal technical owner.",
+              "start": 56,
+              "end": 106,
+              "context": "Opportunity F is marked won in this synthetic scenario. The buyer already had an internal technical owner. No causal reason for the win was verified.",
+              "title": "Deal F \u00b7 known status",
+              "synthetic": true
+            }
+          ],
+          "counterevidence": [
+            {
+              "source_id": "src_e46034fdee88fb13824f",
+              "quote": "Client: The handover was clear.",
+              "start": 0,
+              "end": 31,
+              "context": "Client: The handover was clear. Our internal engineer owns maintenance and the documentation was enough for us. We did not expect ongoing support.",
+              "title": "Deal E \u00b7 client review",
+              "synthetic": true
+            },
+            {
+              "source_id": "src_e46034fdee88fb13824f",
+              "quote": "Our internal engineer owns maintenance and the documentation was enough for us.",
+              "start": 32,
+              "end": 111,
+              "context": "Client: The handover was clear. Our internal engineer owns maintenance and the documentation was enough for us. We did not expect ongoing support.",
+              "title": "Deal E \u00b7 client review",
+              "synthetic": true
+            },
+            {
+              "source_id": "src_e46034fdee88fb13824f",
+              "quote": "We did not expect ongoing support.",
+              "start": 112,
+              "end": 146,
+              "context": "Client: The handover was clear. Our internal engineer owns maintenance and the documentation was enough for us. We did not expect ongoing support.",
+              "title": "Deal E \u00b7 client review",
+              "synthetic": true
+            }
+          ],
+          "uncertainty": "May reduce total qualified leads but increase conversion among those suitable for the current offer.",
+          "evaluation": "Strongly supported for fit assessment; does not resolve budget/timing objections.",
+          "status": "Synthetic demonstration"
+        },
+        {
+          "id": "rec3",
+          "title": "Do Not Promise Unapproved Ongoing Support",
+          "observation": "The current service offer does not include recurring support, and the company has not validated capacity or pricing for it.",
+          "action": "Avoid suggesting or implying support products until explicitly scoped and approved.",
+          "rationale": "Prevents unrealistic buyer expectations and avoids operational & financial risk associated with unapproved service elements.",
+          "evidence": [
+            {
+              "source_id": "src_ae8acde2473b76f60c1b",
+              "quote": "Ongoing monitoring, incident response and maintenance after handover are not included.",
+              "start": 108,
+              "end": 194,
+              "context": "The service includes discovery, one implementation project, testing, documentation and a handover workshop. Ongoing monitoring, incident response and maintenance after handover are not included. No recurring support package has been approved. The team has not validated capacity or pricing for ongoing support.",
+              "title": "Synthetic approved service brief",
+              "synthetic": true
+            },
+            {
+              "source_id": "src_ae8acde2473b76f60c1b",
+              "quote": "No recurring support package has been approved.",
+              "start": 195,
+              "end": 242,
+              "context": "ludes discovery, one implementation project, testing, documentation and a handover workshop. Ongoing monitoring, incident response and maintenance after handover are not included. No recurring support package has been approved. The team has not validated capacity or pricing for ongoing support.",
+              "title": "Synthetic approved service brief",
+              "synthetic": true
+            },
+            {
+              "source_id": "src_ae8acde2473b76f60c1b",
+              "quote": "The team has not validated capacity or pricing for ongoing support.",
+              "start": 243,
+              "end": 310,
+              "context": "ting, documentation and a handover workshop. Ongoing monitoring, incident response and maintenance after handover are not included. No recurring support package has been approved. The team has not validated capacity or pricing for ongoing support.",
+              "title": "Synthetic approved service brief",
+              "synthetic": true
+            },
+            {
+              "source_id": "src_760acecfa94b6c0eee03",
+              "quote": "The proposal does not explicitly state who handles incidents after handover.",
+              "start": 101,
+              "end": 177,
+              "context": "Implementation project: deliver the agreed workflow and documentation, then hand over to the client. The proposal does not explicitly state who handles incidents after handover.",
+              "title": "Synthetic proposal scope",
+              "synthetic": true
+            }
+          ],
+          "counterevidence": [],
+          "uncertainty": "No buyer-side objection to lack of support from those with technical resources; others may still object.",
+          "evaluation": "Fully supported; maintain alignment with scoped service.",
+          "status": "Synthetic demonstration"
+        }
+      ],
+      "reassessments": [],
+      "unanswered_questions": [
+        "Would some hesitant buyers convert if a priced support package were available?",
+        "How many prospects become non-buyers due specifically to lack of technical ownership/support?",
+        "What proportion of deals lost for budget/timing reasons might close if deferred or restructured?"
+      ],
+      "limitations": [
+        "All feedback is synthetic and not predictive of real customer behavior.",
+        "No observational data on outcomes after clarifying support responsibility.",
+        "Cannot infer exact impact of messaging changes without further cycles of evidence.",
+        "Budget and timing objections are not addressed by messaging or offer scope changes.",
+        "Updates use stored context and evidence; the model is not retrained.",
+        "Observed outcomes do not establish causal impact. Human approval is required."
+      ],
+      "counts": {
+        "records": 9,
+        "sources": 9,
+        "feedback_items": 6,
+        "customer_documents": 1,
+        "unique_customers": null,
+        "synthetic_records": 9,
+        "mentions": 10
+      },
+      "findings": [],
+      "opportunities": [],
+      "claim_checks": [],
+      "validation_issues": [],
+      "coverage": {
+        "customer_records": 7,
+        "cited_customer_records": 4,
+        "uncited_source_ids": []
+      }
+    },
+    "raw_output": {
+      "summary": "This is a synthetic scenario with invented feedback from small B2B service company prospects. The most common source of hesitation after proposals is buyer uncertainty about ongoing support and workflow maintenance post-handover. Some buyers have no internal technical owner, leading to concerns about being left with an unsupported solution (p7, p8, p18, p19). In contrast, buyers with their own technical resources expressed satisfaction with the handover and documentation, and did not expect further support (p13, p14, p15, p21). There are also instances of timing (p16, p17) and budget objections (p23, p24) not directly related to support questions. The current offer explicitly excludes ongoing support (p2, p3, p4, p12), which is not always clear to all buyers at proposal stage.",
+      "recommendations": [
+        {
+          "id": "rec1",
+          "title": "Clarify Post-Handover Support Responsibility",
+          "observation": "Multiple buyers hesitated because they were unclear who would handle support and incidents after project handover, especially those without an internal technical owner.",
+          "action": "Add explicit language in proposals and sales messaging clarifying that ongoing monitoring, incident response, and maintenance are not included, and that the client is responsible for support post-handover.",
+          "rationale": "Increasing clarity may help prospects assess internal readiness and set expectations, reducing hesitation from fear of being unsupported.",
+          "evidence": [
+            {
+              "passage_id": "p7"
+            },
+            {
+              "passage_id": "p8"
+            },
+            {
+              "passage_id": "p10"
+            },
+            {
+              "passage_id": "p12"
+            },
+            {
+              "passage_id": "p18"
+            },
+            {
+              "passage_id": "p19"
+            }
+          ],
+          "counterevidence": [
+            {
+              "passage_id": "p13"
+            },
+            {
+              "passage_id": "p14"
+            },
+            {
+              "passage_id": "p15"
+            },
+            {
+              "passage_id": "p21"
+            }
+          ],
+          "uncertainty": "Unclear if explicit clarification will convert hesitant buyers or just filter out those who cannot self-support.",
+          "evaluation": "Supported for buyers without technical ownership; neutral or irrelevant for buyers with in-house capability."
+        },
+        {
+          "id": "rec2",
+          "title": "Screen for Buyer Technical Ownership Early",
+          "observation": "Some buyers have no technical owner and hesitate to proceed without clear support arrangements.",
+          "action": "Ask during qualification if the buyer has an internal technical owner and tailor messaging accordingly.",
+          "rationale": "Helps avoid surprises, enables better targeting, and improves proposal alignment to buyer context.",
+          "evidence": [
+            {
+              "passage_id": "p8"
+            },
+            {
+              "passage_id": "p18"
+            },
+            {
+              "passage_id": "p19"
+            },
+            {
+              "passage_id": "p21"
+            }
+          ],
+          "counterevidence": [
+            {
+              "passage_id": "p13"
+            },
+            {
+              "passage_id": "p14"
+            },
+            {
+              "passage_id": "p15"
+            }
+          ],
+          "uncertainty": "May reduce total qualified leads but increase conversion among those suitable for the current offer.",
+          "evaluation": "Strongly supported for fit assessment; does not resolve budget/timing objections."
+        },
+        {
+          "id": "rec3",
+          "title": "Do Not Promise Unapproved Ongoing Support",
+          "observation": "The current service offer does not include recurring support, and the company has not validated capacity or pricing for it.",
+          "action": "Avoid suggesting or implying support products until explicitly scoped and approved.",
+          "rationale": "Prevents unrealistic buyer expectations and avoids operational & financial risk associated with unapproved service elements.",
+          "evidence": [
+            {
+              "passage_id": "p2"
+            },
+            {
+              "passage_id": "p3"
+            },
+            {
+              "passage_id": "p4"
+            },
+            {
+              "passage_id": "p12"
+            }
+          ],
+          "counterevidence": [],
+          "uncertainty": "No buyer-side objection to lack of support from those with technical resources; others may still object.",
+          "evaluation": "Fully supported; maintain alignment with scoped service."
+        }
+      ],
+      "reassessments": [],
+      "unanswered_questions": [
+        "Would some hesitant buyers convert if a priced support package were available?",
+        "How many prospects become non-buyers due specifically to lack of technical ownership/support?",
+        "What proportion of deals lost for budget/timing reasons might close if deferred or restructured?"
+      ],
+      "limitations": [
+        "All feedback is synthetic and not predictive of real customer behavior.",
+        "No observational data on outcomes after clarifying support responsibility.",
+        "Cannot infer exact impact of messaging changes without further cycles of evidence.",
+        "Budget and timing objections are not addressed by messaging or offer scope changes."
+      ]
+    },
+    "provider": {
+      "stage": "company_learning",
+      "model": "gpt-4.1",
+      "response_id": "resp_0ed7a381a5b3bf24016af4f822fdc887d28713d3b5de9882f0",
+      "usage": {
+        "input_tokens": 4247,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 1020,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 5267
+      },
+      "search_calls": 0
+    },
+    "completed_at": "2026-11-11T23:20:09.588972+00:00"
+  },
+  "round_two": {
+    "id": "run_37d2388edcca4bda",
+    "created_at": "2026-11-11T23:20:09.644326+00:00",
+    "status": "completed",
+    "mode": "learning",
+    "stage": "Learning cycle saved",
+    "snapshot": {
+      "id": "study_a27128b2eb074977",
+      "created_at": "2026-11-11T23:20:01.692948+00:00",
+      "company": {
+        "name": "Fictional \u00b7 Northstar Automation",
+        "audience": "Operations leaders at small B2B service companies",
+        "context": "Entirely fictional service company and synthetic deal records. Implementation and handover only; no ongoing maintenance included. Demonstrate evidence and decision updates, not commercial results.",
+        "question": "Why are prospects hesitating after proposals, and should we change messaging or the service offer?"
+      },
+      "sources": [
+        {
+          "title": "Synthetic homepage",
+          "kind": "homepage",
+          "text": "We build automation for busy service teams. Connect your tools and focus on your clients.",
+          "url": "",
+          "published_at": "2026-10-01",
+          "collected_at": "2026-11-11T23:20:01.696190+00:00",
+          "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result.",
+          "synthetic": true,
+          "unit": "document",
+          "collection_group": "Synthetic homepage",
+          "deal_id": "",
+          "segment": "Small B2B services",
+          "visibility": "internal",
+          "retrieved_at": "2026-11-11T23:20:01.696190+00:00",
+          "raw_response_sha256": null,
+          "ingestion": "supplied text preserved verbatim",
+          "resolved_url": "",
+          "role": "company",
+          "id": "src_a4b3d0bf08a35ede63fa",
+          "text_sha256": "564092714d4f6081d22c0ba50c1c3c73634434ef9191bb8815bbb102a3d6f0f5"
+        },
+        {
+          "title": "Synthetic approved service brief",
+          "kind": "service_brief",
+          "text": "The service includes discovery, one implementation project, testing, documentation and a handover workshop. Ongoing monitoring, incident response and maintenance after handover are not included. No recurring support package has been approved. The team has not validated capacity or pricing for ongoing support.",
+          "url": "",
+          "published_at": "2026-10-01",
+          "collected_at": "2026-11-11T23:20:01.697594+00:00",
+          "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result.",
+          "synthetic": true,
+          "unit": "document",
+          "collection_group": "Synthetic approved service brief",
+          "deal_id": "",
+          "segment": "Small B2B services",
+          "visibility": "internal",
+          "retrieved_at": "2026-11-11T23:20:01.697594+00:00",
+          "raw_response_sha256": null,
+          "ingestion": "supplied text preserved verbatim",
+          "resolved_url": "",
+          "role": "company",
+          "id": "src_ae8acde2473b76f60c1b",
+          "text_sha256": "f22203e22c3e7c6e85c924eedb707b33c2a9410bd1256059d75c17f9b17b9056"
+        },
+        {
+          "title": "Synthetic proposal scope",
+          "kind": "proposal",
+          "text": "Implementation project: deliver the agreed workflow and documentation, then hand over to the client. The proposal does not explicitly state who handles incidents after handover.",
+          "url": "",
+          "published_at": "2026-10-01",
+          "collected_at": "2026-11-11T23:20:01.699325+00:00",
+          "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result.",
+          "synthetic": true,
+          "unit": "document",
+          "collection_group": "Synthetic proposal scope",
+          "deal_id": "",
+          "segment": "Small B2B services",
+          "visibility": "internal",
+          "retrieved_at": "2026-11-11T23:20:01.699325+00:00",
+          "raw_response_sha256": null,
+          "ingestion": "supplied text preserved verbatim",
+          "resolved_url": "",
+          "role": "customer",
+          "id": "src_760acecfa94b6c0eee03",
+          "text_sha256": "48735750522368000098c22b40be0fe8e2ff6167c6ff74c6c62546d849045acd"
+        },
+        {
+          "title": "Deal A \u00b7 sales call",
+          "kind": "sales_call",
+          "text": "Buyer: Who fixes the workflow when an API changes after delivery? We have no technical owner. Seller: We provide documentation at handover. Buyer: I need to understand what happens after that before signing.",
+          "url": "",
+          "published_at": "2026-10-01",
+          "collected_at": "2026-11-11T23:20:01.700141+00:00",
+          "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result.",
+          "synthetic": true,
+          "unit": "feedback_item",
+          "collection_group": "deal-a",
+          "deal_id": "deal-a",
+          "segment": "Small B2B services",
+          "visibility": "internal",
+          "retrieved_at": "2026-11-11T23:20:01.700141+00:00",
+          "raw_response_sha256": null,
+          "ingestion": "supplied text preserved verbatim",
+          "resolved_url": "",
+          "role": "customer",
+          "id": "src_0330480a1e1a5297ac64",
+          "text_sha256": "535bebd81b9e0bcbd7eece7050c9c77aa80379f875848ff54dd551e9d0ae0f7c"
+        },
+        {
+          "title": "Deal B \u00b7 sales call",
+          "kind": "sales_call",
+          "text": "Buyer: The implementation sounds useful, but we do not want an unsupported workflow. Please explain who owns maintenance after launch.",
+          "url": "",
+          "published_at": "2026-10-01",
+          "collected_at": "2026-11-11T23:20:01.701605+00:00",
+          "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result.",
+          "synthetic": true,
+          "unit": "feedback_item",
+          "collection_group": "deal-b",
+          "deal_id": "deal-b",
+          "segment": "Small B2B services",
+          "visibility": "internal",
+          "retrieved_at": "2026-11-11T23:20:01.701605+00:00",
+          "raw_response_sha256": null,
+          "ingestion": "supplied text preserved verbatim",
+          "resolved_url": "",
+          "role": "customer",
+          "id": "src_7722bb878db4154e6221",
+          "text_sha256": "edb5618625bc417c13957a5c38fda6c955fc759ea4f98d897113d5b70a9ee6d5"
+        },
+        {
+          "title": "Deal C \u00b7 price objection",
+          "kind": "sales_call",
+          "text": "Buyer: The project is outside this quarter\u2019s budget. Even with support clarified we cannot fund this now.",
+          "url": "",
+          "published_at": "2026-10-01",
+          "collected_at": "2026-11-11T23:20:01.703698+00:00",
+          "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result.",
+          "synthetic": true,
+          "unit": "feedback_item",
+          "collection_group": "deal-c",
+          "deal_id": "deal-c",
+          "segment": "Small B2B services",
+          "visibility": "internal",
+          "retrieved_at": "2026-11-11T23:20:01.703698+00:00",
+          "raw_response_sha256": null,
+          "ingestion": "supplied text preserved verbatim",
+          "resolved_url": "",
+          "role": "customer",
+          "id": "src_35e565fbad4b50470a78",
+          "text_sha256": "c3fc32a1de5fa0ecb8ab637831cbae452a370a6fde309b371f4267ce4ba8d25c"
+        },
+        {
+          "title": "Deal D \u00b7 timing objection",
+          "kind": "sales_call",
+          "text": "Buyer: We are changing CRM systems. We need to finish the migration before starting automation; the proposal wording is clear.",
+          "url": "",
+          "published_at": "2026-10-01",
+          "collected_at": "2026-11-11T23:20:01.705859+00:00",
+          "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result.",
+          "synthetic": true,
+          "unit": "feedback_item",
+          "collection_group": "deal-d",
+          "deal_id": "deal-d",
+          "segment": "Small B2B services",
+          "visibility": "internal",
+          "retrieved_at": "2026-11-11T23:20:01.705859+00:00",
+          "raw_response_sha256": null,
+          "ingestion": "supplied text preserved verbatim",
+          "resolved_url": "",
+          "role": "customer",
+          "id": "src_eabed41616c63ffde8dc",
+          "text_sha256": "4af67138000b6d48ec6ee320f2d877616b448014a53647d39aa8aa4c1ba7c3ae"
+        },
+        {
+          "title": "Deal E \u00b7 client review",
+          "kind": "client_review",
+          "text": "Client: The handover was clear. Our internal engineer owns maintenance and the documentation was enough for us. We did not expect ongoing support.",
+          "url": "",
+          "published_at": "2026-10-01",
+          "collected_at": "2026-11-11T23:20:01.708053+00:00",
+          "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result.",
+          "synthetic": true,
+          "unit": "feedback_item",
+          "collection_group": "deal-e",
+          "deal_id": "deal-e",
+          "segment": "Small B2B services",
+          "visibility": "internal",
+          "retrieved_at": "2026-11-11T23:20:01.708053+00:00",
+          "raw_response_sha256": null,
+          "ingestion": "supplied text preserved verbatim",
+          "resolved_url": "",
+          "role": "customer",
+          "id": "src_e46034fdee88fb13824f",
+          "text_sha256": "a08f415c91609e4b11dbc00dbd7374fc42dae8c15859308ac82b3b8ec7e9101d"
+        },
+        {
+          "title": "Deal F \u00b7 known status",
+          "kind": "deal_outcome",
+          "text": "Opportunity F is marked won in this synthetic scenario. The buyer already had an internal technical owner. No causal reason for the win was verified.",
+          "url": "",
+          "published_at": "2026-10-01",
+          "collected_at": "2026-11-11T23:20:01.712134+00:00",
+          "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result.",
+          "synthetic": true,
+          "unit": "feedback_item",
+          "collection_group": "deal-f",
+          "deal_id": "deal-f",
+          "segment": "Small B2B services",
+          "visibility": "internal",
+          "retrieved_at": "2026-11-11T23:20:01.712134+00:00",
+          "raw_response_sha256": null,
+          "ingestion": "supplied text preserved verbatim",
+          "resolved_url": "",
+          "role": "customer",
+          "id": "src_9d15b8a908af3246b413",
+          "text_sha256": "706569fb48143cabd2922216abd0e060b686255a53952eb9a1e58bd51e719669"
+        },
+        {
+          "title": "Deal A \u00b7 follow-up after scope clarification",
+          "kind": "client_review",
+          "text": "Buyer: Now I understand that maintenance is our responsibility. Clearer wording helped me understand the offer, but we cannot run it ourselves. We would need a separately priced ongoing service before moving ahead.",
+          "url": "",
+          "published_at": "2026-10-15",
+          "collected_at": "2026-11-11T23:20:09.610162+00:00",
+          "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result.",
+          "synthetic": true,
+          "unit": "feedback_item",
+          "collection_group": "deal-a",
+          "deal_id": "deal-a",
+          "segment": "Small B2B services",
+          "visibility": "internal",
+          "retrieved_at": "2026-11-11T23:20:09.610162+00:00",
+          "raw_response_sha256": null,
+          "ingestion": "supplied text preserved verbatim",
+          "resolved_url": "",
+          "role": "customer",
+          "id": "src_5d86d3ec6f53002b2bd2",
+          "text_sha256": "e2231f2914a241fe50e276aa7bc7f1adf2afdeca8cf41cb789e61964fac8a74a"
+        },
+        {
+          "title": "Deal B \u00b7 follow-up after scope clarification",
+          "kind": "client_review",
+          "text": "Buyer: The ownership section is clear now. We still need someone to monitor failures and respond after launch. A handover workshop does not meet that need.",
+          "url": "",
+          "published_at": "2026-10-15",
+          "collected_at": "2026-11-11T23:20:09.619238+00:00",
+          "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result.",
+          "synthetic": true,
+          "unit": "feedback_item",
+          "collection_group": "deal-b",
+          "deal_id": "deal-b",
+          "segment": "Small B2B services",
+          "visibility": "internal",
+          "retrieved_at": "2026-11-11T23:20:09.619238+00:00",
+          "raw_response_sha256": null,
+          "ingestion": "supplied text preserved verbatim",
+          "resolved_url": "",
+          "role": "customer",
+          "id": "src_e089436b423ba47b02ff",
+          "text_sha256": "37106eca834e8be79487ab29e87e060fdba58c4b9cd7873a390c1f5b4aaca7f8"
+        },
+        {
+          "title": "Deal B \u00b7 observed outcome",
+          "kind": "deal_outcome",
+          "text": "Deal B remains stalled after the proposal ownership section changed. The recorded reason is missing ongoing operational support. This is an observation in a synthetic scenario, not a controlled experiment.",
+          "url": "",
+          "published_at": "2026-10-16",
+          "collected_at": "2026-11-11T23:20:09.626771+00:00",
+          "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result.",
+          "synthetic": true,
+          "unit": "feedback_item",
+          "collection_group": "deal-b",
+          "deal_id": "deal-b",
+          "segment": "Small B2B services",
+          "visibility": "internal",
+          "retrieved_at": "2026-11-11T23:20:09.626771+00:00",
+          "raw_response_sha256": null,
+          "ingestion": "supplied text preserved verbatim",
+          "resolved_url": "",
+          "role": "customer",
+          "id": "src_5eca52ca9731dbd3b74f",
+          "text_sha256": "3e63b28aff3056646e783efb02d8779e428949e022ce138f492798055a1d8f3d"
+        },
+        {
+          "title": "Deal F \u00b7 contradictory follow-up",
+          "kind": "client_review",
+          "text": "Client: Please keep an implementation-only option. We already have an engineer and would not pay for mandatory recurring support.",
+          "url": "",
+          "published_at": "2026-10-16",
+          "collected_at": "2026-11-11T23:20:09.634348+00:00",
+          "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result.",
+          "synthetic": true,
+          "unit": "feedback_item",
+          "collection_group": "deal-f",
+          "deal_id": "deal-f",
+          "segment": "Small B2B services",
+          "visibility": "internal",
+          "retrieved_at": "2026-11-11T23:20:09.634348+00:00",
+          "raw_response_sha256": null,
+          "ingestion": "supplied text preserved verbatim",
+          "resolved_url": "",
+          "role": "customer",
+          "id": "src_1b269f8e81336fb69dff",
+          "text_sha256": "568b3eed07941d6c4a969e04fb28afb8e34ce1c8b69c63a7de5f2037333a6729"
+        }
+      ],
+      "imports": [
+        {
+          "input": {
+            "title": "Synthetic homepage",
+            "kind": "homepage",
+            "text": "We build automation for busy service teams. Connect your tools and focus on your clients.",
+            "deal_id": "",
+            "segment": "Small B2B services",
+            "published_at": "2026-10-01",
+            "visibility": "internal",
+            "synthetic": true,
+            "unit": "document",
+            "collection_group": "Synthetic homepage",
+            "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result."
+          },
+          "status": "processed",
+          "source_id": "src_a4b3d0bf08a35ede63fa",
+          "message": "Original text saved; ready for analysis",
+          "id": "import_2331e353e0764dc5",
+          "created_at": "2026-11-11T23:20:01.697047+00:00"
+        },
+        {
+          "input": {
+            "title": "Synthetic approved service brief",
+            "kind": "service_brief",
+            "text": "The service includes discovery, one implementation project, testing, documentation and a handover workshop. Ongoing monitoring, incident response and maintenance after handover are not included. No recurring support package has been approved. The team has not validated capacity or pricing for ongoing support.",
+            "deal_id": "",
+            "segment": "Small B2B services",
+            "published_at": "2026-10-01",
+            "visibility": "internal",
+            "synthetic": true,
+            "unit": "document",
+            "collection_group": "Synthetic approved service brief",
+            "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result."
+          },
+          "status": "processed",
+          "source_id": "src_ae8acde2473b76f60c1b",
+          "message": "Original text saved; ready for analysis",
+          "id": "import_636282c899294901",
+          "created_at": "2026-11-11T23:20:01.698892+00:00"
+        },
+        {
+          "input": {
+            "title": "Synthetic proposal scope",
+            "kind": "proposal",
+            "text": "Implementation project: deliver the agreed workflow and documentation, then hand over to the client. The proposal does not explicitly state who handles incidents after handover.",
+            "deal_id": "",
+            "segment": "Small B2B services",
+            "published_at": "2026-10-01",
+            "visibility": "internal",
+            "synthetic": true,
+            "unit": "document",
+            "collection_group": "Synthetic proposal scope",
+            "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result."
+          },
+          "status": "processed",
+          "source_id": "src_760acecfa94b6c0eee03",
+          "message": "Original text saved; ready for analysis",
+          "id": "import_8001d7689d914b1e",
+          "created_at": "2026-11-11T23:20:01.699738+00:00"
+        },
+        {
+          "input": {
+            "title": "Deal A \u00b7 sales call",
+            "kind": "sales_call",
+            "text": "Buyer: Who fixes the workflow when an API changes after delivery? We have no technical owner. Seller: We provide documentation at handover. Buyer: I need to understand what happens after that before signing.",
+            "deal_id": "deal-a",
+            "segment": "Small B2B services",
+            "published_at": "2026-10-01",
+            "visibility": "internal",
+            "synthetic": true,
+            "unit": "feedback_item",
+            "collection_group": "deal-a",
+            "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result."
+          },
+          "status": "processed",
+          "source_id": "src_0330480a1e1a5297ac64",
+          "message": "Original text saved; ready for analysis",
+          "id": "import_1b3a43835c6543f6",
+          "created_at": "2026-11-11T23:20:01.700979+00:00"
+        },
+        {
+          "input": {
+            "title": "Deal B \u00b7 sales call",
+            "kind": "sales_call",
+            "text": "Buyer: The implementation sounds useful, but we do not want an unsupported workflow. Please explain who owns maintenance after launch.",
+            "deal_id": "deal-b",
+            "segment": "Small B2B services",
+            "published_at": "2026-10-01",
+            "visibility": "internal",
+            "synthetic": true,
+            "unit": "feedback_item",
+            "collection_group": "deal-b",
+            "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result."
+          },
+          "status": "processed",
+          "source_id": "src_7722bb878db4154e6221",
+          "message": "Original text saved; ready for analysis",
+          "id": "import_8807938b87aa4892",
+          "created_at": "2026-11-11T23:20:01.703272+00:00"
+        },
+        {
+          "input": {
+            "title": "Deal C \u00b7 price objection",
+            "kind": "sales_call",
+            "text": "Buyer: The project is outside this quarter\u2019s budget. Even with support clarified we cannot fund this now.",
+            "deal_id": "deal-c",
+            "segment": "Small B2B services",
+            "published_at": "2026-10-01",
+            "visibility": "internal",
+            "synthetic": true,
+            "unit": "feedback_item",
+            "collection_group": "deal-c",
+            "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result."
+          },
+          "status": "processed",
+          "source_id": "src_35e565fbad4b50470a78",
+          "message": "Original text saved; ready for analysis",
+          "id": "import_5c1bbedc9b4d48b5",
+          "created_at": "2026-11-11T23:20:01.705340+00:00"
+        },
+        {
+          "input": {
+            "title": "Deal D \u00b7 timing objection",
+            "kind": "sales_call",
+            "text": "Buyer: We are changing CRM systems. We need to finish the migration before starting automation; the proposal wording is clear.",
+            "deal_id": "deal-d",
+            "segment": "Small B2B services",
+            "published_at": "2026-10-01",
+            "visibility": "internal",
+            "synthetic": true,
+            "unit": "feedback_item",
+            "collection_group": "deal-d",
+            "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result."
+          },
+          "status": "processed",
+          "source_id": "src_eabed41616c63ffde8dc",
+          "message": "Original text saved; ready for analysis",
+          "id": "import_5c994185c95d410f",
+          "created_at": "2026-11-11T23:20:01.707675+00:00"
+        },
+        {
+          "input": {
+            "title": "Deal E \u00b7 client review",
+            "kind": "client_review",
+            "text": "Client: The handover was clear. Our internal engineer owns maintenance and the documentation was enough for us. We did not expect ongoing support.",
+            "deal_id": "deal-e",
+            "segment": "Small B2B services",
+            "published_at": "2026-10-01",
+            "visibility": "internal",
+            "synthetic": true,
+            "unit": "feedback_item",
+            "collection_group": "deal-e",
+            "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result."
+          },
+          "status": "processed",
+          "source_id": "src_e46034fdee88fb13824f",
+          "message": "Original text saved; ready for analysis",
+          "id": "import_8314fc495cd84379",
+          "created_at": "2026-11-11T23:20:01.710667+00:00"
+        },
+        {
+          "input": {
+            "title": "Deal F \u00b7 known status",
+            "kind": "deal_outcome",
+            "text": "Opportunity F is marked won in this synthetic scenario. The buyer already had an internal technical owner. No causal reason for the win was verified.",
+            "deal_id": "deal-f",
+            "segment": "Small B2B services",
+            "published_at": "2026-10-01",
+            "visibility": "internal",
+            "synthetic": true,
+            "unit": "feedback_item",
+            "collection_group": "deal-f",
+            "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result."
+          },
+          "status": "processed",
+          "source_id": "src_9d15b8a908af3246b413",
+          "message": "Original text saved; ready for analysis",
+          "id": "import_554d261a284d48ce",
+          "created_at": "2026-11-11T23:20:01.715211+00:00"
+        },
+        {
+          "input": {
+            "title": "Deal A \u00b7 follow-up after scope clarification",
+            "kind": "client_review",
+            "text": "Buyer: Now I understand that maintenance is our responsibility. Clearer wording helped me understand the offer, but we cannot run it ourselves. We would need a separately priced ongoing service before moving ahead.",
+            "deal_id": "deal-a",
+            "segment": "Small B2B services",
+            "published_at": "2026-10-15",
+            "visibility": "internal",
+            "synthetic": true,
+            "unit": "feedback_item",
+            "collection_group": "deal-a",
+            "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result."
+          },
+          "status": "processed",
+          "source_id": "src_5d86d3ec6f53002b2bd2",
+          "message": "Original text saved; ready for analysis",
+          "id": "import_e3672a746af24c80",
+          "created_at": "2026-11-11T23:20:09.618479+00:00"
+        },
+        {
+          "input": {
+            "title": "Deal B \u00b7 follow-up after scope clarification",
+            "kind": "client_review",
+            "text": "Buyer: The ownership section is clear now. We still need someone to monitor failures and respond after launch. A handover workshop does not meet that need.",
+            "deal_id": "deal-b",
+            "segment": "Small B2B services",
+            "published_at": "2026-10-15",
+            "visibility": "internal",
+            "synthetic": true,
+            "unit": "feedback_item",
+            "collection_group": "deal-b",
+            "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result."
+          },
+          "status": "processed",
+          "source_id": "src_e089436b423ba47b02ff",
+          "message": "Original text saved; ready for analysis",
+          "id": "import_2cea456da0d74485",
+          "created_at": "2026-11-11T23:20:09.625806+00:00"
+        },
+        {
+          "input": {
+            "title": "Deal B \u00b7 observed outcome",
+            "kind": "deal_outcome",
+            "text": "Deal B remains stalled after the proposal ownership section changed. The recorded reason is missing ongoing operational support. This is an observation in a synthetic scenario, not a controlled experiment.",
+            "deal_id": "deal-b",
+            "segment": "Small B2B services",
+            "published_at": "2026-10-16",
+            "visibility": "internal",
+            "synthetic": true,
+            "unit": "feedback_item",
+            "collection_group": "deal-b",
+            "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result."
+          },
+          "status": "processed",
+          "source_id": "src_5eca52ca9731dbd3b74f",
+          "message": "Original text saved; ready for analysis",
+          "id": "import_3e69c30b945e402d",
+          "created_at": "2026-11-11T23:20:09.633798+00:00"
+        },
+        {
+          "input": {
+            "title": "Deal F \u00b7 contradictory follow-up",
+            "kind": "client_review",
+            "text": "Client: Please keep an implementation-only option. We already have an engineer and would not pay for mandatory recurring support.",
+            "deal_id": "deal-f",
+            "segment": "Small B2B services",
+            "published_at": "2026-10-16",
+            "visibility": "internal",
+            "synthetic": true,
+            "unit": "feedback_item",
+            "collection_group": "deal-f",
+            "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result."
+          },
+          "status": "processed",
+          "source_id": "src_1b269f8e81336fb69dff",
+          "message": "Original text saved; ready for analysis",
+          "id": "import_7a0582c1e2c04fcf",
+          "created_at": "2026-11-11T23:20:09.640537+00:00"
+        }
+      ],
+      "decisions": [
+        {
+          "run_id": "run_77662e5f820f41d1",
+          "recommendation_id": "rec1",
+          "status": "accepted",
+          "reason": "SIMULATED FOUNDER: clarify ownership first. Do not promise ongoing maintenance that we cannot currently deliver.",
+          "action": "Add explicit maintenance ownership and exclusions to the proposal; retain implementation-only scope.",
+          "owner": "Fictional founder",
+          "review_date": "2026-10-20",
+          "intended_outcome": "Check whether clearer boundaries resolve the hesitation or reveal a service-fit problem.",
+          "outcome_source_ids": [],
+          "previous_decision_id": "",
+          "recommendation_title": "Clarify Post-Handover Support Responsibility",
+          "recommendation_hypothesis": "Multiple buyers hesitated because they were unclear who would handle support and incidents after project handover, especially those without an internal technical owner.",
+          "evidence_source_ids": [
+            "src_7722bb878db4154e6221",
+            "src_0330480a1e1a5297ac64",
+            "src_760acecfa94b6c0eee03"
+          ],
+          "synthetic": true,
+          "id": "decision_397f80b9bea54d03",
+          "created_at": "2026-11-11T23:20:09.606035+00:00"
+        },
+        {
+          "run_id": "run_77662e5f820f41d1",
+          "recommendation_id": "rec1",
+          "status": "outcome_recorded",
+          "reason": "SIMULATED OBSERVATION: scope is clearer but Deal B remains stalled; this does not establish causality.",
+          "action": "Add explicit maintenance ownership and exclusions to the proposal; retain implementation-only scope.",
+          "owner": "Fictional founder",
+          "review_date": "",
+          "intended_outcome": "Check whether clearer boundaries resolve the hesitation or reveal a service-fit problem.",
+          "outcome_source_ids": [
+            "src_5eca52ca9731dbd3b74f"
+          ],
+          "previous_decision_id": "decision_397f80b9bea54d03",
+          "recommendation_title": "Clarify Post-Handover Support Responsibility",
+          "recommendation_hypothesis": "Multiple buyers hesitated because they were unclear who would handle support and incidents after project handover, especially those without an internal technical owner.",
+          "evidence_source_ids": [
+            "src_7722bb878db4154e6221",
+            "src_0330480a1e1a5297ac64",
+            "src_760acecfa94b6c0eee03"
+          ],
+          "synthetic": true,
+          "id": "decision_1817d058620745a2",
+          "created_at": "2026-11-11T23:20:09.642558+00:00"
+        }
+      ]
+    },
+    "error": null,
+    "public_research": false,
+    "retrieval": {
+      "selected_ids": [
+        "src_ae8acde2473b76f60c1b",
+        "src_0330480a1e1a5297ac64",
+        "src_5eca52ca9731dbd3b74f",
+        "src_760acecfa94b6c0eee03",
+        "src_a4b3d0bf08a35ede63fa",
+        "src_7722bb878db4154e6221",
+        "src_5d86d3ec6f53002b2bd2",
+        "src_e089436b423ba47b02ff",
+        "src_e46034fdee88fb13824f",
+        "src_eabed41616c63ffde8dc",
+        "src_1b269f8e81336fb69dff",
+        "src_9d15b8a908af3246b413",
+        "src_35e565fbad4b50470a78"
+      ],
+      "excluded_ids": [],
+      "character_budget": 14000
+    },
+    "previous_cycle_id": "run_77662e5f820f41d1",
+    "new_source_ids": [
+      "src_5d86d3ec6f53002b2bd2",
+      "src_e089436b423ba47b02ff",
+      "src_5eca52ca9731dbd3b74f",
+      "src_1b269f8e81336fb69dff"
+    ],
+    "result": {
+      "summary": "This is a synthetic scenario simulating customer hesitation after proposals from Northstar Automation, a company offering implementation and handover projects (no ongoing support) to small B2B service teams. Multiple buyer-side records indicate hesitation or refusal to sign due to unclear or unsatisfactory arrangements for post-handover maintenance\u2014especially among those without an internal technical owner. Messaging has been clarified to indicate client responsibility for ongoing operations, but this causes some prospects to withdraw unless ongoing support is available. Buyers with technical ownership are satisfied with the current proposal, but those without require either an added support option or decide not to proceed.\n\nThe observed hesitation is centered on post-handover support responsibility, not on price or technical feasibility except for one price-related objection. There is clear contradictory evidence: buyers with in-house support do not want or need recurring services, while others will not proceed without them. No evidence shows that simply clarifying messaging will convert hesitant buyers who cannot self-support; it only reveals the fit problem sooner.",
+      "recommendations": [
+        {
+          "id": "rec1",
+          "title": "Clarify Post-Handover Support Responsibility",
+          "observation": "Several prospects hesitated at the proposal stage due to confusion over who would handle incidents, maintenance, and support after handover, especially when the buyer had no internal technical owner.",
+          "action": "Continue to state explicitly in proposals and sales messaging that ongoing monitoring, incident response, and maintenance are not included, and that ownership passes to the client after project handover.",
+          "rationale": "Clear boundaries help buyers self-assess fit and avoid later misunderstandings, reducing hesitation from those who can self-support.",
+          "evidence": [
+            {
+              "source_id": "src_0330480a1e1a5297ac64",
+              "quote": "Seller: We provide documentation at handover.",
+              "start": 94,
+              "end": 139,
+              "context": "Buyer: Who fixes the workflow when an API changes after delivery? We have no technical owner. Seller: We provide documentation at handover. Buyer: I need to understand what happens after that before signing.",
+              "title": "Deal A \u00b7 sales call",
+              "synthetic": true
+            },
+            {
+              "source_id": "src_0330480a1e1a5297ac64",
+              "quote": "Buyer: I need to understand what happens after that before signing.",
+              "start": 140,
+              "end": 207,
+              "context": "Buyer: Who fixes the workflow when an API changes after delivery? We have no technical owner. Seller: We provide documentation at handover. Buyer: I need to understand what happens after that before signing.",
+              "title": "Deal A \u00b7 sales call",
+              "synthetic": true
+            },
+            {
+              "source_id": "src_760acecfa94b6c0eee03",
+              "quote": "Implementation project: deliver the agreed workflow and documentation, then hand over to the client.",
+              "start": 0,
+              "end": 100,
+              "context": "Implementation project: deliver the agreed workflow and documentation, then hand over to the client. The proposal does not explicitly state who handles incidents after handover.",
+              "title": "Synthetic proposal scope",
+              "synthetic": true
+            },
+            {
+              "source_id": "src_760acecfa94b6c0eee03",
+              "quote": "The proposal does not explicitly state who handles incidents after handover.",
+              "start": 101,
+              "end": 177,
+              "context": "Implementation project: deliver the agreed workflow and documentation, then hand over to the client. The proposal does not explicitly state who handles incidents after handover.",
+              "title": "Synthetic proposal scope",
+              "synthetic": true
+            },
+            {
+              "source_id": "src_7722bb878db4154e6221",
+              "quote": "Buyer: The implementation sounds useful, but we do not want an unsupported workflow.",
+              "start": 0,
+              "end": 84,
+              "context": "Buyer: The implementation sounds useful, but we do not want an unsupported workflow. Please explain who owns maintenance after launch.",
+              "title": "Deal B \u00b7 sales call",
+              "synthetic": true
+            },
+            {
+              "source_id": "src_7722bb878db4154e6221",
+              "quote": "Please explain who owns maintenance after launch.",
+              "start": 85,
+              "end": 134,
+              "context": "Buyer: The implementation sounds useful, but we do not want an unsupported workflow. Please explain who owns maintenance after launch.",
+              "title": "Deal B \u00b7 sales call",
+              "synthetic": true
+            },
+            {
+              "source_id": "src_5d86d3ec6f53002b2bd2",
+              "quote": "Buyer: Now I understand that maintenance is our responsibility.",
+              "start": 0,
+              "end": 63,
+              "context": "Buyer: Now I understand that maintenance is our responsibility. Clearer wording helped me understand the offer, but we cannot run it ourselves. We would need a separately priced ongoing service before moving ahead.",
+              "title": "Deal A \u00b7 follow-up after scope clarification",
+              "synthetic": true
+            },
+            {
+              "source_id": "src_5d86d3ec6f53002b2bd2",
+              "quote": "Clearer wording helped me understand the offer, but we cannot run it ourselves.",
+              "start": 64,
+              "end": 143,
+              "context": "Buyer: Now I understand that maintenance is our responsibility. Clearer wording helped me understand the offer, but we cannot run it ourselves. We would need a separately priced ongoing service before moving ahead.",
+              "title": "Deal A \u00b7 follow-up after scope clarification",
+              "synthetic": true
+            },
+            {
+              "source_id": "src_5d86d3ec6f53002b2bd2",
+              "quote": "We would need a separately priced ongoing service before moving ahead.",
+              "start": 144,
+              "end": 214,
+              "context": "Buyer: Now I understand that maintenance is our responsibility. Clearer wording helped me understand the offer, but we cannot run it ourselves. We would need a separately priced ongoing service before moving ahead.",
+              "title": "Deal A \u00b7 follow-up after scope clarification",
+              "synthetic": true
+            },
+            {
+              "source_id": "src_e089436b423ba47b02ff",
+              "quote": "Buyer: The ownership section is clear now.",
+              "start": 0,
+              "end": 42,
+              "context": "Buyer: The ownership section is clear now. We still need someone to monitor failures and respond after launch. A handover workshop does not meet that need.",
+              "title": "Deal B \u00b7 follow-up after scope clarification",
+              "synthetic": true
+            },
+            {
+              "source_id": "src_e089436b423ba47b02ff",
+              "quote": "We still need someone to monitor failures and respond after launch.",
+              "start": 43,
+              "end": 110,
+              "context": "Buyer: The ownership section is clear now. We still need someone to monitor failures and respond after launch. A handover workshop does not meet that need.",
+              "title": "Deal B \u00b7 follow-up after scope clarification",
+              "synthetic": true
+            },
+            {
+              "source_id": "src_e089436b423ba47b02ff",
+              "quote": "A handover workshop does not meet that need.",
+              "start": 111,
+              "end": 155,
+              "context": "Buyer: The ownership section is clear now. We still need someone to monitor failures and respond after launch. A handover workshop does not meet that need.",
+              "title": "Deal B \u00b7 follow-up after scope clarification",
+              "synthetic": true
+            }
+          ],
+          "counterevidence": [
+            {
+              "source_id": "src_e46034fdee88fb13824f",
+              "quote": "Our internal engineer owns maintenance and the documentation was enough for us.",
+              "start": 32,
+              "end": 111,
+              "context": "Client: The handover was clear. Our internal engineer owns maintenance and the documentation was enough for us. We did not expect ongoing support.",
+              "title": "Deal E \u00b7 client review",
+              "synthetic": true
+            },
+            {
+              "source_id": "src_e46034fdee88fb13824f",
+              "quote": "We did not expect ongoing support.",
+              "start": 112,
+              "end": 146,
+              "context": "Client: The handover was clear. Our internal engineer owns maintenance and the documentation was enough for us. We did not expect ongoing support.",
+              "title": "Deal E \u00b7 client review",
+              "synthetic": true
+            },
+            {
+              "source_id": "src_1b269f8e81336fb69dff",
+              "quote": "Client: Please keep an implementation-only option.",
+              "start": 0,
+              "end": 50,
+              "context": "Client: Please keep an implementation-only option. We already have an engineer and would not pay for mandatory recurring support.",
+              "title": "Deal F \u00b7 contradictory follow-up",
+              "synthetic": true
+            },
+            {
+              "source_id": "src_1b269f8e81336fb69dff",
+              "quote": "We already have an engineer and would not pay for mandatory recurring support.",
+              "start": 51,
+              "end": 129,
+              "context": "Client: Please keep an implementation-only option. We already have an engineer and would not pay for mandatory recurring support.",
+              "title": "Deal F \u00b7 contradictory follow-up",
+              "synthetic": true
+            }
+          ],
+          "uncertainty": "It remains unclear if clarification alone will result in more signed business or if it simply screens out buyers who lack internal support.",
+          "evaluation": "Supported for buyers without technical ownership. Neutral or irrelevant for buyers who already have support resources.",
+          "status": "Synthetic demonstration"
+        },
+        {
+          "id": "rec2",
+          "title": "Screen for Buyer Technical Ownership Early",
+          "observation": "Buyers without internal technical owners either hesitate or withdraw, citing inability to support workflows post-handover.",
+          "action": "During qualification, ask if the buyer has an internal technical owner. If not, set expectations early and, if available, suggest additional services (when they are approved and can be delivered).",
+          "rationale": "Early qualification avoids wasted effort and surprise objections at the proposal stage. Enables better matching of proposals to buyer capabilities.",
+          "evidence": [
+            {
+              "source_id": "src_0330480a1e1a5297ac64",
+              "quote": "We have no technical owner.",
+              "start": 66,
+              "end": 93,
+              "context": "Buyer: Who fixes the workflow when an API changes after delivery? We have no technical owner. Seller: We provide documentation at handover. Buyer: I need to understand what happens after that before signing.",
+              "title": "Deal A \u00b7 sales call",
+              "synthetic": true
+            },
+            {
+              "source_id": "src_7722bb878db4154e6221",
+              "quote": "Buyer: The implementation sounds useful, but we do not want an unsupported workflow.",
+              "start": 0,
+              "end": 84,
+              "context": "Buyer: The implementation sounds useful, but we do not want an unsupported workflow. Please explain who owns maintenance after launch.",
+              "title": "Deal B \u00b7 sales call",
+              "synthetic": true
+            },
+            {
+              "source_id": "src_7722bb878db4154e6221",
+              "quote": "Please explain who owns maintenance after launch.",
+              "start": 85,
+              "end": 134,
+              "context": "Buyer: The implementation sounds useful, but we do not want an unsupported workflow. Please explain who owns maintenance after launch.",
+              "title": "Deal B \u00b7 sales call",
+              "synthetic": true
+            },
+            {
+              "source_id": "src_5d86d3ec6f53002b2bd2",
+              "quote": "Buyer: Now I understand that maintenance is our responsibility.",
+              "start": 0,
+              "end": 63,
+              "context": "Buyer: Now I understand that maintenance is our responsibility. Clearer wording helped me understand the offer, but we cannot run it ourselves. We would need a separately priced ongoing service before moving ahead.",
+              "title": "Deal A \u00b7 follow-up after scope clarification",
+              "synthetic": true
+            },
+            {
+              "source_id": "src_5d86d3ec6f53002b2bd2",
+              "quote": "Clearer wording helped me understand the offer, but we cannot run it ourselves.",
+              "start": 64,
+              "end": 143,
+              "context": "Buyer: Now I understand that maintenance is our responsibility. Clearer wording helped me understand the offer, but we cannot run it ourselves. We would need a separately priced ongoing service before moving ahead.",
+              "title": "Deal A \u00b7 follow-up after scope clarification",
+              "synthetic": true
+            },
+            {
+              "source_id": "src_5d86d3ec6f53002b2bd2",
+              "quote": "We would need a separately priced ongoing service before moving ahead.",
+              "start": 144,
+              "end": 214,
+              "context": "Buyer: Now I understand that maintenance is our responsibility. Clearer wording helped me understand the offer, but we cannot run it ourselves. We would need a separately priced ongoing service before moving ahead.",
+              "title": "Deal A \u00b7 follow-up after scope clarification",
+              "synthetic": true
+            },
+            {
+              "source_id": "src_e089436b423ba47b02ff",
+              "quote": "We still need someone to monitor failures and respond after launch.",
+              "start": 43,
+              "end": 110,
+              "context": "Buyer: The ownership section is clear now. We still need someone to monitor failures and respond after launch. A handover workshop does not meet that need.",
+              "title": "Deal B \u00b7 follow-up after scope clarification",
+              "synthetic": true
+            },
+            {
+              "source_id": "src_e089436b423ba47b02ff",
+              "quote": "A handover workshop does not meet that need.",
+              "start": 111,
+              "end": 155,
+              "context": "Buyer: The ownership section is clear now. We still need someone to monitor failures and respond after launch. A handover workshop does not meet that need.",
+              "title": "Deal B \u00b7 follow-up after scope clarification",
+              "synthetic": true
+            }
+          ],
+          "counterevidence": [
+            {
+              "source_id": "src_e46034fdee88fb13824f",
+              "quote": "Our internal engineer owns maintenance and the documentation was enough for us.",
+              "start": 32,
+              "end": 111,
+              "context": "Client: The handover was clear. Our internal engineer owns maintenance and the documentation was enough for us. We did not expect ongoing support.",
+              "title": "Deal E \u00b7 client review",
+              "synthetic": true
+            },
+            {
+              "source_id": "src_e46034fdee88fb13824f",
+              "quote": "We did not expect ongoing support.",
+              "start": 112,
+              "end": 146,
+              "context": "Client: The handover was clear. Our internal engineer owns maintenance and the documentation was enough for us. We did not expect ongoing support.",
+              "title": "Deal E \u00b7 client review",
+              "synthetic": true
+            },
+            {
+              "source_id": "src_1b269f8e81336fb69dff",
+              "quote": "Client: Please keep an implementation-only option.",
+              "start": 0,
+              "end": 50,
+              "context": "Client: Please keep an implementation-only option. We already have an engineer and would not pay for mandatory recurring support.",
+              "title": "Deal F \u00b7 contradictory follow-up",
+              "synthetic": true
+            },
+            {
+              "source_id": "src_1b269f8e81336fb69dff",
+              "quote": "We already have an engineer and would not pay for mandatory recurring support.",
+              "start": 51,
+              "end": 129,
+              "context": "Client: Please keep an implementation-only option. We already have an engineer and would not pay for mandatory recurring support.",
+              "title": "Deal F \u00b7 contradictory follow-up",
+              "synthetic": true
+            }
+          ],
+          "uncertainty": "May reduce the length of the pipeline but increases conversion fit; does not address price or schedule-driven objections.",
+          "evaluation": "Strong support for improving qualifying fit.",
+          "status": "Synthetic demonstration"
+        },
+        {
+          "id": "rec3",
+          "title": "Do Not Promise Unapproved Ongoing Support",
+          "observation": "No ongoing support products or capacity have been approved, and some buyers requested these.",
+          "action": "Continue to avoid implying any ongoing support is included or available outside the scope, until and unless a package is approved and resourced.",
+          "rationale": "Prevents false expectations and ensures operational and financial boundaries are respected.",
+          "evidence": [
+            {
+              "source_id": "src_ae8acde2473b76f60c1b",
+              "quote": "Ongoing monitoring, incident response and maintenance after handover are not included.",
+              "start": 108,
+              "end": 194,
+              "context": "The service includes discovery, one implementation project, testing, documentation and a handover workshop. Ongoing monitoring, incident response and maintenance after handover are not included. No recurring support package has been approved. The team has not validated capacity or pricing for ongoing support.",
+              "title": "Synthetic approved service brief",
+              "synthetic": true
+            },
+            {
+              "source_id": "src_ae8acde2473b76f60c1b",
+              "quote": "No recurring support package has been approved.",
+              "start": 195,
+              "end": 242,
+              "context": "ludes discovery, one implementation project, testing, documentation and a handover workshop. Ongoing monitoring, incident response and maintenance after handover are not included. No recurring support package has been approved. The team has not validated capacity or pricing for ongoing support.",
+              "title": "Synthetic approved service brief",
+              "synthetic": true
+            },
+            {
+              "source_id": "src_ae8acde2473b76f60c1b",
+              "quote": "The team has not validated capacity or pricing for ongoing support.",
+              "start": 243,
+              "end": 310,
+              "context": "ting, documentation and a handover workshop. Ongoing monitoring, incident response and maintenance after handover are not included. No recurring support package has been approved. The team has not validated capacity or pricing for ongoing support.",
+              "title": "Synthetic approved service brief",
+              "synthetic": true
+            },
+            {
+              "source_id": "src_760acecfa94b6c0eee03",
+              "quote": "The proposal does not explicitly state who handles incidents after handover.",
+              "start": 101,
+              "end": 177,
+              "context": "Implementation project: deliver the agreed workflow and documentation, then hand over to the client. The proposal does not explicitly state who handles incidents after handover.",
+              "title": "Synthetic proposal scope",
+              "synthetic": true
+            }
+          ],
+          "counterevidence": [],
+          "uncertainty": "Some buyers will not proceed without support, but existing buyers with internal resources object to required recurring fees.",
+          "evaluation": "Maintain alignment with approved service scope.",
+          "status": "Synthetic demonstration"
+        }
+      ],
+      "reassessments": [
+        {
+          "decision_id": "decision_1817d058620745a2",
+          "verdict": "retain",
+          "explanation": "New buyer-side evidence (p18, p19, p20, p21, p22, p23) confirms that clarifying ownership of maintenance in the proposal makes the scope clearer, but does not convert buyers who lack technical support capacity. Instead, it surfaces a fundamental fit issue for clients unable to self-maintain rather than resolving hesitation. Evidence from technical-owner buyers (p25, p26, p29, p30) supports that clarity is effective and sufficient for those already equipped. No new counterevidence undermines the need for explicit maintenance boundaries. The original rationale\u2014clarity reveals fit issues\u2014is further supported.",
+          "next_action": "Monitor closed-won/closed-lost outcomes by technical ownership. Do not add support promises without approval.",
+          "evidence": [
+            {
+              "source_id": "src_5d86d3ec6f53002b2bd2",
+              "quote": "Buyer: Now I understand that maintenance is our responsibility.",
+              "start": 0,
+              "end": 63,
+              "context": "Buyer: Now I understand that maintenance is our responsibility. Clearer wording helped me understand the offer, but we cannot run it ourselves. We would need a separately priced ongoing service before moving ahead.",
+              "title": "Deal A \u00b7 follow-up after scope clarification",
+              "synthetic": true
+            },
+            {
+              "source_id": "src_5d86d3ec6f53002b2bd2",
+              "quote": "Clearer wording helped me understand the offer, but we cannot run it ourselves.",
+              "start": 64,
+              "end": 143,
+              "context": "Buyer: Now I understand that maintenance is our responsibility. Clearer wording helped me understand the offer, but we cannot run it ourselves. We would need a separately priced ongoing service before moving ahead.",
+              "title": "Deal A \u00b7 follow-up after scope clarification",
+              "synthetic": true
+            },
+            {
+              "source_id": "src_5d86d3ec6f53002b2bd2",
+              "quote": "We would need a separately priced ongoing service before moving ahead.",
+              "start": 144,
+              "end": 214,
+              "context": "Buyer: Now I understand that maintenance is our responsibility. Clearer wording helped me understand the offer, but we cannot run it ourselves. We would need a separately priced ongoing service before moving ahead.",
+              "title": "Deal A \u00b7 follow-up after scope clarification",
+              "synthetic": true
+            },
+            {
+              "source_id": "src_e089436b423ba47b02ff",
+              "quote": "Buyer: The ownership section is clear now.",
+              "start": 0,
+              "end": 42,
+              "context": "Buyer: The ownership section is clear now. We still need someone to monitor failures and respond after launch. A handover workshop does not meet that need.",
+              "title": "Deal B \u00b7 follow-up after scope clarification",
+              "synthetic": true
+            },
+            {
+              "source_id": "src_e089436b423ba47b02ff",
+              "quote": "We still need someone to monitor failures and respond after launch.",
+              "start": 43,
+              "end": 110,
+              "context": "Buyer: The ownership section is clear now. We still need someone to monitor failures and respond after launch. A handover workshop does not meet that need.",
+              "title": "Deal B \u00b7 follow-up after scope clarification",
+              "synthetic": true
+            },
+            {
+              "source_id": "src_e089436b423ba47b02ff",
+              "quote": "A handover workshop does not meet that need.",
+              "start": 111,
+              "end": 155,
+              "context": "Buyer: The ownership section is clear now. We still need someone to monitor failures and respond after launch. A handover workshop does not meet that need.",
+              "title": "Deal B \u00b7 follow-up after scope clarification",
+              "synthetic": true
+            },
+            {
+              "source_id": "src_e46034fdee88fb13824f",
+              "quote": "Our internal engineer owns maintenance and the documentation was enough for us.",
+              "start": 32,
+              "end": 111,
+              "context": "Client: The handover was clear. Our internal engineer owns maintenance and the documentation was enough for us. We did not expect ongoing support.",
+              "title": "Deal E \u00b7 client review",
+              "synthetic": true
+            },
+            {
+              "source_id": "src_e46034fdee88fb13824f",
+              "quote": "We did not expect ongoing support.",
+              "start": 112,
+              "end": 146,
+              "context": "Client: The handover was clear. Our internal engineer owns maintenance and the documentation was enough for us. We did not expect ongoing support.",
+              "title": "Deal E \u00b7 client review",
+              "synthetic": true
+            }
+          ],
+          "new_evidence_count": 2
+        }
+      ],
+      "unanswered_questions": [
+        "Does adding an approved, separately priced ongoing support option increase conversions or just segment the buyer pool?",
+        "What is the impact of post-handover support clarification on total qualified lead volume?",
+        "Are there repeated technical issues after handover causing dissatisfaction among technical-owner buyers?"
+      ],
+      "limitations": [
+        "Entire scenario, data, and outcomes are synthetic, not reflective of real client or market behavior.",
+        "Simulated records cannot establish causality between proposal messaging changes and commercial outcomes.",
+        "No longitudinal data on buyer satisfaction or workflow performance post-handover.",
+        "Updates use stored context and evidence; the model is not retrained.",
+        "Observed outcomes do not establish causal impact. Human approval is required."
+      ],
+      "counts": {
+        "records": 13,
+        "sources": 9,
+        "feedback_items": 10,
+        "customer_documents": 1,
+        "unique_customers": null,
+        "synthetic_records": 13,
+        "mentions": 16
+      },
+      "findings": [],
+      "opportunities": [],
+      "claim_checks": [],
+      "validation_issues": [],
+      "coverage": {
+        "customer_records": 11,
+        "cited_customer_records": 5,
+        "uncited_source_ids": []
+      }
+    },
+    "raw_output": {
+      "summary": "This is a synthetic scenario simulating customer hesitation after proposals from Northstar Automation, a company offering implementation and handover projects (no ongoing support) to small B2B service teams. Multiple buyer-side records indicate hesitation or refusal to sign due to unclear or unsatisfactory arrangements for post-handover maintenance\u2014especially among those without an internal technical owner. Messaging has been clarified to indicate client responsibility for ongoing operations, but this causes some prospects to withdraw unless ongoing support is available. Buyers with technical ownership are satisfied with the current proposal, but those without require either an added support option or decide not to proceed.\n\nThe observed hesitation is centered on post-handover support responsibility, not on price or technical feasibility except for one price-related objection. There is clear contradictory evidence: buyers with in-house support do not want or need recurring services, while others will not proceed without them. No evidence shows that simply clarifying messaging will convert hesitant buyers who cannot self-support; it only reveals the fit problem sooner.",
+      "recommendations": [
+        {
+          "id": "rec1",
+          "title": "Clarify Post-Handover Support Responsibility",
+          "observation": "Several prospects hesitated at the proposal stage due to confusion over who would handle incidents, maintenance, and support after handover, especially when the buyer had no internal technical owner.",
+          "action": "Continue to state explicitly in proposals and sales messaging that ongoing monitoring, incident response, and maintenance are not included, and that ownership passes to the client after project handover.",
+          "rationale": "Clear boundaries help buyers self-assess fit and avoid later misunderstandings, reducing hesitation from those who can self-support.",
+          "evidence": [
+            {
+              "passage_id": "p7"
+            },
+            {
+              "passage_id": "p8"
+            },
+            {
+              "passage_id": "p12"
+            },
+            {
+              "passage_id": "p13"
+            },
+            {
+              "passage_id": "p16"
+            },
+            {
+              "passage_id": "p17"
+            },
+            {
+              "passage_id": "p18"
+            },
+            {
+              "passage_id": "p19"
+            },
+            {
+              "passage_id": "p20"
+            },
+            {
+              "passage_id": "p21"
+            },
+            {
+              "passage_id": "p22"
+            },
+            {
+              "passage_id": "p23"
+            }
+          ],
+          "counterevidence": [
+            {
+              "passage_id": "p25"
+            },
+            {
+              "passage_id": "p26"
+            },
+            {
+              "passage_id": "p29"
+            },
+            {
+              "passage_id": "p30"
+            }
+          ],
+          "uncertainty": "It remains unclear if clarification alone will result in more signed business or if it simply screens out buyers who lack internal support.",
+          "evaluation": "Supported for buyers without technical ownership. Neutral or irrelevant for buyers who already have support resources."
+        },
+        {
+          "id": "rec2",
+          "title": "Screen for Buyer Technical Ownership Early",
+          "observation": "Buyers without internal technical owners either hesitate or withdraw, citing inability to support workflows post-handover.",
+          "action": "During qualification, ask if the buyer has an internal technical owner. If not, set expectations early and, if available, suggest additional services (when they are approved and can be delivered).",
+          "rationale": "Early qualification avoids wasted effort and surprise objections at the proposal stage. Enables better matching of proposals to buyer capabilities.",
+          "evidence": [
+            {
+              "passage_id": "p6"
+            },
+            {
+              "passage_id": "p16"
+            },
+            {
+              "passage_id": "p17"
+            },
+            {
+              "passage_id": "p18"
+            },
+            {
+              "passage_id": "p19"
+            },
+            {
+              "passage_id": "p20"
+            },
+            {
+              "passage_id": "p22"
+            },
+            {
+              "passage_id": "p23"
+            }
+          ],
+          "counterevidence": [
+            {
+              "passage_id": "p25"
+            },
+            {
+              "passage_id": "p26"
+            },
+            {
+              "passage_id": "p29"
+            },
+            {
+              "passage_id": "p30"
+            }
+          ],
+          "uncertainty": "May reduce the length of the pipeline but increases conversion fit; does not address price or schedule-driven objections.",
+          "evaluation": "Strong support for improving qualifying fit."
+        },
+        {
+          "id": "rec3",
+          "title": "Do Not Promise Unapproved Ongoing Support",
+          "observation": "No ongoing support products or capacity have been approved, and some buyers requested these.",
+          "action": "Continue to avoid implying any ongoing support is included or available outside the scope, until and unless a package is approved and resourced.",
+          "rationale": "Prevents false expectations and ensures operational and financial boundaries are respected.",
+          "evidence": [
+            {
+              "passage_id": "p2"
+            },
+            {
+              "passage_id": "p3"
+            },
+            {
+              "passage_id": "p4"
+            },
+            {
+              "passage_id": "p13"
+            }
+          ],
+          "counterevidence": [],
+          "uncertainty": "Some buyers will not proceed without support, but existing buyers with internal resources object to required recurring fees.",
+          "evaluation": "Maintain alignment with approved service scope."
+        }
+      ],
+      "reassessments": [
+        {
+          "decision_id": "decision_1817d058620745a2",
+          "verdict": "retain",
+          "explanation": "New buyer-side evidence (p18, p19, p20, p21, p22, p23) confirms that clarifying ownership of maintenance in the proposal makes the scope clearer, but does not convert buyers who lack technical support capacity. Instead, it surfaces a fundamental fit issue for clients unable to self-maintain rather than resolving hesitation. Evidence from technical-owner buyers (p25, p26, p29, p30) supports that clarity is effective and sufficient for those already equipped. No new counterevidence undermines the need for explicit maintenance boundaries. The original rationale\u2014clarity reveals fit issues\u2014is further supported.",
+          "next_action": "Monitor closed-won/closed-lost outcomes by technical ownership. Do not add support promises without approval.",
+          "evidence": [
+            {
+              "passage_id": "p18"
+            },
+            {
+              "passage_id": "p19"
+            },
+            {
+              "passage_id": "p20"
+            },
+            {
+              "passage_id": "p21"
+            },
+            {
+              "passage_id": "p22"
+            },
+            {
+              "passage_id": "p23"
+            },
+            {
+              "passage_id": "p25"
+            },
+            {
+              "passage_id": "p26"
+            }
+          ]
+        }
+      ],
+      "unanswered_questions": [
+        "Does adding an approved, separately priced ongoing support option increase conversions or just segment the buyer pool?",
+        "What is the impact of post-handover support clarification on total qualified lead volume?",
+        "Are there repeated technical issues after handover causing dissatisfaction among technical-owner buyers?"
+      ],
+      "limitations": [
+        "Entire scenario, data, and outcomes are synthetic, not reflective of real client or market behavior.",
+        "Simulated records cannot establish causality between proposal messaging changes and commercial outcomes.",
+        "No longitudinal data on buyer satisfaction or workflow performance post-handover."
+      ]
+    },
+    "provider": {
+      "stage": "company_learning",
+      "model": "gpt-4.1",
+      "response_id": "resp_0216db3efea4b183016af4f82a25f887d283c0dfbb6fe27e2e",
+      "usage": {
+        "input_tokens": 8469,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 1487,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 9956
+      },
+      "search_calls": 0
+    },
+    "completed_at": "2026-11-11T23:20:20.600893+00:00",
+    "review_notes": [
+      "Engineering spot-check: the model summary says some buyers withdraw. The supplied later records establish hesitation/stalling and stated requirements, not an observed withdrawal. Treat withdrawal wording as unsupported.",
+      "The third recommendation is a service-scope guardrail. Its cited proposal was classified as customer evidence in this earlier execution; proposal imports are now classified as company evidence and company-only recommendations fail validation. The saved historical run is retained unchanged apart from these review notes.",
+      "The evaluation fields are too vague in places. Define an observable comprehension/qualification check before acting. The retained ownership decision and the new need to assess technical fit are hypotheses in a synthetic scenario, not measured improvements."
+    ]
+  },
+  "decisions": [
+    {
+      "run_id": "run_77662e5f820f41d1",
+      "recommendation_id": "rec1",
+      "status": "accepted",
+      "reason": "SIMULATED FOUNDER: clarify ownership first. Do not promise ongoing maintenance that we cannot currently deliver.",
+      "action": "Add explicit maintenance ownership and exclusions to the proposal; retain implementation-only scope.",
+      "owner": "Fictional founder",
+      "review_date": "2026-10-20",
+      "intended_outcome": "Check whether clearer boundaries resolve the hesitation or reveal a service-fit problem.",
+      "outcome_source_ids": [],
+      "previous_decision_id": "",
+      "recommendation_title": "Clarify Post-Handover Support Responsibility",
+      "recommendation_hypothesis": "Multiple buyers hesitated because they were unclear who would handle support and incidents after project handover, especially those without an internal technical owner.",
+      "evidence_source_ids": [
+        "src_7722bb878db4154e6221",
+        "src_0330480a1e1a5297ac64",
+        "src_760acecfa94b6c0eee03"
+      ],
+      "synthetic": true,
+      "id": "decision_397f80b9bea54d03",
+      "created_at": "2026-11-11T23:20:09.606035+00:00"
+    },
+    {
+      "run_id": "run_77662e5f820f41d1",
+      "recommendation_id": "rec1",
+      "status": "outcome_recorded",
+      "reason": "SIMULATED OBSERVATION: scope is clearer but Deal B remains stalled; this does not establish causality.",
+      "action": "Add explicit maintenance ownership and exclusions to the proposal; retain implementation-only scope.",
+      "owner": "Fictional founder",
+      "review_date": "",
+      "intended_outcome": "Check whether clearer boundaries resolve the hesitation or reveal a service-fit problem.",
+      "outcome_source_ids": [
+        "src_5eca52ca9731dbd3b74f"
+      ],
+      "previous_decision_id": "decision_397f80b9bea54d03",
+      "recommendation_title": "Clarify Post-Handover Support Responsibility",
+      "recommendation_hypothesis": "Multiple buyers hesitated because they were unclear who would handle support and incidents after project handover, especially those without an internal technical owner.",
+      "evidence_source_ids": [
+        "src_7722bb878db4154e6221",
+        "src_0330480a1e1a5297ac64",
+        "src_760acecfa94b6c0eee03"
+      ],
+      "synthetic": true,
+      "id": "decision_1817d058620745a2",
+      "created_at": "2026-11-11T23:20:09.642558+00:00"
+    }
+  ]
+}

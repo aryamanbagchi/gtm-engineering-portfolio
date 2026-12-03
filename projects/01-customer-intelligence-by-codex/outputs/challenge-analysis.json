@@ -1,0 +1,2572 @@
+{
+  "id": "run_8c06137cd816436c",
+  "created_at": "2026-11-11T22:06:19.721639+00:00",
+  "status": "completed",
+  "mode": "agent",
+  "stage": "Decision brief saved",
+  "prompt_version": "evidence-first-v2-passage-selection",
+  "snapshot": {
+    "id": "study_36ad9230047d486c",
+    "created_at": "2026-11-11T21:59:49.922212+00:00",
+    "company": {
+      "name": "n8n · Public evidence study",
+      "audience": "Exploratory segment: people learning workflow automation, including technically inexperienced builders. This is a researcher-selected segment, not a verified company-wide ICP.",
+      "context": "Compare current supplied homepage messaging with a small purposive collection of historical public forum posts. Include helpful resources and maintenance trade-offs; do not treat old complaints as current facts. No commercial outcomes are measured.",
+      "question": "Should n8n test clearer first-step messaging for beginners, or does the evidence point to another issue?"
+    },
+    "sources": [
+      {
+        "title": "n8n · Homepage positioning",
+        "kind": "homepage",
+        "text": "n8n is the platform for agents and workflows you can follow.\n[…]\nOpen any step, see what it does, and explain to anyone who runs it.",
+        "url": "https://n8n.io/",
+        "published_at": "",
+        "collected_at": "2026-11-12",
+        "provenance": "Selected verbatim excerpt retrieved with Firecrawl on 12 November 2026; not a full page. Retriever cache timestamp: 2026-11-11T19:08:31.265Z. Official product source excerpt; describes supplied messaging, not independent performance verification. No affiliation or endorsement. Copyright remains with n8n. PUBLIC COPY: text trimmed to the spans cited in this run ; the full page is not republished. Forum handles are replaced with placeholders.",
+        "synthetic": false,
+        "unit": "document",
+        "collection_group": "",
+        "visibility": "public",
+        "retrieved_at": "2026-11-11T21:59:49.926380+00:00",
+        "raw_response_sha256": null,
+        "ingestion": "supplied text preserved verbatim",
+        "resolved_url": "https://n8n.io/",
+        "role": "company",
+        "id": "src_74c32ce3207749769956",
+        "text_sha256": "27dc69d53c8270e797e869820273481b4aad04699a1fd0cdcc470b78e1e8ac8d",
+        "original_text_sha256": "5409f22abfc4a146c7edc62b0bf1a853132bed9faf4b7c2009ac2ef900fbcfc0"
+      },
+      {
+        "title": "n8n · Current hosting documentation",
+        "kind": "product_docs",
+        "text": "You can self-host n8n on your own infrastructure, on-premises, or in a private cloud, using Docker Compose, one-line setup, or other deployment methods.",
+        "url": "https://docs.n8n.io/hosting/",
+        "published_at": "",
+        "collected_at": "2026-11-12",
+        "provenance": "Selected verbatim excerpt retrieved with Firecrawl on 12 November 2026; not a full page. Retriever cache timestamp: 2026-11-11T10:36:39.410Z. Official product source excerpt; describes supplied messaging, not independent performance verification. No affiliation or endorsement. Copyright remains with n8n. PUBLIC COPY: text trimmed to the spans cited in this run ; the full page is not republished. Forum handles are replaced with placeholders.",
+        "synthetic": false,
+        "unit": "document",
+        "collection_group": "",
+        "visibility": "public",
+        "retrieved_at": "2026-11-11T21:59:49.927733+00:00",
+        "raw_response_sha256": null,
+        "ingestion": "supplied text preserved verbatim",
+        "resolved_url": "https://docs.n8n.io/hosting/",
+        "role": "company",
+        "id": "src_f6a63725b97a6848ac99",
+        "text_sha256": "1614b03aefd8d2a7acd61951de75bfe486f9fffc9bfd2d3f8117f1e56b79276c",
+        "original_text_sha256": "1614b03aefd8d2a7acd61951de75bfe486f9fffc9bfd2d3f8117f1e56b79276c"
+      },
+      {
+        "title": "forum-user-17 · Historical self-hosting barrier",
+        "kind": "discussion",
+        "text": "However, as a person who doesn’t have that much coding experience, I was quite upset by the fact that n8n has a steep learning curve — mainly due to the fact that there are no easy step-by-step guides on how to self-host n8n on the cloud or even local machine (though, I need a cloud-based solution because my laptop doesn’t always have the internet connection!) cheap and easy.",
+        "url": "https://community.n8n.io/t/an-easy-step-by-step-guide-on-how-to-self-host-n8n/6505/1",
+        "published_at": "2021-06-28",
+        "collected_at": "2026-11-12",
+        "provenance": "Selected verbatim excerpt retrieved with Firecrawl on 12 November 2026; not a full page. Public forum opinion; author handle is in the title. Customer/payment status unverified. Copyright remains with the author; no blanket redistribution permission established. Narrow attributed portfolio excerpt; reassess rights before publication. PUBLIC COPY: text trimmed to the spans cited in this run ; the full page is not republished. Forum handles are replaced with placeholders.",
+        "synthetic": false,
+        "unit": "feedback_item",
+        "collection_group": "https://community.n8n.io/t/an-easy-step-by-step-guide-on-how-to-self-host-n8n/6505",
+        "visibility": "public",
+        "retrieved_at": "2026-11-11T21:59:49.929032+00:00",
+        "raw_response_sha256": null,
+        "ingestion": "supplied text preserved verbatim",
+        "resolved_url": "https://community.n8n.io/t/an-easy-step-by-step-guide-on-how-to-self-host-n8n/6505/1",
+        "role": "customer",
+        "id": "src_0e9d824a2d5a97196036",
+        "text_sha256": "f4b12efef729210f4d98579cd035e8271b2726940d43d5e3aac326bbdbae102a",
+        "original_text_sha256": "f4b12efef729210f4d98579cd035e8271b2726940d43d5e3aac326bbdbae102a"
+      },
+      {
+        "title": "forum-user-17 · Historical affordability objection",
+        "kind": "discussion",
+        "text": "[Not cited in this run. Page text omitted from the public copy; see the original URL.]",
+        "url": "https://community.n8n.io/t/an-easy-step-by-step-guide-on-how-to-self-host-n8n/6505/7",
+        "published_at": "2021-06-28",
+        "collected_at": "2026-11-12",
+        "provenance": "Selected verbatim excerpt retrieved with Firecrawl on 12 November 2026; not a full page. Public forum opinion; author handle is in the title. Customer/payment status unverified. Copyright remains with the author; no blanket redistribution permission established. Narrow attributed portfolio excerpt; reassess rights before publication. PUBLIC COPY: text trimmed to the spans cited in this run ; the full page is not republished. Forum handles are replaced with placeholders.",
+        "synthetic": false,
+        "unit": "feedback_item",
+        "collection_group": "https://community.n8n.io/t/an-easy-step-by-step-guide-on-how-to-self-host-n8n/6505",
+        "visibility": "public",
+        "retrieved_at": "2026-11-11T21:59:49.931050+00:00",
+        "raw_response_sha256": null,
+        "ingestion": "supplied text preserved verbatim",
+        "resolved_url": "https://community.n8n.io/t/an-easy-step-by-step-guide-on-how-to-self-host-n8n/6505/7",
+        "role": "customer",
+        "id": "src_2cac25b2d1a138f70d24",
+        "text_sha256": "53b16bb226b71c1784e0716faabb6fc4d31eefe1289980da8aed0c663bad0691",
+        "original_text_sha256": "4c92d858507768bbef7cac17d438d05760275cf2babfb34ec189323eef7bbe62"
+      },
+      {
+        "title": "n8n founder (forum) · Maintenance qualification (founder reply)",
+        "kind": "discussion",
+        "text": "It is one thing to use a no-code/low-code tool, but self-hosting it is something else.\n[…]\nThey are after all complicated pieces of software that have to be configured and maintained.",
+        "url": "https://community.n8n.io/t/an-easy-step-by-step-guide-on-how-to-self-host-n8n/6505/8",
+        "published_at": "2021-06-28",
+        "collected_at": "2026-11-12",
+        "provenance": "Selected verbatim excerpt retrieved with Firecrawl on 12 November 2026; not a full page. Public forum opinion; author handle is in the title. Customer/payment status unverified. Copyright remains with the author; no blanket redistribution permission established. Narrow attributed portfolio excerpt; reassess rights before publication. PUBLIC COPY: text trimmed to the spans cited in this run ; the full page is not republished. Forum handles are replaced with placeholders.",
+        "synthetic": false,
+        "unit": "feedback_item",
+        "collection_group": "https://community.n8n.io/t/an-easy-step-by-step-guide-on-how-to-self-host-n8n/6505",
+        "visibility": "public",
+        "retrieved_at": "2026-11-11T21:59:49.933838+00:00",
+        "raw_response_sha256": null,
+        "ingestion": "supplied text preserved verbatim",
+        "resolved_url": "https://community.n8n.io/t/an-easy-step-by-step-guide-on-how-to-self-host-n8n/6505/8",
+        "role": "customer",
+        "id": "src_65224495c7a3b74c3e3e",
+        "text_sha256": "34d4dbdd04d7085e50c678f2b079807046a70ae55e54c5506bd6352f9d96a94a",
+        "original_text_sha256": "f2e3339ffb01c78bf6ef877f6396813b0c6f2eaee658d411419b2323c5b2552d"
+      },
+      {
+        "title": "forum-user-18 · A manageable first workflow",
+        "kind": "discussion",
+        "text": "I’m new to n8n and want a simple assignment I can tackle today that really teaches the fundamentals.\n[…]\nCould anyone please suggest the one most foundational workflow idea that will help a student like me understand the concepts without getting overwhelmed?",
+        "url": "https://community.n8n.io/t/if-an-n8n-beginner-could-only-build-one-foundational-automation-what-should-it-be/227621/1",
+        "published_at": "2025-11-27",
+        "collected_at": "2026-11-12",
+        "provenance": "Selected verbatim excerpt retrieved with Firecrawl on 12 November 2026; not a full page. Public forum opinion; author handle is in the title. Customer/payment status unverified. Copyright remains with the author; no blanket redistribution permission established. Narrow attributed portfolio excerpt; reassess rights before publication. PUBLIC COPY: text trimmed to the spans cited in this run ; the full page is not republished. Forum handles are replaced with placeholders.",
+        "synthetic": false,
+        "unit": "feedback_item",
+        "collection_group": "https://community.n8n.io/t/if-an-n8n-beginner-could-only-build-one-foundational-automation-what-should-it-be/227621",
+        "visibility": "public",
+        "retrieved_at": "2026-11-11T21:59:49.936555+00:00",
+        "raw_response_sha256": null,
+        "ingestion": "supplied text preserved verbatim",
+        "resolved_url": "https://community.n8n.io/t/if-an-n8n-beginner-could-only-build-one-foundational-automation-what-should-it-be/227621/1",
+        "role": "customer",
+        "id": "src_8815c42e51e29c85b500",
+        "text_sha256": "b328976d16c51670a9f386705c00beaff0183f681b9514ae626a796ca648ba8f",
+        "original_text_sha256": "5b7d5f4f63690185287679cad71d6ff2a928c2534d7b701c349c18aceb7650ff"
+      },
+      {
+        "title": "forum-user-05 · Helpful existing courses",
+        "kind": "discussion",
+        "text": "These courses are short, clear, and focused directly on the core concepts of n8n, no fluff.\n[…]\nLevel 1 is foundational and gives you exactly what you need..",
+        "url": "https://community.n8n.io/t/if-an-n8n-beginner-could-only-build-one-foundational-automation-what-should-it-be/227621/2",
+        "published_at": "2025-11-27",
+        "collected_at": "2026-11-12",
+        "provenance": "Selected verbatim excerpt retrieved with Firecrawl on 12 November 2026; not a full page. Public forum opinion; author handle is in the title. Customer/payment status unverified. Copyright remains with the author; no blanket redistribution permission established. Narrow attributed portfolio excerpt; reassess rights before publication. Reply recommends Level 1/2 text courses and beginner/advanced videos; opinion about their clarity. PUBLIC COPY: text trimmed to the spans cited in this run ; the full page is not republished. Forum handles are replaced with placeholders.",
+        "synthetic": false,
+        "unit": "feedback_item",
+        "collection_group": "https://community.n8n.io/t/if-an-n8n-beginner-could-only-build-one-foundational-automation-what-should-it-be/227621",
+        "visibility": "public",
+        "retrieved_at": "2026-11-11T21:59:49.942231+00:00",
+        "raw_response_sha256": null,
+        "ingestion": "supplied text preserved verbatim",
+        "resolved_url": "https://community.n8n.io/t/if-an-n8n-beginner-could-only-build-one-foundational-automation-what-should-it-be/227621/2",
+        "role": "customer",
+        "id": "src_cfe36a9d4348c9d3ee27",
+        "text_sha256": "8b5a3365903b71dccfa3131d14863dd1373f445a4093ea33ed15e7b3be6fbaa0",
+        "original_text_sha256": "f046238f8d2d6242c9c0e9c350edef839b67b79d39634b58d2044b4fc579624c"
+      },
+      {
+        "title": "forum-user-20 · Voice agent learning barrier",
+        "kind": "discussion",
+        "text": "[Not cited in this run. Page text omitted from the public copy; see the original URL.]",
+        "url": "https://community.n8n.io/t/complete-beginner-struggling-with-n8n-vapi-for-ai-voice-agent-any-guidance/80185/1",
+        "published_at": "2025-02-20",
+        "collected_at": "2026-11-12",
+        "provenance": "Selected verbatim excerpt retrieved with Firecrawl on 12 November 2026; not a full page. Public forum opinion; author handle is in the title. Customer/payment status unverified. Copyright remains with the author; no blanket redistribution permission established. Narrow attributed portfolio excerpt; reassess rights before publication. Original post asks about n8n + Vapi integration. Do not attribute every difficulty to n8n alone. PUBLIC COPY: text trimmed to the spans cited in this run ; the full page is not republished. Forum handles are replaced with placeholders.",
+        "synthetic": false,
+        "unit": "feedback_item",
+        "collection_group": "https://community.n8n.io/t/complete-beginner-struggling-with-n8n-vapi-for-ai-voice-agent-any-guidance/80185",
+        "visibility": "public",
+        "retrieved_at": "2026-11-11T21:59:49.946054+00:00",
+        "raw_response_sha256": null,
+        "ingestion": "supplied text preserved verbatim",
+        "resolved_url": "https://community.n8n.io/t/complete-beginner-struggling-with-n8n-vapi-for-ai-voice-agent-any-guidance/80185/1",
+        "role": "customer",
+        "id": "src_d5f71c57e6a4cd72f43a",
+        "text_sha256": "53b16bb226b71c1784e0716faabb6fc4d31eefe1289980da8aed0c663bad0691",
+        "original_text_sha256": "8b7fbb9bc4a84a992823c96b6bf1b529c2b78a72b6b501044d3c926e61bd422e"
+      },
+      {
+        "title": "forum-user-19 · Start with one requirement",
+        "kind": "discussion",
+        "text": "[Not cited in this run. Page text omitted from the public copy; see the original URL.]",
+        "url": "https://community.n8n.io/t/complete-beginner-struggling-with-n8n-vapi-for-ai-voice-agent-any-guidance/80185/3",
+        "published_at": "2025-02-21",
+        "collected_at": "2026-11-12",
+        "provenance": "Selected verbatim excerpt retrieved with Firecrawl on 12 November 2026; not a full page. Public forum opinion; author handle is in the title. Customer/payment status unverified. Copyright remains with the author; no blanket redistribution permission established. Narrow attributed portfolio excerpt; reassess rights before publication. PUBLIC COPY: text trimmed to the spans cited in this run ; the full page is not republished. Forum handles are replaced with placeholders.",
+        "synthetic": false,
+        "unit": "feedback_item",
+        "collection_group": "https://community.n8n.io/t/complete-beginner-struggling-with-n8n-vapi-for-ai-voice-agent-any-guidance/80185",
+        "visibility": "public",
+        "retrieved_at": "2026-11-11T21:59:49.950733+00:00",
+        "raw_response_sha256": null,
+        "ingestion": "supplied text preserved verbatim",
+        "resolved_url": "https://community.n8n.io/t/complete-beginner-struggling-with-n8n-vapi-for-ai-voice-agent-any-guidance/80185/3",
+        "role": "customer",
+        "id": "src_7e33a599ea1cf9f3500b",
+        "text_sha256": "53b16bb226b71c1784e0716faabb6fc4d31eefe1289980da8aed0c663bad0691",
+        "original_text_sha256": "9de34c36b5ba0757139f864c4e227db1900069af6e139f1d110a10616666242f"
+      },
+      {
+        "title": "Discovered public page",
+        "kind": "product_docs",
+        "text": "Learning resources\nUpdated\n29 Sep 2026\nby\nLaura\nNew to n8n, or want to go deeper?\n[…]\nHere's where to start ⬇️\nDocs\n: the best starting point for setup, node documentation, and concepts.\n[…]\nAcademy\n: interactive, hands-on courses with quizzes and certificates, from your first workflow to advanced topics.",
+        "url": "https://support.n8n.io/article/learning-resources?utm_source=openai",
+        "published_at": "",
+        "collected_at": "2026-11-11T21:59:57.966401+00:00",
+        "provenance": "Discovered through OpenAI web-search tool metadata. Independently fetched page text; public access does not establish reuse rights. Publication date unknown unless supplied separately. PUBLIC COPY: text trimmed to the spans cited in this run ; the full page is not republished. Forum handles are replaced with placeholders.",
+        "synthetic": false,
+        "unit": "document",
+        "collection_group": "",
+        "visibility": "public",
+        "retrieved_at": "2026-11-11T21:59:57.966401+00:00",
+        "raw_response_sha256": "0aa6722a2c15490616fc3ea6fb88fc5aaffbb4f1d1608ae8688e88d9fd31be4f",
+        "resolved_url": "https://support.n8n.io/article/learning-resources?utm_source=openai",
+        "ingestion": "url: HTML converted to text; original response hash retained",
+        "role": "company",
+        "id": "src_d04f8080c99cfb1ab057",
+        "text_sha256": "e2b44900d4ecc25f0026e8d5bca1f500a3e26c0770457b045db61310d94b5190",
+        "original_text_sha256": "0ef1b0bd748e9692d8dfb2f71ca68e8e5164c311b9c4920aa837bd41ec5d7dae"
+      },
+      {
+        "title": "Discovered public page",
+        "kind": "discussion",
+        "text": "[Not cited in this run. Page text omitted from the public copy; see the original URL.]",
+        "url": "https://community.n8n.io/t/n8n-tutorial-for-beginners-2026-part-1-build-your-first-ai-workflow/261168?utm_source=openai",
+        "published_at": "",
+        "collected_at": "2026-11-11T21:59:58.708780+00:00",
+        "provenance": "Discovered through OpenAI web-search tool metadata. Independently fetched page text; public access does not establish reuse rights. Publication date unknown unless supplied separately. PUBLIC COPY: text trimmed to the spans cited in this run ; the full page is not republished. Forum handles are replaced with placeholders.",
+        "synthetic": false,
+        "unit": "document",
+        "collection_group": "",
+        "visibility": "public",
+        "retrieved_at": "2026-11-11T21:59:58.708780+00:00",
+        "raw_response_sha256": "b0f593cd244a16bd293cfe33b94d2be4229d847b069dbb268a29079947695446",
+        "resolved_url": "https://community.n8n.io/t/n8n-tutorial-for-beginners-2026-part-1-build-your-first-ai-workflow/261168?utm_source=openai",
+        "ingestion": "url: HTML converted to text; original response hash retained",
+        "role": "customer",
+        "id": "src_9242ef118f21aed87e8f",
+        "text_sha256": "53b16bb226b71c1784e0716faabb6fc4d31eefe1289980da8aed0c663bad0691",
+        "original_text_sha256": "3af596bd863ed9da88ab31dd93ef0430402e1e356c10bceb9914e3c0b15c8317"
+      },
+      {
+        "title": "Discovered public page",
+        "kind": "product_docs",
+        "text": "[Not cited in this run. Page text omitted from the public copy; see the original URL.]",
+        "url": "https://nod.n8n.io/docs/get-started/first-conversation/?utm_source=openai",
+        "published_at": "",
+        "collected_at": "2026-11-11T21:59:59.658435+00:00",
+        "provenance": "Discovered through OpenAI web-search tool metadata. Independently fetched page text; public access does not establish reuse rights. Publication date unknown unless supplied separately. PUBLIC COPY: text trimmed to the spans cited in this run ; the full page is not republished. Forum handles are replaced with placeholders.",
+        "synthetic": false,
+        "unit": "document",
+        "collection_group": "",
+        "visibility": "public",
+        "retrieved_at": "2026-11-11T21:59:59.658435+00:00",
+        "raw_response_sha256": "fc469aa70adb6a100bf6cdc45e0f7a21f2cc7a052d8e52c6ceffc0bfa338d3f3",
+        "resolved_url": "https://nod.n8n.io/docs/get-started/first-conversation/?utm_source=openai",
+        "ingestion": "url: HTML converted to text; original response hash retained",
+        "role": "company",
+        "id": "src_e2ce8c974a6c50c705dc",
+        "text_sha256": "53b16bb226b71c1784e0716faabb6fc4d31eefe1289980da8aed0c663bad0691",
+        "original_text_sha256": "40f3d024b113c7eb4b5d950520c41210568cee6fd9449482c5503231d6a94a30"
+      },
+      {
+        "title": "Discovered public page",
+        "kind": "discussion",
+        "text": "Here’s the fastest path to actually knowing what you’re doing:\nStart here (official, free):\nn8n’s own docs have a “quickstart” section that walks you through your first workflow in about 15 minutes.\n[…]\nStart there to understand the basic trigger-node-output mental model.\n[…]\nGood beginner projects: auto-save email attachments to Google Drive, get a Slack/Discord message when something happens (new form submission, new row in a sheet, etc.)\nThe things that trip everyone up early:\nUnderstanding data flow – n8n passes JSON between nodes.\n[…]\nSpend 20 minutes just clicking through the “Input” and “Output” panels on nodes until that clicks.",
+        "url": "https://community.n8n.io/t/i-want-to-learn-n8n-where-can-i-start/278396?tl=en0&utm_source=openai",
+        "published_at": "",
+        "collected_at": "2026-11-11T22:00:00.725540+00:00",
+        "provenance": "Discovered through OpenAI web-search tool metadata. Independently fetched page text; public access does not establish reuse rights. Publication date unknown unless supplied separately. PUBLIC COPY: text trimmed to the spans cited in this run ; the full page is not republished. Forum handles are replaced with placeholders.",
+        "synthetic": false,
+        "unit": "document",
+        "collection_group": "",
+        "visibility": "public",
+        "retrieved_at": "2026-11-11T22:00:00.725540+00:00",
+        "raw_response_sha256": "a0cdec0d4a77c475fb5994167f56d14568acd2680605150dc92cf96e92a8f71e",
+        "resolved_url": "https://community.n8n.io/t/i-want-to-learn-n8n-where-can-i-start/278396?tl=en0&utm_source=openai",
+        "ingestion": "url: HTML converted to text; original response hash retained",
+        "role": "customer",
+        "id": "src_1e70fba5ae2985287920",
+        "text_sha256": "19c44af04b033dd139708a0380a133f5693d2160a6960318731311c3bb58e03c",
+        "original_text_sha256": "f1c81301bdd62f7e5e4f56e30fd5d0bd35a284df2e9bf2b4151ccbbc951c704a"
+      },
+      {
+        "title": "Discovered public page",
+        "kind": "product_docs",
+        "text": "[Not cited in this run. Page text omitted from the public copy; see the original URL.]",
+        "url": "https://learn.n8n.io/?utm_source=openai",
+        "published_at": "",
+        "collected_at": "2026-11-11T22:00:01.714120+00:00",
+        "provenance": "Discovered through OpenAI web-search tool metadata. Independently fetched page text; public access does not establish reuse rights. Publication date unknown unless supplied separately. PUBLIC COPY: text trimmed to the spans cited in this run ; the full page is not republished. Forum handles are replaced with placeholders.",
+        "synthetic": false,
+        "unit": "document",
+        "collection_group": "",
+        "visibility": "public",
+        "retrieved_at": "2026-11-11T22:00:01.714120+00:00",
+        "raw_response_sha256": "92e6884c8dfa2527bd47b4d587f6a878be098360e0536e8a1ff17cb2c7a5bbd8",
+        "resolved_url": "https://learn.n8n.io/?utm_source=openai",
+        "ingestion": "url: HTML converted to text; original response hash retained",
+        "role": "company",
+        "id": "src_e18e4677737344c0ef6c",
+        "text_sha256": "53b16bb226b71c1784e0716faabb6fc4d31eefe1289980da8aed0c663bad0691",
+        "original_text_sha256": "d40d2835608f5500cd11f22c686573fc3c8a9b4073b8bf107911b6b51052dbe0"
+      },
+      {
+        "title": "Discovered public page",
+        "kind": "discussion",
+        "text": "Just wanted to give a headsup that episode 3 is a bit rough with “repeating takes”/ errors from the presenter.\n[…]\nI did find it very jarring and a very bad editing job that took me a few minutes to get back into this video.",
+        "url": "https://community.n8n.io/t/beginner-course-3-9-what-are-nodes/48591?tl=en3&utm_source=openai",
+        "published_at": "",
+        "collected_at": "2026-11-11T22:00:03.677063+00:00",
+        "provenance": "Discovered through OpenAI web-search tool metadata. Independently fetched page text; public access does not establish reuse rights. Publication date unknown unless supplied separately. PUBLIC COPY: text trimmed to the spans cited in this run ; the full page is not republished. Forum handles are replaced with placeholders.",
+        "synthetic": false,
+        "unit": "document",
+        "collection_group": "",
+        "visibility": "public",
+        "retrieved_at": "2026-11-11T22:00:03.677063+00:00",
+        "raw_response_sha256": "32de27e2de663f1ba37412d65e55dff63ba50b8ed33e0ab8cecc4687fc2b7f7e",
+        "resolved_url": "https://community.n8n.io/t/beginner-course-3-9-what-are-nodes/48591?tl=en3&utm_source=openai",
+        "ingestion": "url: HTML converted to text; original response hash retained",
+        "role": "customer",
+        "id": "src_ba908f369251f96a7e80",
+        "text_sha256": "b8940678499d01806caa6695bc075cded1be88ac684d2b32b9d19d31a553cfed",
+        "original_text_sha256": "474a73d05086fc6e5b53cc9312346623a4f6192347b61e7f1f3bf68c39dccf2d"
+      },
+      {
+        "title": "Discovered public page",
+        "kind": "product_docs",
+        "text": "[Not cited in this run. Page text omitted from the public copy; see the original URL.]",
+        "url": "https://playbooks.n8n.io/?utm_source=openai",
+        "published_at": "",
+        "collected_at": "2026-11-11T22:06:35.166845+00:00",
+        "provenance": "Discovered through OpenAI web-search tool metadata. Independently fetched page text; public access does not establish reuse rights. Publication date unknown unless supplied separately. PUBLIC COPY: text trimmed to the spans cited in this run ; the full page is not republished. Forum handles are replaced with placeholders.",
+        "synthetic": false,
+        "unit": "document",
+        "collection_group": "",
+        "visibility": "public",
+        "retrieved_at": "2026-11-11T22:06:35.166845+00:00",
+        "raw_response_sha256": "af8507950d995c9e174491ad76327c8f84505e9853e9ce2a427b4fac1c9f45b1",
+        "resolved_url": "https://playbooks.n8n.io/?utm_source=openai",
+        "ingestion": "url: HTML converted to text; original response hash retained",
+        "role": "company",
+        "id": "src_b33a1c057057a5a3a88f",
+        "text_sha256": "53b16bb226b71c1784e0716faabb6fc4d31eefe1289980da8aed0c663bad0691",
+        "original_text_sha256": "8b27230e34d2962ba24e0b56a5af0270304961e5f4f1a927a2a31d23918317cb"
+      },
+      {
+        "title": "Discovered public page",
+        "kind": "product_docs",
+        "text": "n8n Quickstart | n8n\nSkip to main content\nWelcome to n8n Quickstart\nThis course walks you through building real workflows in n8n.\n[…]\nCourse structure\nSection\nWhat you build\nWhat you learn\nGetting started\nYour first workflows\nTriggers, scheduling, HTTP requests, expressions, API credentials\nWorking with data\nA data pipeline with error handling\nData structure, splitting, merging, filtering, summarizing, error workflows, file operations\nBuilding an AI agent\nA customer service chatbot\nAI Agent node, chat models, memory, tool connections, system prompts\nWho is this course for\nAnyone getting started with n8n.",
+        "url": "https://learn.n8n.io/courses/course-v1%3An8n%2BQS101%2B2026H2/about?utm_source=openai",
+        "published_at": "",
+        "collected_at": "2026-11-11T22:06:37.856907+00:00",
+        "provenance": "Discovered through OpenAI web-search tool metadata. Independently fetched page text; public access does not establish reuse rights. Publication date unknown unless supplied separately. PUBLIC COPY: text trimmed to the spans cited in this run ; the full page is not republished. Forum handles are replaced with placeholders.",
+        "synthetic": false,
+        "unit": "document",
+        "collection_group": "",
+        "visibility": "public",
+        "retrieved_at": "2026-11-11T22:06:37.856907+00:00",
+        "raw_response_sha256": "f5142372283eda37d8ebe668a94bf8ca72ddfa429edb2e9ad62a6a2b30cd3e69",
+        "resolved_url": "https://learn.n8n.io/courses/course-v1%3An8n%2BQS101%2B2026H2/about?utm_source=openai",
+        "ingestion": "url: HTML converted to text; original response hash retained",
+        "role": "company",
+        "id": "src_2479832905157240ffcd",
+        "text_sha256": "365883077554a3bf4da1d8b8d6a510942874c08acdcb7f25b4b90957b924af17",
+        "original_text_sha256": "3a9201f65d94c60cbad08f98625344cd121450b018c1387d7bb79bf190fec9d6"
+      },
+      {
+        "title": "Discovered public page",
+        "kind": "product_docs",
+        "text": "[Not cited in this run. Page text omitted from the public copy; see the original URL.]",
+        "url": "https://n8n.io/education/?utm_source=openai",
+        "published_at": "",
+        "collected_at": "2026-11-11T22:06:41.385036+00:00",
+        "provenance": "Discovered through OpenAI web-search tool metadata. Independently fetched page text; public access does not establish reuse rights. Publication date unknown unless supplied separately. PUBLIC COPY: text trimmed to the spans cited in this run ; the full page is not republished. Forum handles are replaced with placeholders.",
+        "synthetic": false,
+        "unit": "document",
+        "collection_group": "",
+        "visibility": "public",
+        "retrieved_at": "2026-11-11T22:06:41.385036+00:00",
+        "raw_response_sha256": "6a956b53262b1dd79c53b8d76731c99c2aefe36c7c2497520877f37bde666fdc",
+        "resolved_url": "https://n8n.io/education/?utm_source=openai",
+        "ingestion": "url: HTML converted to text; original response hash retained",
+        "role": "company",
+        "id": "src_af37f38931d767753e52",
+        "text_sha256": "53b16bb226b71c1784e0716faabb6fc4d31eefe1289980da8aed0c663bad0691",
+        "original_text_sha256": "7505e860d17029218564ba8b1d1011a0fa6b96ba72b29951f9d60a333b730bae"
+      },
+      {
+        "title": "Discovered public page",
+        "kind": "discussion",
+        "text": "[Not cited in this run. Page text omitted from the public copy; see the original URL.]",
+        "url": "https://n8nlab.io/n8n-for-onboarding-automation?utm_source=openai",
+        "published_at": "",
+        "collected_at": "2026-11-11T22:06:41.533893+00:00",
+        "provenance": "Discovered through OpenAI web-search tool metadata. Independently fetched page text; public access does not establish reuse rights. Publication date unknown unless supplied separately. PUBLIC COPY: text trimmed to the spans cited in this run ; the full page is not republished. Forum handles are replaced with placeholders.",
+        "synthetic": false,
+        "unit": "document",
+        "collection_group": "",
+        "visibility": "public",
+        "retrieved_at": "2026-11-11T22:06:41.533893+00:00",
+        "raw_response_sha256": "380f1df461eb579cc5d2b8ab7b08d83633ee00a3f42f24ea778f0e54e1356ec0",
+        "resolved_url": "https://n8nlab.io/n8n-for-onboarding-automation?utm_source=openai",
+        "ingestion": "url: HTML converted to text; original response hash retained",
+        "role": "customer",
+        "id": "src_ff1fb16b7c471844e482",
+        "text_sha256": "53b16bb226b71c1784e0716faabb6fc4d31eefe1289980da8aed0c663bad0691",
+        "original_text_sha256": "7e9ac3888c2020a18f1779d8cbe1bdb49969ad35077ec9fef9de2847fdf9d66d"
+      }
+    ],
+    "imports": [
+      {
+        "input": {
+          "title": "n8n · Homepage positioning",
+          "kind": "homepage",
+          "text": "n8n is the platform for agents and workflows you can follow.\n[…]\nOpen any step, see what it does, and explain to anyone who runs it.",
+          "url": "https://n8n.io/",
+          "published_at": "",
+          "collected_at": "2026-11-12",
+          "provenance": "Selected verbatim excerpt retrieved with Firecrawl on 12 November 2026; not a full page. Retriever cache timestamp: 2026-11-11T19:08:31.265Z. Official product source excerpt; describes supplied messaging, not independent performance verification. No affiliation or endorsement. Copyright remains with n8n.",
+          "synthetic": false,
+          "unit": "document",
+          "collection_group": ""
+        },
+        "status": "processed",
+        "source_id": "src_74c32ce3207749769956",
+        "message": "Original text saved; ready for analysis",
+        "id": "import_f7b469a507c64df5",
+        "created_at": "2026-11-11T21:59:49.927251+00:00"
+      },
+      {
+        "input": {
+          "title": "n8n · Current hosting documentation",
+          "kind": "product_docs",
+          "text": "You can self-host n8n on your own infrastructure, on-premises, or in a private cloud, using Docker Compose, one-line setup, or other deployment methods.",
+          "url": "https://docs.n8n.io/hosting/",
+          "published_at": "",
+          "collected_at": "2026-11-12",
+          "provenance": "Selected verbatim excerpt retrieved with Firecrawl on 12 November 2026; not a full page. Retriever cache timestamp: 2026-11-11T10:36:39.410Z. Official product source excerpt; describes supplied messaging, not independent performance verification. No affiliation or endorsement. Copyright remains with n8n.",
+          "synthetic": false,
+          "unit": "document",
+          "collection_group": ""
+        },
+        "status": "processed",
+        "source_id": "src_f6a63725b97a6848ac99",
+        "message": "Original text saved; ready for analysis",
+        "id": "import_a82670faa9a94974",
+        "created_at": "2026-11-11T21:59:49.928556+00:00"
+      },
+      {
+        "input": {
+          "title": "forum-user-17 · Historical self-hosting barrier",
+          "kind": "discussion",
+          "text": "However, as a person who doesn’t have that much coding experience, I was quite upset by the fact that n8n has a steep learning curve — mainly due to the fact that there are no easy step-by-step guides on how to self-host n8n on the cloud or even local machine (though, I need a cloud-based solution because my laptop doesn’t always have the internet connection!) cheap and easy.",
+          "url": "https://community.n8n.io/t/an-easy-step-by-step-guide-on-how-to-self-host-n8n/6505/1",
+          "published_at": "2021-06-28",
+          "collected_at": "2026-11-12",
+          "provenance": "Selected verbatim excerpt retrieved with Firecrawl on 12 November 2026; not a full page. Public forum opinion; author handle is in the title. Customer/payment status unverified. Copyright remains with the author; no blanket redistribution permission established. Narrow attributed portfolio excerpt; reassess rights before publication.",
+          "synthetic": false,
+          "unit": "feedback_item",
+          "collection_group": "https://community.n8n.io/t/an-easy-step-by-step-guide-on-how-to-self-host-n8n/6505"
+        },
+        "status": "processed",
+        "source_id": "src_0e9d824a2d5a97196036",
+        "message": "Original text saved; ready for analysis",
+        "id": "import_8fa9e0a51e2a48d7",
+        "created_at": "2026-11-11T21:59:49.929524+00:00"
+      },
+      {
+        "input": {
+          "title": "forum-user-17 · Historical affordability objection",
+          "kind": "discussion",
+          "text": "[Not cited in this run. Page text omitted from the public copy; see the original URL.]",
+          "url": "https://community.n8n.io/t/an-easy-step-by-step-guide-on-how-to-self-host-n8n/6505/7",
+          "published_at": "2021-06-28",
+          "collected_at": "2026-11-12",
+          "provenance": "Selected verbatim excerpt retrieved with Firecrawl on 12 November 2026; not a full page. Public forum opinion; author handle is in the title. Customer/payment status unverified. Copyright remains with the author; no blanket redistribution permission established. Narrow attributed portfolio excerpt; reassess rights before publication.",
+          "synthetic": false,
+          "unit": "feedback_item",
+          "collection_group": "https://community.n8n.io/t/an-easy-step-by-step-guide-on-how-to-self-host-n8n/6505"
+        },
+        "status": "processed",
+        "source_id": "src_2cac25b2d1a138f70d24",
+        "message": "Original text saved; ready for analysis",
+        "id": "import_1ccadf7abf6541c1",
+        "created_at": "2026-11-11T21:59:49.933450+00:00"
+      },
+      {
+        "input": {
+          "title": "n8n founder (forum) · Maintenance qualification (founder reply)",
+          "kind": "discussion",
+          "text": "It is one thing to use a no-code/low-code tool, but self-hosting it is something else.\n[…]\nThey are after all complicated pieces of software that have to be configured and maintained.",
+          "url": "https://community.n8n.io/t/an-easy-step-by-step-guide-on-how-to-self-host-n8n/6505/8",
+          "published_at": "2021-06-28",
+          "collected_at": "2026-11-12",
+          "provenance": "Selected verbatim excerpt retrieved with Firecrawl on 12 November 2026; not a full page. Public forum opinion; author handle is in the title. Customer/payment status unverified. Copyright remains with the author; no blanket redistribution permission established. Narrow attributed portfolio excerpt; reassess rights before publication.",
+          "synthetic": false,
+          "unit": "feedback_item",
+          "collection_group": "https://community.n8n.io/t/an-easy-step-by-step-guide-on-how-to-self-host-n8n/6505"
+        },
+        "status": "processed",
+        "source_id": "src_65224495c7a3b74c3e3e",
+        "message": "Original text saved; ready for analysis",
+        "id": "import_6439ae72e22c41b7",
+        "created_at": "2026-11-11T21:59:49.936087+00:00"
+      },
+      {
+        "input": {
+          "title": "forum-user-18 · A manageable first workflow",
+          "kind": "discussion",
+          "text": "I’m new to n8n and want a simple assignment I can tackle today that really teaches the fundamentals.\n[…]\nCould anyone please suggest the one most foundational workflow idea that will help a student like me understand the concepts without getting overwhelmed?",
+          "url": "https://community.n8n.io/t/if-an-n8n-beginner-could-only-build-one-foundational-automation-what-should-it-be/227621/1",
+          "published_at": "2025-11-27",
+          "collected_at": "2026-11-12",
+          "provenance": "Selected verbatim excerpt retrieved with Firecrawl on 12 November 2026; not a full page. Public forum opinion; author handle is in the title. Customer/payment status unverified. Copyright remains with the author; no blanket redistribution permission established. Narrow attributed portfolio excerpt; reassess rights before publication.",
+          "synthetic": false,
+          "unit": "feedback_item",
+          "collection_group": "https://community.n8n.io/t/if-an-n8n-beginner-could-only-build-one-foundational-automation-what-should-it-be/227621"
+        },
+        "status": "processed",
+        "source_id": "src_8815c42e51e29c85b500",
+        "message": "Original text saved; ready for analysis",
+        "id": "import_49a376b6c4524a58",
+        "created_at": "2026-11-11T21:59:49.941773+00:00"
+      },
+      {
+        "input": {
+          "title": "forum-user-05 · Helpful existing courses",
+          "kind": "discussion",
+          "text": "These courses are short, clear, and focused directly on the core concepts of n8n, no fluff.\n[…]\nLevel 1 is foundational and gives you exactly what you need..",
+          "url": "https://community.n8n.io/t/if-an-n8n-beginner-could-only-build-one-foundational-automation-what-should-it-be/227621/2",
+          "published_at": "2025-11-27",
+          "collected_at": "2026-11-12",
+          "provenance": "Selected verbatim excerpt retrieved with Firecrawl on 12 November 2026; not a full page. Public forum opinion; author handle is in the title. Customer/payment status unverified. Copyright remains with the author; no blanket redistribution permission established. Narrow attributed portfolio excerpt; reassess rights before publication. Reply recommends Level 1/2 text courses and beginner/advanced videos; opinion about their clarity.",
+          "synthetic": false,
+          "unit": "feedback_item",
+          "collection_group": "https://community.n8n.io/t/if-an-n8n-beginner-could-only-build-one-foundational-automation-what-should-it-be/227621"
+        },
+        "status": "processed",
+        "source_id": "src_cfe36a9d4348c9d3ee27",
+        "message": "Original text saved; ready for analysis",
+        "id": "import_f05825003a364cd6",
+        "created_at": "2026-11-11T21:59:49.945615+00:00"
+      },
+      {
+        "input": {
+          "title": "forum-user-20 · Voice agent learning barrier",
+          "kind": "discussion",
+          "text": "[Not cited in this run. Page text omitted from the public copy; see the original URL.]",
+          "url": "https://community.n8n.io/t/complete-beginner-struggling-with-n8n-vapi-for-ai-voice-agent-any-guidance/80185/1",
+          "published_at": "2025-02-20",
+          "collected_at": "2026-11-12",
+          "provenance": "Selected verbatim excerpt retrieved with Firecrawl on 12 November 2026; not a full page. Public forum opinion; author handle is in the title. Customer/payment status unverified. Copyright remains with the author; no blanket redistribution permission established. Narrow attributed portfolio excerpt; reassess rights before publication. Original post asks about n8n + Vapi integration. Do not attribute every difficulty to n8n alone.",
+          "synthetic": false,
+          "unit": "feedback_item",
+          "collection_group": "https://community.n8n.io/t/complete-beginner-struggling-with-n8n-vapi-for-ai-voice-agent-any-guidance/80185"
+        },
+        "status": "processed",
+        "source_id": "src_d5f71c57e6a4cd72f43a",
+        "message": "Original text saved; ready for analysis",
+        "id": "import_b9cae75350ce48af",
+        "created_at": "2026-11-11T21:59:49.950330+00:00"
+      },
+      {
+        "input": {
+          "title": "forum-user-19 · Start with one requirement",
+          "kind": "discussion",
+          "text": "[Not cited in this run. Page text omitted from the public copy; see the original URL.]",
+          "url": "https://community.n8n.io/t/complete-beginner-struggling-with-n8n-vapi-for-ai-voice-agent-any-guidance/80185/3",
+          "published_at": "2025-02-21",
+          "collected_at": "2026-11-12",
+          "provenance": "Selected verbatim excerpt retrieved with Firecrawl on 12 November 2026; not a full page. Public forum opinion; author handle is in the title. Customer/payment status unverified. Copyright remains with the author; no blanket redistribution permission established. Narrow attributed portfolio excerpt; reassess rights before publication.",
+          "synthetic": false,
+          "unit": "feedback_item",
+          "collection_group": "https://community.n8n.io/t/complete-beginner-struggling-with-n8n-vapi-for-ai-voice-agent-any-guidance/80185"
+        },
+        "status": "processed",
+        "source_id": "src_7e33a599ea1cf9f3500b",
+        "message": "Original text saved; ready for analysis",
+        "id": "import_03f591e0d7dc4290",
+        "created_at": "2026-11-11T21:59:49.956851+00:00"
+      },
+      {
+        "input": {
+          "url": "https://support.n8n.io/article/learning-resources?utm_source=openai",
+          "title": "Discovered public page",
+          "kind": "product_docs",
+          "unit": "document",
+          "visibility": "public",
+          "provenance": "Discovered through OpenAI web-search tool metadata. Independently fetched page text; public access does not establish reuse rights. Publication date unknown unless supplied separately."
+        },
+        "status": "processed",
+        "source_id": "src_d04f8080c99cfb1ab057",
+        "message": "Original text saved; ready for analysis",
+        "id": "import_3cd2a23bcf5d44fd",
+        "created_at": "2026-11-11T21:59:58.703734+00:00"
+      },
+      {
+        "input": {
+          "url": "https://community.n8n.io/t/n8n-tutorial-for-beginners-2026-part-1-build-your-first-ai-workflow/261168?utm_source=openai",
+          "title": "Discovered public page",
+          "kind": "discussion",
+          "unit": "document",
+          "visibility": "public",
+          "provenance": "Discovered through OpenAI web-search tool metadata. Independently fetched page text; public access does not establish reuse rights. Publication date unknown unless supplied separately."
+        },
+        "status": "processed",
+        "source_id": "src_9242ef118f21aed87e8f",
+        "message": "Original text saved; ready for analysis",
+        "id": "import_207b5095c9b443b0",
+        "created_at": "2026-11-11T21:59:59.655120+00:00"
+      },
+      {
+        "input": {
+          "url": "https://nod.n8n.io/docs/get-started/first-conversation/?utm_source=openai",
+          "title": "Discovered public page",
+          "kind": "product_docs",
+          "unit": "document",
+          "visibility": "public",
+          "provenance": "Discovered through OpenAI web-search tool metadata. Independently fetched page text; public access does not establish reuse rights. Publication date unknown unless supplied separately."
+        },
+        "status": "processed",
+        "source_id": "src_e2ce8c974a6c50c705dc",
+        "message": "Original text saved; ready for analysis",
+        "id": "import_c7f6ea2181c441f8",
+        "created_at": "2026-11-11T22:00:00.723344+00:00"
+      },
+      {
+        "input": {
+          "url": "https://community.n8n.io/t/i-want-to-learn-n8n-where-can-i-start/278396?tl=en0&utm_source=openai",
+          "title": "Discovered public page",
+          "kind": "discussion",
+          "unit": "document",
+          "visibility": "public",
+          "provenance": "Discovered through OpenAI web-search tool metadata. Independently fetched page text; public access does not establish reuse rights. Publication date unknown unless supplied separately."
+        },
+        "status": "processed",
+        "source_id": "src_1e70fba5ae2985287920",
+        "message": "Original text saved; ready for analysis",
+        "id": "import_23f752855cae45a4",
+        "created_at": "2026-11-11T22:00:01.711901+00:00"
+      },
+      {
+        "input": {
+          "url": "https://learn.n8n.io/?utm_source=openai",
+          "title": "Discovered public page",
+          "kind": "product_docs",
+          "unit": "document",
+          "visibility": "public",
+          "provenance": "Discovered through OpenAI web-search tool metadata. Independently fetched page text; public access does not establish reuse rights. Publication date unknown unless supplied separately."
+        },
+        "status": "processed",
+        "source_id": "src_e18e4677737344c0ef6c",
+        "message": "Original text saved; ready for analysis",
+        "id": "import_85e3494e2aab4203",
+        "created_at": "2026-11-11T22:00:03.672016+00:00"
+      },
+      {
+        "input": {
+          "url": "https://community.n8n.io/t/beginner-course-3-9-what-are-nodes/48591?tl=en3&utm_source=openai",
+          "title": "Discovered public page",
+          "kind": "discussion",
+          "unit": "document",
+          "visibility": "public",
+          "provenance": "Discovered through OpenAI web-search tool metadata. Independently fetched page text; public access does not establish reuse rights. Publication date unknown unless supplied separately."
+        },
+        "status": "processed",
+        "source_id": "src_ba908f369251f96a7e80",
+        "message": "Original text saved; ready for analysis",
+        "id": "import_2bdbc8cebc754449",
+        "created_at": "2026-11-11T22:00:04.970829+00:00"
+      },
+      {
+        "input": {
+          "url": "https://playbooks.n8n.io/?utm_source=openai",
+          "title": "Discovered public page",
+          "kind": "product_docs",
+          "unit": "document",
+          "visibility": "public",
+          "provenance": "Discovered through OpenAI web-search tool metadata. Independently fetched page text; public access does not establish reuse rights. Publication date unknown unless supplied separately."
+        },
+        "status": "processed",
+        "source_id": "src_b33a1c057057a5a3a88f",
+        "message": "Original text saved; ready for analysis",
+        "id": "import_58ee19d8c80c4286",
+        "created_at": "2026-11-11T22:06:36.953534+00:00"
+      },
+      {
+        "input": {
+          "url": "https://www.hackceleration.com/labs/review/n8n?utm_source=openai",
+          "title": "Discovered public page",
+          "kind": "discussion",
+          "unit": "document",
+          "visibility": "public",
+          "provenance": "Discovered through OpenAI web-search tool metadata. Independently fetched page text; public access does not establish reuse rights. Publication date unknown unless supplied separately."
+        },
+        "status": "failed",
+        "source_id": null,
+        "message": "Extracted page exceeds 16,000 characters; paste a bounded excerpt. No text was silently truncated",
+        "id": "import_acb21b0b12ae4ba8",
+        "created_at": "2026-11-11T22:06:37.850808+00:00"
+      },
+      {
+        "input": {
+          "url": "https://learn.n8n.io/courses/course-v1%3An8n%2BQS101%2B2026H2/about?utm_source=openai",
+          "title": "Discovered public page",
+          "kind": "product_docs",
+          "unit": "document",
+          "visibility": "public",
+          "provenance": "Discovered through OpenAI web-search tool metadata. Independently fetched page text; public access does not establish reuse rights. Publication date unknown unless supplied separately."
+        },
+        "status": "processed",
+        "source_id": "src_2479832905157240ffcd",
+        "message": "Original text saved; ready for analysis",
+        "id": "import_7a1a49ace9cf4266",
+        "created_at": "2026-11-11T22:06:39.486749+00:00"
+      },
+      {
+        "input": {
+          "url": "https://www.rapidevelopers.com/review/n8n?utm_source=openai",
+          "title": "Discovered public page",
+          "kind": "discussion",
+          "unit": "document",
+          "visibility": "public",
+          "provenance": "Discovered through OpenAI web-search tool metadata. Independently fetched page text; public access does not establish reuse rights. Publication date unknown unless supplied separately."
+        },
+        "status": "failed",
+        "source_id": null,
+        "message": "Extracted page exceeds 16,000 characters; paste a bounded excerpt. No text was silently truncated",
+        "id": "import_e1ddfb0560fc4658",
+        "created_at": "2026-11-11T22:06:41.378983+00:00"
+      },
+      {
+        "input": {
+          "url": "https://n8n.io/education/?utm_source=openai",
+          "title": "Discovered public page",
+          "kind": "product_docs",
+          "unit": "document",
+          "visibility": "public",
+          "provenance": "Discovered through OpenAI web-search tool metadata. Independently fetched page text; public access does not establish reuse rights. Publication date unknown unless supplied separately."
+        },
+        "status": "processed",
+        "source_id": "src_af37f38931d767753e52",
+        "message": "Original text saved; ready for analysis",
+        "id": "import_8b119ad544124db1",
+        "created_at": "2026-11-11T22:06:41.529884+00:00"
+      },
+      {
+        "input": {
+          "url": "https://n8nlab.io/n8n-for-onboarding-automation?utm_source=openai",
+          "title": "Discovered public page",
+          "kind": "discussion",
+          "unit": "document",
+          "visibility": "public",
+          "provenance": "Discovered through OpenAI web-search tool metadata. Independently fetched page text; public access does not establish reuse rights. Publication date unknown unless supplied separately."
+        },
+        "status": "processed",
+        "source_id": "src_ff1fb16b7c471844e482",
+        "message": "Original text saved; ready for analysis",
+        "id": "import_7dea03ced254415f",
+        "created_at": "2026-11-11T22:06:43.273445+00:00"
+      }
+    ]
+  },
+  "error": null,
+  "public_research": true,
+  "parent_run_id": "run_499c439155754ecc",
+  "finding_id": "f1",
+  "agent_version": "decision-research-v1.1",
+  "limits": {
+    "model_requests": 6,
+    "search_tool_calls": 3,
+    "page_reads": 6,
+    "automatic_retries": 0
+  },
+  "events": [
+    {
+      "at": "2026-11-11T22:06:19.743663+00:00",
+      "stage": "Planning the investigation",
+      "detail": "Planning from the labelled public brief only; internal source text and context are excluded."
+    },
+    {
+      "at": "2026-11-11T22:06:23.664113+00:00",
+      "stage": "Researching public sources",
+      "detail": "Seeking customer experiences, existing product resources, and contrary evidence. At most 3 search tool calls."
+    },
+    {
+      "at": "2026-11-11T22:06:23.667125+00:00",
+      "stage": "Searching customer experience",
+      "detail": "recent beginner reviews and forum posts about first steps and onboarding experience with n8n for technically inexperienced users"
+    },
+    {
+      "at": "2026-11-11T22:06:28.024934+00:00",
+      "stage": "Searching existing resources",
+      "detail": "n8n official onboarding tutorials and beginner guides 2026"
+    },
+    {
+      "at": "2026-11-11T22:06:31.441756+00:00",
+      "stage": "Searching counterevidence",
+      "detail": "positive beginner experiences and alternative causes for onboarding challenges with n8n"
+    },
+    {
+      "at": "2026-11-11T22:06:35.155864+00:00",
+      "stage": "Reading and checking sources",
+      "detail": "Reading https://playbooks.n8n.io/?utm_source=openai; failed or duplicate reads remain in the audit."
+    },
+    {
+      "at": "2026-11-11T22:06:36.956428+00:00",
+      "stage": "Reading and checking sources",
+      "detail": "Reading https://www.hackceleration.com/labs/review/n8n?utm_source=openai; failed or duplicate reads remain in the audit."
+    },
+    {
+      "at": "2026-11-11T22:06:37.853483+00:00",
+      "stage": "Reading and checking sources",
+      "detail": "Reading https://learn.n8n.io/courses/course-v1%3An8n%2BQS101%2B2026H2/about?utm_source=openai; failed or duplicate reads remain in the audit."
+    },
+    {
+      "at": "2026-11-11T22:06:39.487434+00:00",
+      "stage": "Reading and checking sources",
+      "detail": "Reading https://www.rapidevelopers.com/review/n8n?utm_source=openai; failed or duplicate reads remain in the audit."
+    },
+    {
+      "at": "2026-11-11T22:06:41.381272+00:00",
+      "stage": "Reading and checking sources",
+      "detail": "Reading https://n8n.io/education/?utm_source=openai; failed or duplicate reads remain in the audit."
+    },
+    {
+      "at": "2026-11-11T22:06:41.530656+00:00",
+      "stage": "Reading and checking sources",
+      "detail": "Reading https://n8nlab.io/n8n-for-onboarding-automation?utm_source=openai; failed or duplicate reads remain in the audit."
+    },
+    {
+      "at": "2026-11-11T22:06:43.276037+00:00",
+      "stage": "Research collection saved",
+      "detail": "4 newly processed pages; publication dates remain unknown when not verified."
+    },
+    {
+      "at": "2026-11-11T22:06:43.277971+00:00",
+      "stage": "Analysing the customer decision",
+      "detail": "Applying audience, motivation and positioning skills; selecting exact stored passages."
+    },
+    {
+      "at": "2026-11-11T22:06:55.306809+00:00",
+      "stage": "Challenging the draft",
+      "detail": "Checking scope, dates, existing resources, alternative explanations and unsupported promises. Review is model criticism, not human approval."
+    },
+    {
+      "at": "2026-11-11T22:07:15.929208+00:00",
+      "stage": "Decision brief saved",
+      "detail": "Draft, review decisions, source attempts, model usage and final evidence snapshot retained. Stopped at configured research budget."
+    }
+  ],
+  "calls": [
+    {
+      "stage": "planning",
+      "model": "gpt-4.1-mini",
+      "response_id": "resp_047f7804d2203131016af4e6dc4ac087d284b710fdb6c1db2d",
+      "usage": {
+        "input_tokens": 536,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 242,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 778
+      },
+      "search_calls": 0
+    },
+    {
+      "stage": "discovery",
+      "model": "gpt-4.1-mini",
+      "response_id": "resp_0822391ea793103f016af4e6e0459487d28acd27850a3d582f",
+      "usage": {
+        "input_tokens": 8754,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 556,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 9310
+      },
+      "search_calls": 1,
+      "search_actions": [
+        {
+          "type": "search",
+          "queries": [
+            "recent beginner reviews and forum posts about first steps and onboarding experience with n8n for technically inexperienced users"
+          ],
+          "query": "recent beginner reviews and forum posts about first steps and onboarding experience with n8n for technically inexperienced users",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.hackceleration.com/labs/review/n8n?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.rapidevelopers.com/review/n8n?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://n8nlab.io/n8n-for-onboarding-automation?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://nod.n8n.io/docs/get-started/first-conversation/?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://community.n8n.io/t/building-an-ai-powered-client-onboarding-workflow-with-n8n-openai/301316?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://community.n8n.io/t/i-want-to-learn-n8n-where-can-i-start/278396?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://n8n.expert/saas/saas-user-onboarding-n8n/?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.linkedin.com/ (post URL removed: it identifies an individual author)"
+            },
+            {
+              "type": "url",
+              "url": "https://www.linkedin.com/ (post URL removed: it identifies an individual author)"
+            },
+            {
+              "type": "url",
+              "url": "https://www.linkedin.com/ (post URL removed: it identifies an individual author)"
+            },
+            {
+              "type": "url",
+              "url": "https://www.linkedin.com/ (post URL removed: it identifies an individual author)"
+            },
+            {
+              "type": "url",
+              "url": "https://www.n8nresources.dev/blog/2026-03-15-how-to-automate-new-hire-onboarding-a-step-by-step-n8n-workflow?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://n8nmarkets.com/en/customer-onboarding-n8n-workflows?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.digital-eliteboard.com/threads/n8n-automation.540241/?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://gummysearch.com/r/n8nforbeginners/?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://communities.stackinsight.net/community/aitr-flux/switched-back-from-flux-to-n8n-heres-why/?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://forocoches.com/foro/showthread.php?t=10178796&utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://forocoches.com/foro/index.php/showthread.php?t=10602601&utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://aiunpacker.com/blog/is-n8n-good-for-non-developers-beginners-perspective?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://learn.ynteractive.com/content/n8n-ai-agent-hr-onboarding-tracker?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.fp-informatica.es/foro/d/7664-n8n-automatizacion-de-workflows-sin-codigo?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://isaidumber.today/products/n8n?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://phcorner.org/threads/2466508/?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://pickoracuriouscrew.forum/tool-n8n.html?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.techradar.com/pro/n8n-vs-openclaw-what-are-the-differences-and-where-should-you-use-either-of-them?utm_source=openai"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "discovery",
+      "model": "gpt-4.1-mini",
+      "response_id": "resp_0f54bcc58ee8d1ad016af4e6e4538c87d2be057574b7c16e44",
+      "usage": {
+        "input_tokens": 8738,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 440,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 9178
+      },
+      "search_calls": 1,
+      "search_actions": [
+        {
+          "type": "search",
+          "queries": [
+            "n8n official onboarding tutorials and beginner guides 2026"
+          ],
+          "query": "n8n official onboarding tutorials and beginner guides 2026",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://nod.n8n.io/docs/get-started/first-conversation/?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://learn.n8n.io/?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://community.n8n.io/t/i-want-to-learn-n8n-where-can-i-start/278396?tl=en0&utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://community.n8n.io/t/n8n-tutorial-for-beginners-2026-part-1-build-your-first-ai-workflow/261168?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://playbooks.n8n.io/?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://support.n8n.io/article/learning-resources?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://learn.n8n.io/courses/course-v1%3An8n%2BQS101%2B2026H2/about?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://n8n.io/education/?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://docs.n8n.io/?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://community.n8n.io/t/i-want-to-learn-n8n-where-can-i-start/278396?tl=pt_BR1&utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://learn.n8n.io/courses/course-v1%3An8n%2BN8N101%2B2026H2/about?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://community.n8n.io/t/getting-started-with-n8n/268810?utm_source=openai"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "discovery",
+      "model": "gpt-4.1-mini",
+      "response_id": "resp_049e7c7fae7c4be3016af4e6e7ad9087d2977048c2a12f7d6d",
+      "usage": {
+        "input_tokens": 8740,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 538,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 9278
+      },
+      "search_calls": 1,
+      "search_actions": [
+        {
+          "type": "search",
+          "queries": [
+            "positive beginner experiences and alternative causes for onboarding challenges with n8n"
+          ],
+          "query": "positive beginner experiences and alternative causes for onboarding challenges with n8n",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.trustpilot.com/review/n8n.io?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://isaidumber.today/products/n8n?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://seomafiaclub.com/blog/tools-and-reviews/n8n/?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.hackceleration.com/labs/review/n8n?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.rapidevelopers.com/review/n8n?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://n8nfuel.com/n8n-review/?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://n8nfuel.com/n8n-onboarding-espanol/?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://novatool.org/n8n-review-2026-i-used-it-for-8-months-to-build-ai-agents-honest-verdict-3/?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://gekro.com/stack/n8n/?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://community.n8n.io/t/cleint-onboarding/300763?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://community.n8n.io/t/im-a-beginner-and-this-is-my-first-automation-on-n8n/58100?tl=en&utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://cybernews.com/ai-tools/n8n-review/?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://samifysolutions.com/blog/why-n8n-workflows-fail-in-production?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://sysgenpro.com/n8n-driven-ai-automation-in-distribution-onboarding-implementation-case?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://sysgenpro.com/ai/professional-services-firms-using-n8n-and-ai-agents-to-streamline-onboarding?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://aiunpacker.com/blog/is-n8n-good-for-non-developers-beginners-perspective?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://kamranafzal.com/what-reddit-users-say-about-n8n-pros-cons-and-real-reviews/?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://onboardmap.com/insights/onboarding/automate-client-onboarding-with-n8n/?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.karsch-consult.de/n8n-automation-prozessautomatisierung-unternehmen-2026/?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://bestautomationtoolsforbusiness.com/blog/n8n-pros-and-cons-guide-2026?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://hiringnet.com/why-no-code-isnt-always-no-stress-the-real-challenges-of-building-ai-workflows-in-n8n?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://mertosolutions.com/case-studies/n8n-limitations-custom-automation-saas/?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://emergentsolution.com/blog/automating-client-onboarding-n8n?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.altexsoft.com/blog/n8n-pros-and-cons/?utm_source=openai"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "model": "gpt-4.1-mini",
+      "usage": {
+        "input_tokens": 31695,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 1514,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 33209
+      },
+      "response_id": "resp_09e05e71061da6ca016af4e6f3ec7c87d2a108788037fe275b",
+      "citation_method": "enum-constrained passage selection",
+      "stage": "analysis"
+    },
+    {
+      "stage": "review",
+      "model": "gpt-4.1",
+      "response_id": "resp_0663736bb7bf0274016af4e6ffbd6887d2a3c50e8254603e3a",
+      "usage": {
+        "input_tokens": 35905,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 3120,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 39025
+      },
+      "search_calls": 0
+    }
+  ],
+  "research": {
+    "candidates": [
+      {
+        "url": "https://www.hackceleration.com/labs/review/n8n?utm_source=openai",
+        "title": "Discovered public page"
+      },
+      {
+        "url": "https://www.rapidevelopers.com/review/n8n?utm_source=openai",
+        "title": "Discovered public page"
+      },
+      {
+        "url": "https://n8nlab.io/n8n-for-onboarding-automation?utm_source=openai",
+        "title": "Discovered public page"
+      },
+      {
+        "url": "https://nod.n8n.io/docs/get-started/first-conversation/?utm_source=openai",
+        "title": "Discovered public page"
+      },
+      {
+        "url": "https://community.n8n.io/t/building-an-ai-powered-client-onboarding-workflow-with-n8n-openai/301316?utm_source=openai",
+        "title": "Discovered public page"
+      },
+      {
+        "url": "https://community.n8n.io/t/i-want-to-learn-n8n-where-can-i-start/278396?utm_source=openai",
+        "title": "Discovered public page"
+      },
+      {
+        "url": "https://n8n.expert/saas/saas-user-onboarding-n8n/?utm_source=openai",
+        "title": "Discovered public page"
+      },
+      {
+        "url": "https://www.linkedin.com/ (post URL removed: it identifies an individual author)",
+        "title": "Discovered public page"
+      },
+      {
+        "url": "https://www.linkedin.com/ (post URL removed: it identifies an individual author)",
+        "title": "Discovered public page"
+      },
+      {
+        "url": "https://www.linkedin.com/ (post URL removed: it identifies an individual author)",
+        "title": "Discovered public page"
+      },
+      {
+        "url": "https://www.linkedin.com/ (post URL removed: it identifies an individual author)",
+        "title": "Discovered public page"
+      },
+      {
+        "url": "https://www.n8nresources.dev/blog/2026-03-15-how-to-automate-new-hire-onboarding-a-step-by-step-n8n-workflow?utm_source=openai",
+        "title": "Discovered public page"
+      },
+      {
+        "url": "https://n8nmarkets.com/en/customer-onboarding-n8n-workflows?utm_source=openai",
+        "title": "Discovered public page"
+      },
+      {
+        "url": "https://www.digital-eliteboard.com/threads/n8n-automation.540241/?utm_source=openai",
+        "title": "Discovered public page"
+      },
+      {
+        "url": "https://gummysearch.com/r/n8nforbeginners/?utm_source=openai",
+        "title": "Discovered public page"
+      },
+      {
+        "url": "https://communities.stackinsight.net/community/aitr-flux/switched-back-from-flux-to-n8n-heres-why/?utm_source=openai",
+        "title": "Discovered public page"
+      },
+      {
+        "url": "https://forocoches.com/foro/showthread.php?t=10178796&utm_source=openai",
+        "title": "Discovered public page"
+      },
+      {
+        "url": "https://forocoches.com/foro/index.php/showthread.php?t=10602601&utm_source=openai",
+        "title": "Discovered public page"
+      },
+      {
+        "url": "https://aiunpacker.com/blog/is-n8n-good-for-non-developers-beginners-perspective?utm_source=openai",
+        "title": "Discovered public page"
+      },
+      {
+        "url": "https://learn.ynteractive.com/content/n8n-ai-agent-hr-onboarding-tracker?utm_source=openai",
+        "title": "Discovered public page"
+      },
+      {
+        "url": "https://www.fp-informatica.es/foro/d/7664-n8n-automatizacion-de-workflows-sin-codigo?utm_source=openai",
+        "title": "Discovered public page"
+      },
+      {
+        "url": "https://isaidumber.today/products/n8n?utm_source=openai",
+        "title": "Discovered public page"
+      },
+      {
+        "url": "https://phcorner.org/threads/2466508/?utm_source=openai",
+        "title": "Discovered public page"
+      },
+      {
+        "url": "https://pickoracuriouscrew.forum/tool-n8n.html?utm_source=openai",
+        "title": "Discovered public page"
+      },
+      {
+        "url": "https://learn.n8n.io/?utm_source=openai",
+        "title": "Discovered public page"
+      },
+      {
+        "url": "https://community.n8n.io/t/n8n-tutorial-for-beginners-2026-part-1-build-your-first-ai-workflow/261168?utm_source=openai",
+        "title": "Discovered public page"
+      },
+      {
+        "url": "https://playbooks.n8n.io/?utm_source=openai",
+        "title": "Discovered public page"
+      },
+      {
+        "url": "https://support.n8n.io/article/learning-resources?utm_source=openai",
+        "title": "Discovered public page"
+      },
+      {
+        "url": "https://learn.n8n.io/courses/course-v1%3An8n%2BQS101%2B2026H2/about?utm_source=openai",
+        "title": "Discovered public page"
+      },
+      {
+        "url": "https://n8n.io/education/?utm_source=openai",
+        "title": "Discovered public page"
+      },
+      {
+        "url": "https://docs.n8n.io/?utm_source=openai",
+        "title": "Discovered public page"
+      },
+      {
+        "url": "https://learn.n8n.io/courses/course-v1%3An8n%2BN8N101%2B2026H2/about?utm_source=openai",
+        "title": "Discovered public page"
+      },
+      {
+        "url": "https://community.n8n.io/t/getting-started-with-n8n/268810?utm_source=openai",
+        "title": "Discovered public page"
+      },
+      {
+        "url": "https://www.trustpilot.com/review/n8n.io?utm_source=openai",
+        "title": "Discovered public page"
+      },
+      {
+        "url": "https://seomafiaclub.com/blog/tools-and-reviews/n8n/?utm_source=openai",
+        "title": "Discovered public page"
+      },
+      {
+        "url": "https://n8nfuel.com/n8n-review/?utm_source=openai",
+        "title": "Discovered public page"
+      },
+      {
+        "url": "https://n8nfuel.com/n8n-onboarding-espanol/?utm_source=openai",
+        "title": "Discovered public page"
+      },
+      {
+        "url": "https://novatool.org/n8n-review-2026-i-used-it-for-8-months-to-build-ai-agents-honest-verdict-3/?utm_source=openai",
+        "title": "Discovered public page"
+      },
+      {
+        "url": "https://gekro.com/stack/n8n/?utm_source=openai",
+        "title": "Discovered public page"
+      },
+      {
+        "url": "https://community.n8n.io/t/cleint-onboarding/300763?utm_source=openai",
+        "title": "Discovered public page"
+      },
+      {
+        "url": "https://community.n8n.io/t/im-a-beginner-and-this-is-my-first-automation-on-n8n/58100?tl=en&utm_source=openai",
+        "title": "Discovered public page"
+      },
+      {
+        "url": "https://cybernews.com/ai-tools/n8n-review/?utm_source=openai",
+        "title": "Discovered public page"
+      },
+      {
+        "url": "https://samifysolutions.com/blog/why-n8n-workflows-fail-in-production?utm_source=openai",
+        "title": "Discovered public page"
+      },
+      {
+        "url": "https://sysgenpro.com/n8n-driven-ai-automation-in-distribution-onboarding-implementation-case?utm_source=openai",
+        "title": "Discovered public page"
+      },
+      {
+        "url": "https://sysgenpro.com/ai/professional-services-firms-using-n8n-and-ai-agents-to-streamline-onboarding?utm_source=openai",
+        "title": "Discovered public page"
+      },
+      {
+        "url": "https://kamranafzal.com/what-reddit-users-say-about-n8n-pros-cons-and-real-reviews/?utm_source=openai",
+        "title": "Discovered public page"
+      },
+      {
+        "url": "https://onboardmap.com/insights/onboarding/automate-client-onboarding-with-n8n/?utm_source=openai",
+        "title": "Discovered public page"
+      },
+      {
+        "url": "https://www.karsch-consult.de/n8n-automation-prozessautomatisierung-unternehmen-2026/?utm_source=openai",
+        "title": "Discovered public page"
+      },
+      {
+        "url": "https://bestautomationtoolsforbusiness.com/blog/n8n-pros-and-cons-guide-2026?utm_source=openai",
+        "title": "Discovered public page"
+      },
+      {
+        "url": "https://hiringnet.com/why-no-code-isnt-always-no-stress-the-real-challenges-of-building-ai-workflows-in-n8n?utm_source=openai",
+        "title": "Discovered public page"
+      },
+      {
+        "url": "https://mertosolutions.com/case-studies/n8n-limitations-custom-automation-saas/?utm_source=openai",
+        "title": "Discovered public page"
+      },
+      {
+        "url": "https://emergentsolution.com/blog/automating-client-onboarding-n8n?utm_source=openai",
+        "title": "Discovered public page"
+      },
+      {
+        "url": "https://www.altexsoft.com/blog/n8n-pros-and-cons/?utm_source=openai",
+        "title": "Discovered public page"
+      }
+    ],
+    "attempts": [
+      {
+        "url": "https://nod.n8n.io/docs/get-started/first-conversation/?utm_source=openai",
+        "title": "Discovered public page",
+        "status": "already_saved",
+        "message": "Existing source retained; no duplicate page read."
+      },
+      {
+        "url": "https://community.n8n.io/t/i-want-to-learn-n8n-where-can-i-start/278396?utm_source=openai",
+        "title": "Discovered public page",
+        "status": "already_saved",
+        "message": "Existing source retained; no duplicate page read."
+      },
+      {
+        "url": "https://learn.n8n.io/?utm_source=openai",
+        "title": "Discovered public page",
+        "status": "already_saved",
+        "message": "Existing source retained; no duplicate page read."
+      },
+      {
+        "url": "https://community.n8n.io/t/n8n-tutorial-for-beginners-2026-part-1-build-your-first-ai-workflow/261168?utm_source=openai",
+        "title": "Discovered public page",
+        "status": "already_saved",
+        "message": "Existing source retained; no duplicate page read."
+      },
+      {
+        "url": "https://support.n8n.io/article/learning-resources?utm_source=openai",
+        "title": "Discovered public page",
+        "status": "already_saved",
+        "message": "Existing source retained; no duplicate page read."
+      },
+      {
+        "url": "https://playbooks.n8n.io/?utm_source=openai",
+        "title": "Discovered public page",
+        "status": "processed",
+        "message": "Original text saved; ready for analysis",
+        "source_id": "src_b33a1c057057a5a3a88f"
+      },
+      {
+        "url": "https://www.hackceleration.com/labs/review/n8n?utm_source=openai",
+        "title": "Discovered public page",
+        "status": "failed",
+        "message": "Extracted page exceeds 16,000 characters; paste a bounded excerpt. No text was silently truncated",
+        "source_id": null
+      },
+      {
+        "url": "https://learn.n8n.io/courses/course-v1%3An8n%2BQS101%2B2026H2/about?utm_source=openai",
+        "title": "Discovered public page",
+        "status": "processed",
+        "message": "Original text saved; ready for analysis",
+        "source_id": "src_2479832905157240ffcd"
+      },
+      {
+        "url": "https://www.rapidevelopers.com/review/n8n?utm_source=openai",
+        "title": "Discovered public page",
+        "status": "failed",
+        "message": "Extracted page exceeds 16,000 characters; paste a bounded excerpt. No text was silently truncated",
+        "source_id": null
+      },
+      {
+        "url": "https://n8n.io/education/?utm_source=openai",
+        "title": "Discovered public page",
+        "status": "processed",
+        "message": "Original text saved; ready for analysis",
+        "source_id": "src_af37f38931d767753e52"
+      },
+      {
+        "url": "https://n8nlab.io/n8n-for-onboarding-automation?utm_source=openai",
+        "title": "Discovered public page",
+        "status": "processed",
+        "message": "Original text saved; ready for analysis",
+        "source_id": "src_ff1fb16b7c471844e482"
+      }
+    ]
+  },
+  "plan": {
+    "decision": "Determine whether beginners face onboarding challenges due to unclear first-step messaging in n8n or if other factors are more significant for the exploratory segment of technically inexperienced workflow automation learners.",
+    "audience": "Exploratory segment: people learning workflow automation, including technically inexperienced builders.",
+    "tasks": [
+      {
+        "question": "What recent beginner users report about their initial experience with n8n and any confusion or difficulties with first steps?",
+        "query": "recent beginner reviews and forum posts about first steps and onboarding experience with n8n for technically inexperienced users",
+        "purpose": "customer_experience"
+      },
+      {
+        "question": "What official onboarding guides, tutorials, or beginner resources does n8n currently provide for new users, especially those with limited technical skills?",
+        "query": "n8n official onboarding tutorials and beginner guides 2026",
+        "purpose": "existing_resources"
+      },
+      {
+        "question": "Are there documented positive beginner experiences or alternative explanations, such as user setup issues or plan limitations, that contradict claims about unclear onboarding messaging?",
+        "query": "positive beginner experiences and alternative causes for onboarding challenges with n8n",
+        "purpose": "counterevidence"
+      }
+    ],
+    "stopping_rule": "Stop after gathering information from up to three different sources or after reading six relevant pages, whichever comes first."
+  },
+  "draft_output": {
+    "findings": [
+      {
+        "id": "f1",
+        "category": "problem",
+        "title": "Steep learning curve for beginners in self-hosting n8n due to lack of easy step-by-step guides (2021)",
+        "interpretation": "One contributor without much coding experience reported a steep learning curve mainly because of the absence of clear step-by-step guides for self-hosting n8n on cloud or local machines. This was a barrier to adoption for cheaper self-hosting options.",
+        "evidence": [
+          {
+            "source_id": "src_0e9d824a2d5a97196036",
+            "quote": "However, as a person who doesn’t have that much coding experience, I was quite upset by the fact that n8n has a steep learning curve — mainly due to the fact that there are no easy step-by-step guides on how to self-host n8n on the cloud or even local machine (though, I need a cloud-based solution because my laptop doesn’t always have the internet connection!) cheap and easy."
+          }
+        ],
+        "counterevidence": [
+          {
+            "source_id": "src_f6a63725b97a6848ac99",
+            "quote": "You can self-host n8n on your own infrastructure, on-premises, or in a private cloud, using Docker Compose, one-line setup, or other deployment methods."
+          },
+          {
+            "source_id": "src_65224495c7a3b74c3e3e",
+            "quote": "It is one thing to use a no-code/low-code tool, but self-hosting it is something else."
+          },
+          {
+            "source_id": "src_65224495c7a3b74c3e3e",
+            "quote": "They are after all complicated pieces of software that have to be configured and maintained."
+          }
+        ],
+        "qualification": "This feedback is from 2021. Current documentation indicates multiple deployment options exist including Docker Compose and one-line setup, but founder acknowledges maintenance and configuration remain complex."
+      },
+      {
+        "id": "f2",
+        "category": "desired_outcome",
+        "title": "Beginners seek simple, foundational workflows and clear learning paths to understand n8n fundamentals",
+        "interpretation": "New users desire manageable starting projects and focused learning resources that teach core concepts without overwhelming detail.",
+        "evidence": [
+          {
+            "source_id": "src_8815c42e51e29c85b500",
+            "quote": "I’m new to n8n and want a simple assignment I can tackle today that really teaches the fundamentals."
+          },
+          {
+            "source_id": "src_8815c42e51e29c85b500",
+            "quote": "Could anyone please suggest the one most foundational workflow idea that will help a student like me understand the concepts without getting overwhelmed?"
+          },
+          {
+            "source_id": "src_cfe36a9d4348c9d3ee27",
+            "quote": "These courses are short, clear, and focused directly on the core concepts of n8n, no fluff."
+          },
+          {
+            "source_id": "src_cfe36a9d4348c9d3ee27",
+            "quote": "Level 1 is foundational and gives you exactly what you need.."
+          },
+          {
+            "source_id": "src_1e70fba5ae2985287920",
+            "quote": "Here’s the fastest path to actually knowing what you’re doing:\nStart here (official, free):\nn8n’s own docs have a “quickstart” section that walks you through your first workflow in about 15 minutes."
+          },
+          {
+            "source_id": "src_1e70fba5ae2985287920",
+            "quote": "Start there to understand the basic trigger-node-output mental model."
+          },
+          {
+            "source_id": "src_1e70fba5ae2985287920",
+            "quote": "Good beginner projects: auto-save email attachments to Google Drive, get a Slack/Discord message when something happens (new form submission, new row in a sheet, etc.)\nThe things that trip everyone up early:\nUnderstanding data flow – n8n passes JSON between nodes."
+          },
+          {
+            "source_id": "src_1e70fba5ae2985287920",
+            "quote": "Spend 20 minutes just clicking through the “Input” and “Output” panels on nodes until that clicks."
+          }
+        ],
+        "counterevidence": [
+          {
+            "source_id": "src_ba908f369251f96a7e80",
+            "quote": "Just wanted to give a headsup that episode 3 is a bit rough with “repeating takes”/ errors from the presenter."
+          },
+          {
+            "source_id": "src_ba908f369251f96a7e80",
+            "quote": "I did find it very jarring and a very bad editing job that took me a few minutes to get back into this video."
+          }
+        ],
+        "qualification": "Although structured courses and tutorials exist and are generally positively received, some users note presentation and editing issues that may hinder learning."
+      },
+      {
+        "id": "f3",
+        "category": "problem",
+        "title": "Self-hosting n8n involves complexity and ongoing maintenance that can overwhelm less technical users",
+        "interpretation": "The founder and community acknowledge that while self-hosting is possible, it requires configuring and maintaining complex software, representing a significant barrier especially to technically inexperienced users.",
+        "evidence": [
+          {
+            "source_id": "src_65224495c7a3b74c3e3e",
+            "quote": "It is one thing to use a no-code/low-code tool, but self-hosting it is something else."
+          },
+          {
+            "source_id": "src_65224495c7a3b74c3e3e",
+            "quote": "They are after all complicated pieces of software that have to be configured and maintained."
+          }
+        ],
+        "counterevidence": [],
+        "qualification": "This is an expert statement acknowledging inherent complexity, not contradicted by any evidence here."
+      }
+    ],
+    "opportunities": [
+      {
+        "id": "o1",
+        "finding_ids": [
+          "f2"
+        ],
+        "title": "Test messaging highlighting beginner-friendly learning paths and manageable starter workflows",
+        "concern": "Beginners seek clear, approachable starting points to learn n8n fundamentals and build confidence with simple automations.",
+        "website_evidence": [
+          {
+            "source_id": "src_74c32ce3207749769956",
+            "quote": "n8n is the platform for agents and workflows you can follow."
+          },
+          {
+            "source_id": "src_74c32ce3207749769956",
+            "quote": "Open any step, see what it does, and explain to anyone who runs it."
+          },
+          {
+            "source_id": "src_1e70fba5ae2985287920",
+            "quote": "Here’s the fastest path to actually knowing what you’re doing:\nStart here (official, free):\nn8n’s own docs have a “quickstart” section that walks you through your first workflow in about 15 minutes."
+          },
+          {
+            "source_id": "src_2479832905157240ffcd",
+            "quote": "n8n Quickstart | n8n\nSkip to main content\nWelcome to n8n Quickstart\nThis course walks you through building real workflows in n8n."
+          },
+          {
+            "source_id": "src_2479832905157240ffcd",
+            "quote": "Course structure\nSection\nWhat you build\nWhat you learn\nGetting started\nYour first workflows\nTriggers, scheduling, HTTP requests, expressions, API credentials\nWorking with data\nA data pipeline with error handling\nData structure, splitting, merging, filtering, summarizing, error workflows, file operations\nBuilding an AI agent\nA customer service chatbot\nAI Agent node, chat models, memory, tool connections, system prompts\nWho is this course for\nAnyone getting started with n8n."
+          },
+          {
+            "source_id": "src_d04f8080c99cfb1ab057",
+            "quote": "Learning resources\nUpdated\n29 Sep 2026\nby\nLaura\nNew to n8n, or want to go deeper?"
+          },
+          {
+            "source_id": "src_d04f8080c99cfb1ab057",
+            "quote": "Here's where to start ⬇️\nDocs\n: the best starting point for setup, node documentation, and concepts."
+          },
+          {
+            "source_id": "src_d04f8080c99cfb1ab057",
+            "quote": "Academy\n: interactive, hands-on courses with quizzes and certificates, from your first workflow to advanced topics."
+          }
+        ],
+        "rationale": "While n8n's homepage and docs provide some beginner resources, explicit and prominent messaging that guides complete beginners to a clear and simple first task or workflow may reduce overwhelm and improve engagement. Messaging that emphasizes 'start with one real problem' and 'explore foundational courses' could help novices understand next steps.",
+        "experiment_type": "messaging",
+        "proposed_copy": "New to n8n? Start with easy, guided first workflows designed to teach you the basics step-by-step. Explore interactive courses and build your confidence today!",
+        "evaluation": "Measure if visitors identifying as beginners spend more time on learning pages, start workflows, or engage with beginner tutorials post-experiment, compared to baseline.",
+        "qualification": "This is based on community desires for clear learning paths and the presence but possible underemphasis of beginner resources in current messaging. Actual visitor behavior and baseline awareness should be measured."
+      },
+      {
+        "id": "o2",
+        "finding_ids": [
+          "f1",
+          "f3"
+        ],
+        "title": "Clarify self-hosting complexity and offer easy alternatives or managed options",
+        "concern": "Self-hosting complexity and maintenance deter users with limited technical skills; awareness and clear options can improve onboarding.",
+        "website_evidence": [
+          {
+            "source_id": "src_f6a63725b97a6848ac99",
+            "quote": "You can self-host n8n on your own infrastructure, on-premises, or in a private cloud, using Docker Compose, one-line setup, or other deployment methods."
+          }
+        ],
+        "rationale": "Current documentation describes multiple self-hosting deployment methods but acknowledges it remains complex and requires maintenance. Messaging that clearly explains these challenges and directs users toward simpler hosted options or guides them through manageable setups may reduce frustration and drop-off.",
+        "experiment_type": "messaging",
+        "proposed_copy": "Self-hosting n8n offers full control but requires technical setup and maintenance. Prefer a hassle-free start? Try our cloud-hosted service or follow our easy step-by-step guides for manageable deployments.",
+        "evaluation": "Track if clarified messaging leads to more users choosing hosted plans or successfully adopting self-hosting without requests for basic setup help.",
+        "qualification": "The experiment tests if clearer upfront communication of complexity and options changes user choices and satisfaction; actual technical learning barriers remain."
+      }
+    ],
+    "claim_checks": [
+      {
+        "claim": "n8n is difficult for beginners to self-host, especially those without coding experience, due to lack of easy step-by-step hosting guides (2021)",
+        "customer_evidence": [
+          {
+            "source_id": "src_0e9d824a2d5a97196036",
+            "quote": "However, as a person who doesn’t have that much coding experience, I was quite upset by the fact that n8n has a steep learning curve — mainly due to the fact that there are no easy step-by-step guides on how to self-host n8n on the cloud or even local machine (though, I need a cloud-based solution because my laptop doesn’t always have the internet connection!) cheap and easy."
+          }
+        ],
+        "product_evidence": [
+          {
+            "source_id": "src_f6a63725b97a6848ac99",
+            "quote": "You can self-host n8n on your own infrastructure, on-premises, or in a private cloud, using Docker Compose, one-line setup, or other deployment methods."
+          },
+          {
+            "source_id": "src_65224495c7a3b74c3e3e",
+            "quote": "It is one thing to use a no-code/low-code tool, but self-hosting it is something else."
+          }
+        ],
+        "assessment": "supported_by_supplied_product_text",
+        "explanation": "Customer in 2021 reported no easy guides and steep learning curve for self-hosting. Current product docs confirm multiple hosting methods exist but also acknowledge complexity and maintenance are challenges, consistent with the claim."
+      }
+    ],
+    "limitations": [
+      "Feedback about hosting difficulty is from 2021; current user experiences may differ as documentation and tools evolve.",
+      "Evidence is from limited public forum posts and official docs; broader user surveys or behavioral data are not included.",
+      "Homepage excerpts provide partial snapshot and cannot demonstrate all beginner messaging or its full effectiveness."
+    ]
+  },
+  "draft_result": {
+    "findings": [
+      {
+        "id": "f1",
+        "category": "problem",
+        "title": "Steep learning curve for beginners in self-hosting n8n due to lack of easy step-by-step guides (2021)",
+        "interpretation": "One contributor without much coding experience reported a steep learning curve mainly because of the absence of clear step-by-step guides for self-hosting n8n on cloud or local machines. This was a barrier to adoption for cheaper self-hosting options.",
+        "evidence": [
+          {
+            "source_id": "src_0e9d824a2d5a97196036",
+            "quote": "However, as a person who doesn’t have that much coding experience, I was quite upset by the fact that n8n has a steep learning curve — mainly due to the fact that there are no easy step-by-step guides on how to self-host n8n on the cloud or even local machine (though, I need a cloud-based solution because my laptop doesn’t always have the internet connection!) cheap and easy.",
+            "start": 0,
+            "end": 378,
+            "context": "However, as a person who doesn’t have that much coding experience, I was quite upset by the fact that n8n has a steep learning curve — mainly due to the fact that there are no easy step-by-step guides on how to self-host n8n on the cloud or even local machine (though, I need a cloud-based solution because my laptop doesn’t always have the internet connection!) cheap and easy.",
+            "title": "forum-user-17 · Historical self-hosting barrier",
+            "synthetic": false
+          }
+        ],
+        "counterevidence": [
+          {
+            "source_id": "src_f6a63725b97a6848ac99",
+            "quote": "You can self-host n8n on your own infrastructure, on-premises, or in a private cloud, using Docker Compose, one-line setup, or other deployment methods.",
+            "start": 0,
+            "end": 152,
+            "context": "You can self-host n8n on your own infrastructure, on-premises, or in a private cloud, using Docker Compose, one-line setup, or other deployment methods.",
+            "title": "n8n · Current hosting documentation",
+            "synthetic": false
+          },
+          {
+            "source_id": "src_65224495c7a3b74c3e3e",
+            "quote": "It is one thing to use a no-code/low-code tool, but self-hosting it is something else.",
+            "start": 0,
+            "end": 86,
+            "context": "It is one thing to use a no-code/low-code tool, but self-hosting it is something else.",
+            "title": "n8n founder (forum) · Maintenance qualification (founder reply)",
+            "synthetic": false
+          },
+          {
+            "source_id": "src_65224495c7a3b74c3e3e",
+            "quote": "They are after all complicated pieces of software that have to be configured and maintained.",
+            "start": 91,
+            "end": 183,
+            "context": "They are after all complicated pieces of software that have to be configured and maintained.",
+            "title": "n8n founder (forum) · Maintenance qualification (founder reply)",
+            "synthetic": false
+          }
+        ],
+        "qualification": "This feedback is from 2021. Current documentation indicates multiple deployment options exist including Docker Compose and one-line setup, but founder acknowledges maintenance and configuration remain complex.",
+        "support_records": 1,
+        "support_sources": 1,
+        "mentions": 1,
+        "status": "Human review needed"
+      },
+      {
+        "id": "f2",
+        "category": "desired_outcome",
+        "title": "Beginners seek simple, foundational workflows and clear learning paths to understand n8n fundamentals",
+        "interpretation": "New users desire manageable starting projects and focused learning resources that teach core concepts without overwhelming detail.",
+        "evidence": [
+          {
+            "source_id": "src_8815c42e51e29c85b500",
+            "quote": "I’m new to n8n and want a simple assignment I can tackle today that really teaches the fundamentals.",
+            "start": 0,
+            "end": 100,
+            "context": "I’m new to n8n and want a simple assignment I can tackle today that really teaches the fundamentals.",
+            "title": "forum-user-18 · A manageable first workflow",
+            "synthetic": false
+          },
+          {
+            "source_id": "src_8815c42e51e29c85b500",
+            "quote": "Could anyone please suggest the one most foundational workflow idea that will help a student like me understand the concepts without getting overwhelmed?",
+            "start": 105,
+            "end": 258,
+            "context": "Could anyone please suggest the one most foundational workflow idea that will help a student like me understand the concepts without getting overwhelmed?",
+            "title": "forum-user-18 · A manageable first workflow",
+            "synthetic": false
+          },
+          {
+            "source_id": "src_cfe36a9d4348c9d3ee27",
+            "quote": "These courses are short, clear, and focused directly on the core concepts of n8n, no fluff.",
+            "start": 0,
+            "end": 91,
+            "context": "These courses are short, clear, and focused directly on the core concepts of n8n, no fluff.",
+            "title": "forum-user-05 · Helpful existing courses",
+            "synthetic": false
+          },
+          {
+            "source_id": "src_cfe36a9d4348c9d3ee27",
+            "quote": "Level 1 is foundational and gives you exactly what you need..",
+            "start": 96,
+            "end": 157,
+            "context": "Level 1 is foundational and gives you exactly what you need..",
+            "title": "forum-user-05 · Helpful existing courses",
+            "synthetic": false
+          },
+          {
+            "source_id": "src_1e70fba5ae2985287920",
+            "quote": "Here’s the fastest path to actually knowing what you’re doing:\nStart here (official, free):\nn8n’s own docs have a “quickstart” section that walks you through your first workflow in about 15 minutes.",
+            "start": 0,
+            "end": 198,
+            "context": "Here’s the fastest path to actually knowing what you’re doing:\nStart here (official, free):\nn8n’s own docs have a “quickstart” section that walks you through your first workflow in about 15 minutes.",
+            "title": "Discovered public page",
+            "synthetic": false
+          },
+          {
+            "source_id": "src_1e70fba5ae2985287920",
+            "quote": "Start there to understand the basic trigger-node-output mental model.",
+            "start": 203,
+            "end": 272,
+            "context": "Start there to understand the basic trigger-node-output mental model.",
+            "title": "Discovered public page",
+            "synthetic": false
+          },
+          {
+            "source_id": "src_1e70fba5ae2985287920",
+            "quote": "Good beginner projects: auto-save email attachments to Google Drive, get a Slack/Discord message when something happens (new form submission, new row in a sheet, etc.)\nThe things that trip everyone up early:\nUnderstanding data flow – n8n passes JSON between nodes.",
+            "start": 277,
+            "end": 541,
+            "context": "Good beginner projects: auto-save email attachments to Google Drive, get a Slack/Discord message when something happens (new form submission, new row in a sheet, etc.)\nThe things that trip everyone up early:\nUnderstanding data flow – n8n passes JSON between nodes.",
+            "title": "Discovered public page",
+            "synthetic": false
+          },
+          {
+            "source_id": "src_1e70fba5ae2985287920",
+            "quote": "Spend 20 minutes just clicking through the “Input” and “Output” panels on nodes until that clicks.",
+            "start": 546,
+            "end": 644,
+            "context": "Spend 20 minutes just clicking through the “Input” and “Output” panels on nodes until that clicks.",
+            "title": "Discovered public page",
+            "synthetic": false
+          }
+        ],
+        "counterevidence": [
+          {
+            "source_id": "src_ba908f369251f96a7e80",
+            "quote": "Just wanted to give a headsup that episode 3 is a bit rough with “repeating takes”/ errors from the presenter.",
+            "start": 0,
+            "end": 110,
+            "context": "Just wanted to give a headsup that episode 3 is a bit rough with “repeating takes”/ errors from the presenter.",
+            "title": "Discovered public page",
+            "synthetic": false
+          },
+          {
+            "source_id": "src_ba908f369251f96a7e80",
+            "quote": "I did find it very jarring and a very bad editing job that took me a few minutes to get back into this video.",
+            "start": 115,
+            "end": 224,
+            "context": "I did find it very jarring and a very bad editing job that took me a few minutes to get back into this video.",
+            "title": "Discovered public page",
+            "synthetic": false
+          }
+        ],
+        "qualification": "Although structured courses and tutorials exist and are generally positively received, some users note presentation and editing issues that may hinder learning.",
+        "support_records": 3,
+        "support_sources": 2,
+        "mentions": 8,
+        "status": "Human review needed"
+      },
+      {
+        "id": "f3",
+        "category": "problem",
+        "title": "Self-hosting n8n involves complexity and ongoing maintenance that can overwhelm less technical users",
+        "interpretation": "The founder and community acknowledge that while self-hosting is possible, it requires configuring and maintaining complex software, representing a significant barrier especially to technically inexperienced users.",
+        "evidence": [
+          {
+            "source_id": "src_65224495c7a3b74c3e3e",
+            "quote": "It is one thing to use a no-code/low-code tool, but self-hosting it is something else.",
+            "start": 0,
+            "end": 86,
+            "context": "It is one thing to use a no-code/low-code tool, but self-hosting it is something else.",
+            "title": "n8n founder (forum) · Maintenance qualification (founder reply)",
+            "synthetic": false
+          },
+          {
+            "source_id": "src_65224495c7a3b74c3e3e",
+            "quote": "They are after all complicated pieces of software that have to be configured and maintained.",
+            "start": 91,
+            "end": 183,
+            "context": "They are after all complicated pieces of software that have to be configured and maintained.",
+            "title": "n8n founder (forum) · Maintenance qualification (founder reply)",
+            "synthetic": false
+          }
+        ],
+        "counterevidence": [],
+        "qualification": "This is an expert statement acknowledging inherent complexity, not contradicted by any evidence here.",
+        "support_records": 1,
+        "support_sources": 1,
+        "mentions": 2,
+        "status": "Collection observation"
+      }
+    ],
+    "opportunities": [],
+    "claim_checks": [],
+    "limitations": [
+      "Feedback about hosting difficulty is from 2021; current user experiences may differ as documentation and tools evolve.",
+      "Evidence is from limited public forum posts and official docs; broader user surveys or behavioral data are not included.",
+      "Homepage excerpts provide partial snapshot and cannot demonstrate all beginner messaging or its full effectiveness.",
+      "This is a selected collection, not a representative customer survey. Frequency here does not establish prevalence.",
+      "Unique customers are unknown; posts, records, mentions and original source groups are different units.",
+      "Exact quote verification checks attribution, not the correctness of interpretation or factual claims.",
+      "Only supplied homepage passages were compared. Missing text is not evidence that the whole website omits a topic.",
+      "No revenue, conversion improvement, customers or production adoption is claimed for this prototype.",
+      "5 records are over a year old. Historical complaints cannot establish a present-day product gap.",
+      "No supported positioning opportunity passed validation. Add relevant customer evidence and homepage text."
+    ],
+    "validation_issues": [
+      {
+        "type": "rejected_opportunity",
+        "id": "o1",
+        "reason": "Reference is missing or uses the wrong source type"
+      },
+      {
+        "type": "rejected_opportunity",
+        "id": "o2",
+        "reason": "Reference is missing or uses the wrong source type"
+      },
+      {
+        "type": "rejected_claim_check",
+        "id": "n8n is difficult for beginners to self-host, especially those without coding experience, due to lack of easy step-by-step hosting guides (2021)",
+        "reason": "Reference is missing or uses the wrong source type"
+      }
+    ],
+    "coverage": {
+      "customer_records": 11,
+      "cited_customer_records": 6,
+      "uncited_source_ids": [
+        "src_2cac25b2d1a138f70d24",
+        "src_d5f71c57e6a4cd72f43a",
+        "src_7e33a599ea1cf9f3500b",
+        "src_9242ef118f21aed87e8f",
+        "src_ff1fb16b7c471844e482"
+      ]
+    },
+    "counts": {
+      "records": 19,
+      "sources": 15,
+      "feedback_items": 7,
+      "customer_documents": 4,
+      "unique_customers": null,
+      "synthetic_records": 0,
+      "mentions": 11
+    }
+  },
+  "result": {
+    "findings": [
+      {
+        "id": "f1",
+        "category": "problem",
+        "title": "One contributor in 2021 reported a steep learning curve for self-hosting n8n due to lack of easy step-by-step guides",
+        "interpretation": "A user without much coding experience in 2021 found n8n's learning curve steep and attributed this mainly to the absence of clear step-by-step guides for self-hosting n8n on cloud or local machines. This was described as a barrier to adoption for cheaper self-hosting.",
+        "evidence": [
+          {
+            "source_id": "src_0e9d824a2d5a97196036",
+            "quote": "However, as a person who doesn’t have that much coding experience, I was quite upset by the fact that n8n has a steep learning curve — mainly due to the fact that there are no easy step-by-step guides on how to self-host n8n on the cloud or even local machine (though, I need a cloud-based solution because my laptop doesn’t always have the internet connection!) cheap and easy.",
+            "start": 0,
+            "end": 378,
+            "context": "However, as a person who doesn’t have that much coding experience, I was quite upset by the fact that n8n has a steep learning curve — mainly due to the fact that there are no easy step-by-step guides on how to self-host n8n on the cloud or even local machine (though, I need a cloud-based solution because my laptop doesn’t always have the internet connection!) cheap and easy.",
+            "title": "forum-user-17 · Historical self-hosting barrier",
+            "synthetic": false
+          }
+        ],
+        "counterevidence": [
+          {
+            "source_id": "src_f6a63725b97a6848ac99",
+            "quote": "You can self-host n8n on your own infrastructure, on-premises, or in a private cloud, using Docker Compose, one-line setup, or other deployment methods.",
+            "start": 0,
+            "end": 152,
+            "context": "You can self-host n8n on your own infrastructure, on-premises, or in a private cloud, using Docker Compose, one-line setup, or other deployment methods.",
+            "title": "n8n · Current hosting documentation",
+            "synthetic": false
+          },
+          {
+            "source_id": "src_65224495c7a3b74c3e3e",
+            "quote": "It is one thing to use a no-code/low-code tool, but self-hosting it is something else.",
+            "start": 0,
+            "end": 86,
+            "context": "It is one thing to use a no-code/low-code tool, but self-hosting it is something else.",
+            "title": "n8n founder (forum) · Maintenance qualification (founder reply)",
+            "synthetic": false
+          },
+          {
+            "source_id": "src_65224495c7a3b74c3e3e",
+            "quote": "They are after all complicated pieces of software that have to be configured and maintained.",
+            "start": 91,
+            "end": 183,
+            "context": "They are after all complicated pieces of software that have to be configured and maintained.",
+            "title": "n8n founder (forum) · Maintenance qualification (founder reply)",
+            "synthetic": false
+          }
+        ],
+        "qualification": "This is historical feedback from 2021. Current documentation indicates multiple deployment options exist, including Docker Compose and one-line setup. However, maintenance and configuration are still described as complex.",
+        "support_records": 1,
+        "support_sources": 1,
+        "mentions": 1,
+        "status": "Human review needed"
+      },
+      {
+        "id": "f2",
+        "category": "desired_outcome",
+        "title": "Several beginners expressed a desire for simple, foundational workflows and clear learning paths to understand n8n fundamentals",
+        "interpretation": "Some new users desired manageable starting projects and focused learning resources to teach core concepts without overwhelming detail. Some also referenced satisfaction with current beginner courses, while noting occasional presentation issues.",
+        "evidence": [
+          {
+            "source_id": "src_8815c42e51e29c85b500",
+            "quote": "I’m new to n8n and want a simple assignment I can tackle today that really teaches the fundamentals.",
+            "start": 0,
+            "end": 100,
+            "context": "I’m new to n8n and want a simple assignment I can tackle today that really teaches the fundamentals.",
+            "title": "forum-user-18 · A manageable first workflow",
+            "synthetic": false
+          },
+          {
+            "source_id": "src_8815c42e51e29c85b500",
+            "quote": "Could anyone please suggest the one most foundational workflow idea that will help a student like me understand the concepts without getting overwhelmed?",
+            "start": 105,
+            "end": 258,
+            "context": "Could anyone please suggest the one most foundational workflow idea that will help a student like me understand the concepts without getting overwhelmed?",
+            "title": "forum-user-18 · A manageable first workflow",
+            "synthetic": false
+          },
+          {
+            "source_id": "src_cfe36a9d4348c9d3ee27",
+            "quote": "These courses are short, clear, and focused directly on the core concepts of n8n, no fluff.",
+            "start": 0,
+            "end": 91,
+            "context": "These courses are short, clear, and focused directly on the core concepts of n8n, no fluff.",
+            "title": "forum-user-05 · Helpful existing courses",
+            "synthetic": false
+          },
+          {
+            "source_id": "src_cfe36a9d4348c9d3ee27",
+            "quote": "Level 1 is foundational and gives you exactly what you need..",
+            "start": 96,
+            "end": 157,
+            "context": "Level 1 is foundational and gives you exactly what you need..",
+            "title": "forum-user-05 · Helpful existing courses",
+            "synthetic": false
+          },
+          {
+            "source_id": "src_1e70fba5ae2985287920",
+            "quote": "Here’s the fastest path to actually knowing what you’re doing:\nStart here (official, free):\nn8n’s own docs have a “quickstart” section that walks you through your first workflow in about 15 minutes.",
+            "start": 0,
+            "end": 198,
+            "context": "Here’s the fastest path to actually knowing what you’re doing:\nStart here (official, free):\nn8n’s own docs have a “quickstart” section that walks you through your first workflow in about 15 minutes.",
+            "title": "Discovered public page",
+            "synthetic": false
+          },
+          {
+            "source_id": "src_1e70fba5ae2985287920",
+            "quote": "Start there to understand the basic trigger-node-output mental model.",
+            "start": 203,
+            "end": 272,
+            "context": "Start there to understand the basic trigger-node-output mental model.",
+            "title": "Discovered public page",
+            "synthetic": false
+          },
+          {
+            "source_id": "src_1e70fba5ae2985287920",
+            "quote": "Good beginner projects: auto-save email attachments to Google Drive, get a Slack/Discord message when something happens (new form submission, new row in a sheet, etc.)\nThe things that trip everyone up early:\nUnderstanding data flow – n8n passes JSON between nodes.",
+            "start": 277,
+            "end": 541,
+            "context": "Good beginner projects: auto-save email attachments to Google Drive, get a Slack/Discord message when something happens (new form submission, new row in a sheet, etc.)\nThe things that trip everyone up early:\nUnderstanding data flow – n8n passes JSON between nodes.",
+            "title": "Discovered public page",
+            "synthetic": false
+          },
+          {
+            "source_id": "src_1e70fba5ae2985287920",
+            "quote": "Spend 20 minutes just clicking through the “Input” and “Output” panels on nodes until that clicks.",
+            "start": 546,
+            "end": 644,
+            "context": "Spend 20 minutes just clicking through the “Input” and “Output” panels on nodes until that clicks.",
+            "title": "Discovered public page",
+            "synthetic": false
+          }
+        ],
+        "counterevidence": [
+          {
+            "source_id": "src_ba908f369251f96a7e80",
+            "quote": "Just wanted to give a headsup that episode 3 is a bit rough with “repeating takes”/ errors from the presenter.",
+            "start": 0,
+            "end": 110,
+            "context": "Just wanted to give a headsup that episode 3 is a bit rough with “repeating takes”/ errors from the presenter.",
+            "title": "Discovered public page",
+            "synthetic": false
+          },
+          {
+            "source_id": "src_ba908f369251f96a7e80",
+            "quote": "I did find it very jarring and a very bad editing job that took me a few minutes to get back into this video.",
+            "start": 115,
+            "end": 224,
+            "context": "I did find it very jarring and a very bad editing job that took me a few minutes to get back into this video.",
+            "title": "Discovered public page",
+            "synthetic": false
+          }
+        ],
+        "qualification": "Structured courses and tutorials exist and are generally positively received; some users note presentation and editing issues may hinder learning. Forum requests show more than one beginner-level need but are not a systematic sample.",
+        "support_records": 3,
+        "support_sources": 2,
+        "mentions": 8,
+        "status": "Human review needed"
+      },
+      {
+        "id": "f3",
+        "category": "problem",
+        "title": "The founder and community acknowledge self-hosting n8n involves complexity and ongoing maintenance, posing a barrier to less technical users",
+        "interpretation": "Self-hosting requires configuring and maintaining complex software. Official and founder comments confirm the technical barrier for users lacking relevant expertise.",
+        "evidence": [
+          {
+            "source_id": "src_65224495c7a3b74c3e3e",
+            "quote": "It is one thing to use a no-code/low-code tool, but self-hosting it is something else.",
+            "start": 0,
+            "end": 86,
+            "context": "It is one thing to use a no-code/low-code tool, but self-hosting it is something else.",
+            "title": "n8n founder (forum) · Maintenance qualification (founder reply)",
+            "synthetic": false
+          },
+          {
+            "source_id": "src_65224495c7a3b74c3e3e",
+            "quote": "They are after all complicated pieces of software that have to be configured and maintained.",
+            "start": 91,
+            "end": 183,
+            "context": "They are after all complicated pieces of software that have to be configured and maintained.",
+            "title": "n8n founder (forum) · Maintenance qualification (founder reply)",
+            "synthetic": false
+          }
+        ],
+        "counterevidence": [],
+        "qualification": "This is a statement of technical reality acknowledged by team and community; not contradicted here.",
+        "support_records": 1,
+        "support_sources": 1,
+        "mentions": 2,
+        "status": "Collection observation"
+      }
+    ],
+    "opportunities": [],
+    "claim_checks": [],
+    "limitations": [
+      "Feedback about self-hosting difficulty is from 2021; current user experiences may differ as documentation evolves.",
+      "Evidence is from a small set of public forum posts and official docs, not a systematic survey or analytics.",
+      "Homepage excerpt is brief and cannot confirm the prominence or discoverability of beginner messaging for all users.",
+      "This is a selected collection, not a representative customer survey. Frequency here does not establish prevalence.",
+      "Unique customers are unknown; posts, records, mentions and original source groups are different units.",
+      "Exact quote verification checks attribution, not the correctness of interpretation or factual claims.",
+      "Only supplied homepage passages were compared. Missing text is not evidence that the whole website omits a topic.",
+      "No revenue, conversion improvement, customers or production adoption is claimed for this prototype.",
+      "5 records are over a year old. Historical complaints cannot establish a present-day product gap.",
+      "No supported positioning opportunity passed validation. Add relevant customer evidence and homepage text.",
+      "A separate model review can catch errors but shares model biases; it is not independent verification or human approval.",
+      "Research is bounded and may miss relevant sources. Search summaries are discovery aids, never customer quotations.",
+      "Public evidence supports exploratory hypotheses. Relevant authorised internal evidence can improve company fit, but does not guarantee correctness.",
+      "Some discovered pages could not be processed. Review the visible research and import audit before acting."
+    ],
+    "validation_issues": [
+      {
+        "type": "rejected_opportunity",
+        "id": "o1",
+        "reason": "Reference is missing or uses the wrong source type"
+      },
+      {
+        "type": "rejected_opportunity",
+        "id": "o2",
+        "reason": "Reference is missing or uses the wrong source type"
+      },
+      {
+        "type": "rejected_claim_check",
+        "id": "n8n is difficult for beginners to self-host, especially those without coding experience, due to lack of easy step-by-step hosting guides (2021)",
+        "reason": "Reference is missing or uses the wrong source type"
+      }
+    ],
+    "coverage": {
+      "customer_records": 11,
+      "cited_customer_records": 6,
+      "uncited_source_ids": [
+        "src_2cac25b2d1a138f70d24",
+        "src_d5f71c57e6a4cd72f43a",
+        "src_7e33a599ea1cf9f3500b",
+        "src_9242ef118f21aed87e8f",
+        "src_ff1fb16b7c471844e482"
+      ]
+    },
+    "counts": {
+      "records": 19,
+      "sources": 15,
+      "feedback_items": 7,
+      "customer_documents": 4,
+      "unique_customers": null,
+      "synthetic_records": 0,
+      "mentions": 11
+    },
+    "brief": {
+      "decision": "investigate",
+      "summary": "Forum posts show that some beginners want simple starting points and clear learning paths; n8n has more learning resources today than in 2021, but it's unclear if newcomers consistently notice or use them. One contributor’s report of a missing guide is historical; official docs now describe multiple self-hosting options but also describe persistent complexity. Hypothesis: clear, prominent homepage messaging for beginners could improve onboarding. This should be investigated—especially navigation and discoverability—not directly A/B tested before usability is confirmed. There is no strong evidence that a lack of messaging alone accounts for drop-offs, nor that users are not finding current resources.",
+      "next_step": "Conduct a quick usability walk-through and interviews with new users to determine if current homepage and onboarding clearly direct beginners and self-hosters to appropriate guides and learning paths. Probe for navigation failures before testing copy at scale.",
+      "audience": "People learning workflow automation, including technically inexperienced builders",
+      "unanswered_questions": [
+        "Are current beginner resources easily found by genuine new users, or are they missed due to homepage or onboarding design?",
+        "How many new users are completing beginner workflows/tasks versus dropping off at initial navigation?",
+        "What proportion of frustration is caused by messaging gaps versus inherent technical barriers?"
+      ],
+      "internal_data_needed": [
+        "Clickstream or path analysis of new users from homepage to beginner learning resources",
+        "User experience interviews or usability session recordings of first-time signups/navigators",
+        "Support or forum topic analysis about early-stage confusion or guide discovery"
+      ]
+    },
+    "review": [
+      {
+        "item_type": "finding",
+        "item_id": "f1",
+        "verdict": "revised",
+        "reason": "Original claim pluralizes feedback from one historical contributor. Revised title and interpretation clarify it is a single 2021 report; recent resources exist, but complexity is still acknowledged.",
+        "remaining_gap": "Cannot generalize to broader or current population; document whether current beginners face this issue.",
+        "evidence_fit": "supported_within_scope",
+        "resource_check": "Product docs and founder confirm complexity exists and current setup guides are present; no contradiction, but not a present-tense, widespread problem.",
+        "alternative_explanation": "Current guides or onboarding may address much of the concern; more recent user experiences may differ.",
+        "before": "One contributor without much coding experience reported a steep learning curve mainly because of the absence of clear step-by-step guides for self-hosting n8n on cloud or local machines. This was a barrier to adoption for cheaper self-hosting options.",
+        "after": "A user without much coding experience in 2021 found n8n's learning curve steep and attributed this mainly to the absence of clear step-by-step guides for self-hosting n8n on cloud or local machines. This was described as a barrier to adoption for cheaper self-hosting."
+      },
+      {
+        "item_type": "finding",
+        "item_id": "f2",
+        "verdict": "revised",
+        "reason": "Title revised to avoid overgeneralization. Evidence supports several (not all) beginners seeking clear paths; general audience claim softened.",
+        "remaining_gap": "Not a comprehensive or quantified sample; opportunity to observe real navigation challenges.",
+        "evidence_fit": "supported_within_scope",
+        "resource_check": "Multiple forum requests and feedback about starter workflows and course value exist; presentation issues are noted. Resources are present, but overall discoverability is unproven.",
+        "alternative_explanation": "Difficulty could stem from navigation or presentation quality, not messaging wording alone.",
+        "before": "New users desire manageable starting projects and focused learning resources that teach core concepts without overwhelming detail.",
+        "after": "Some new users desired manageable starting projects and focused learning resources to teach core concepts without overwhelming detail. Some also referenced satisfaction with current beginner courses, while noting occasional presentation issues."
+      },
+      {
+        "item_type": "finding",
+        "item_id": "f3",
+        "verdict": "revised",
+        "reason": "Technical complexity of self-hosting is acknowledged by both founder and documentation and not contradicted by any source.",
+        "remaining_gap": "Cannot infer exact drop-off cause or prevalence.",
+        "evidence_fit": "supported_within_scope",
+        "resource_check": "Statement about complexity is acknowledged and current.",
+        "alternative_explanation": "Some technical users may not find it a barrier, but the acknowledgment holds as a fact.",
+        "before": "The founder and community acknowledge that while self-hosting is possible, it requires configuring and maintaining complex software, representing a significant barrier especially to technically inexperienced users.",
+        "after": "Self-hosting requires configuring and maintaining complex software. Official and founder comments confirm the technical barrier for users lacking relevant expertise."
+      },
+      {
+        "item_type": "opportunity",
+        "item_id": "o1",
+        "verdict": "revised",
+        "reason": "Scope narrowed: messaging test is recommended only after checking whether navigation/visibility is a problem for new users. Evaluative step clarified to focus on user comprehension and path selection before large-scale tests.",
+        "remaining_gap": "Unknown if improved messaging or navigation is needed; measure usability first.",
+        "evidence_fit": "supported_within_scope",
+        "resource_check": "Homepage and resource links show available learning paths, but actual user findability is unproven.",
+        "alternative_explanation": "Beginner drop-off may be due to technical challenges, unclear instructions, or low engagement, not homepage language.",
+        "before": "While n8n's homepage and docs provide some beginner resources, explicit and prominent messaging that guides complete beginners to a clear and simple first task or workflow may reduce overwhelm and improve engagement. Messaging that emphasizes 'start with one real problem' and 'explore foundational courses' could help novices understand next steps.",
+        "after": "n8n's homepage and docs offer beginner resources, but more explicit and prominent homepage messaging guiding complete beginners to a simple first workflow or learning path may reduce overwhelm. Current materials suggest this is valued, but it's not clear if all newcomers find it easily."
+      },
+      {
+        "item_type": "opportunity",
+        "item_id": "o2",
+        "verdict": "revised",
+        "reason": "Experiment copy and rationale revised for clarity and accuracy: copy should make self-hosting barriers visible and not overpromise ease; evaluation tied to observed user choices, not assumed uplift. Messaging should reflect real technical challenges per docs; alternatives are presented as options.",
+        "remaining_gap": "Requires validation that proposed messaging reflects available setup support and options. Test comprehension before pursuing metrics.",
+        "evidence_fit": "supported_within_scope",
+        "resource_check": "Docs support clarification of self-hosting complexity and alternatives.",
+        "alternative_explanation": "Some users may self-select out regardless of message, or frustration could stem from technical onboarding, not copy alone.",
+        "before": "Current documentation describes multiple self-hosting deployment methods but acknowledges it remains complex and requires maintenance. Messaging that clearly explains these challenges and directs users toward simpler hosted options or guides them through manageable setups may reduce frustration and drop-off.",
+        "after": "Current docs describe multiple self-hosting methods and note complexity. Messaging that transparently addresses self-hosting barriers and highlights easier cloud/managed pathways could prevent frustration and help prospective users choose a viable setup path."
+      }
+    ],
+    "challenge": {
+      "verdict": "revised",
+      "previous_statement": "Steep learning curve for beginners to self-host n8n, especially with limited coding experience (2021)",
+      "current_statement": "One contributor in 2021 reported a steep learning curve for self-hosting n8n due to lack of easy step-by-step guides",
+      "explanation": "The original claim used plural language and implied an ongoing, generalizable pattern, while the actual evidence is a single contributor's post from 2021. Review of current product resources (src_f6a63725b97a6848ac99_p1) confirms the existence of multiple deployment methods and relevant guides in the present day. The complexity of self-hosting remains acknowledged by founder and docs (src_65224495c7a3b74c3e3e_p1, src_65224495c7a3b74c3e3e_p2), but generalizing a steep learning curve or lack of guides to all or most beginners is not currently supported by the evidence.",
+      "evidence": [
+        {
+          "source_id": "src_0e9d824a2d5a97196036",
+          "quote": "However, as a person who doesn’t have that much coding experience, I was quite upset by the fact that n8n has a steep learning curve — mainly due to the fact that there are no easy step-by-step guides on how to self-host n8n on the cloud or even local machine (though, I need a cloud-based solution because my laptop doesn’t always have the internet connection!) cheap and easy.",
+          "start": 0,
+          "end": 378,
+          "context": "However, as a person who doesn’t have that much coding experience, I was quite upset by the fact that n8n has a steep learning curve — mainly due to the fact that there are no easy step-by-step guides on how to self-host n8n on the cloud or even local machine (though, I need a cloud-based solution because my laptop doesn’t always have the internet connection!) cheap and easy.",
+          "title": "forum-user-17 · Historical self-hosting barrier",
+          "synthetic": false
+        },
+        {
+          "source_id": "src_f6a63725b97a6848ac99",
+          "quote": "You can self-host n8n on your own infrastructure, on-premises, or in a private cloud, using Docker Compose, one-line setup, or other deployment methods.",
+          "start": 0,
+          "end": 152,
+          "context": "You can self-host n8n on your own infrastructure, on-premises, or in a private cloud, using Docker Compose, one-line setup, or other deployment methods.",
+          "title": "n8n · Current hosting documentation",
+          "synthetic": false
+        },
+        {
+          "source_id": "src_65224495c7a3b74c3e3e",
+          "quote": "It is one thing to use a no-code/low-code tool, but self-hosting it is something else.",
+          "start": 0,
+          "end": 86,
+          "context": "It is one thing to use a no-code/low-code tool, but self-hosting it is something else.",
+          "title": "n8n founder (forum) · Maintenance qualification (founder reply)",
+          "synthetic": false
+        },
+        {
+          "source_id": "src_65224495c7a3b74c3e3e",
+          "quote": "They are after all complicated pieces of software that have to be configured and maintained.",
+          "start": 91,
+          "end": 183,
+          "context": "They are after all complicated pieces of software that have to be configured and maintained.",
+          "title": "n8n founder (forum) · Maintenance qualification (founder reply)",
+          "synthetic": false
+        }
+      ]
+    }
+  },
+  "raw_output": {
+    "findings": [
+      {
+        "id": "f1",
+        "category": "problem",
+        "title": "One contributor in 2021 reported a steep learning curve for self-hosting n8n due to lack of easy step-by-step guides",
+        "interpretation": "A user without much coding experience in 2021 found n8n's learning curve steep and attributed this mainly to the absence of clear step-by-step guides for self-hosting n8n on cloud or local machines. This was described as a barrier to adoption for cheaper self-hosting.",
+        "evidence": [
+          {
+            "source_id": "src_0e9d824a2d5a97196036",
+            "quote": "However, as a person who doesn’t have that much coding experience, I was quite upset by the fact that n8n has a steep learning curve — mainly due to the fact that there are no easy step-by-step guides on how to self-host n8n on the cloud or even local machine (though, I need a cloud-based solution because my laptop doesn’t always have the internet connection!) cheap and easy."
+          }
+        ],
+        "counterevidence": [
+          {
+            "source_id": "src_f6a63725b97a6848ac99",
+            "quote": "You can self-host n8n on your own infrastructure, on-premises, or in a private cloud, using Docker Compose, one-line setup, or other deployment methods."
+          },
+          {
+            "source_id": "src_65224495c7a3b74c3e3e",
+            "quote": "It is one thing to use a no-code/low-code tool, but self-hosting it is something else."
+          },
+          {
+            "source_id": "src_65224495c7a3b74c3e3e",
+            "quote": "They are after all complicated pieces of software that have to be configured and maintained."
+          }
+        ],
+        "qualification": "This is historical feedback from 2021. Current documentation indicates multiple deployment options exist, including Docker Compose and one-line setup. However, maintenance and configuration are still described as complex."
+      },
+      {
+        "id": "f2",
+        "category": "desired_outcome",
+        "title": "Several beginners expressed a desire for simple, foundational workflows and clear learning paths to understand n8n fundamentals",
+        "interpretation": "Some new users desired manageable starting projects and focused learning resources to teach core concepts without overwhelming detail. Some also referenced satisfaction with current beginner courses, while noting occasional presentation issues.",
+        "evidence": [
+          {
+            "source_id": "src_8815c42e51e29c85b500",
+            "quote": "I’m new to n8n and want a simple assignment I can tackle today that really teaches the fundamentals."
+          },
+          {
+            "source_id": "src_8815c42e51e29c85b500",
+            "quote": "Could anyone please suggest the one most foundational workflow idea that will help a student like me understand the concepts without getting overwhelmed?"
+          },
+          {
+            "source_id": "src_cfe36a9d4348c9d3ee27",
+            "quote": "These courses are short, clear, and focused directly on the core concepts of n8n, no fluff."
+          },
+          {
+            "source_id": "src_cfe36a9d4348c9d3ee27",
+            "quote": "Level 1 is foundational and gives you exactly what you need.."
+          },
+          {
+            "source_id": "src_1e70fba5ae2985287920",
+            "quote": "Here’s the fastest path to actually knowing what you’re doing:\nStart here (official, free):\nn8n’s own docs have a “quickstart” section that walks you through your first workflow in about 15 minutes."
+          },
+          {
+            "source_id": "src_1e70fba5ae2985287920",
+            "quote": "Start there to understand the basic trigger-node-output mental model."
+          },
+          {
+            "source_id": "src_1e70fba5ae2985287920",
+            "quote": "Good beginner projects: auto-save email attachments to Google Drive, get a Slack/Discord message when something happens (new form submission, new row in a sheet, etc.)\nThe things that trip everyone up early:\nUnderstanding data flow – n8n passes JSON between nodes."
+          },
+          {
+            "source_id": "src_1e70fba5ae2985287920",
+            "quote": "Spend 20 minutes just clicking through the “Input” and “Output” panels on nodes until that clicks."
+          }
+        ],
+        "counterevidence": [
+          {
+            "source_id": "src_ba908f369251f96a7e80",
+            "quote": "Just wanted to give a headsup that episode 3 is a bit rough with “repeating takes”/ errors from the presenter."
+          },
+          {
+            "source_id": "src_ba908f369251f96a7e80",
+            "quote": "I did find it very jarring and a very bad editing job that took me a few minutes to get back into this video."
+          }
+        ],
+        "qualification": "Structured courses and tutorials exist and are generally positively received; some users note presentation and editing issues may hinder learning. Forum requests show more than one beginner-level need but are not a systematic sample."
+      },
+      {
+        "id": "f3",
+        "category": "problem",
+        "title": "The founder and community acknowledge self-hosting n8n involves complexity and ongoing maintenance, posing a barrier to less technical users",
+        "interpretation": "Self-hosting requires configuring and maintaining complex software. Official and founder comments confirm the technical barrier for users lacking relevant expertise.",
+        "evidence": [
+          {
+            "source_id": "src_65224495c7a3b74c3e3e",
+            "quote": "It is one thing to use a no-code/low-code tool, but self-hosting it is something else."
+          },
+          {
+            "source_id": "src_65224495c7a3b74c3e3e",
+            "quote": "They are after all complicated pieces of software that have to be configured and maintained."
+          }
+        ],
+        "counterevidence": [],
+        "qualification": "This is a statement of technical reality acknowledged by team and community; not contradicted here."
+      }
+    ],
+    "opportunities": [
+      {
+        "id": "o1",
+        "finding_ids": [
+          "f2"
+        ],
+        "title": "Test messaging highlighting beginner-friendly learning paths and manageable starter workflows",
+        "concern": "Some beginners seek clear, approachable starting points to learn n8n fundamentals and build confidence with simple automations.",
+        "website_evidence": [
+          {
+            "source_id": "src_74c32ce3207749769956",
+            "quote": "n8n is the platform for agents and workflows you can follow."
+          },
+          {
+            "source_id": "src_74c32ce3207749769956",
+            "quote": "Open any step, see what it does, and explain to anyone who runs it."
+          },
+          {
+            "source_id": "src_1e70fba5ae2985287920",
+            "quote": "Here’s the fastest path to actually knowing what you’re doing:\nStart here (official, free):\nn8n’s own docs have a “quickstart” section that walks you through your first workflow in about 15 minutes."
+          },
+          {
+            "source_id": "src_2479832905157240ffcd",
+            "quote": "n8n Quickstart | n8n\nSkip to main content\nWelcome to n8n Quickstart\nThis course walks you through building real workflows in n8n."
+          },
+          {
+            "source_id": "src_2479832905157240ffcd",
+            "quote": "Course structure\nSection\nWhat you build\nWhat you learn\nGetting started\nYour first workflows\nTriggers, scheduling, HTTP requests, expressions, API credentials\nWorking with data\nA data pipeline with error handling\nData structure, splitting, merging, filtering, summarizing, error workflows, file operations\nBuilding an AI agent\nA customer service chatbot\nAI Agent node, chat models, memory, tool connections, system prompts\nWho is this course for\nAnyone getting started with n8n."
+          },
+          {
+            "source_id": "src_d04f8080c99cfb1ab057",
+            "quote": "Learning resources\nUpdated\n29 Sep 2026\nby\nLaura\nNew to n8n, or want to go deeper?"
+          },
+          {
+            "source_id": "src_d04f8080c99cfb1ab057",
+            "quote": "Here's where to start ⬇️\nDocs\n: the best starting point for setup, node documentation, and concepts."
+          },
+          {
+            "source_id": "src_d04f8080c99cfb1ab057",
+            "quote": "Academy\n: interactive, hands-on courses with quizzes and certificates, from your first workflow to advanced topics."
+          }
+        ],
+        "rationale": "n8n's homepage and docs offer beginner resources, but more explicit and prominent homepage messaging guiding complete beginners to a simple first workflow or learning path may reduce overwhelm. Current materials suggest this is valued, but it's not clear if all newcomers find it easily.",
+        "experiment_type": "messaging",
+        "proposed_copy": "New to n8n? Start with easy, guided first workflows designed to teach you the basics step-by-step. Explore interactive courses and build your confidence today!",
+        "evaluation": "Small-sample qualitative evaluation: Ask intended beginners to read the message and explain what they believe n8n offers and what step they would take next. Check if the message helps them find and attempt a starter tutorial. If pilot test passes, consider an instrumented, controlled comparison measuring correct path selection or self-reported understanding after visiting the homepage. Requires confirming traffic and instrumentation exist.",
+        "qualification": "This explores messaging emphasis for beginners based on typical requests and the presence—but possible underemphasis—of current resources. Actual traffic, navigation, and awareness need investigation."
+      },
+      {
+        "id": "o2",
+        "finding_ids": [
+          "f1",
+          "f3"
+        ],
+        "title": "Clarify self-hosting complexity and offer easy alternatives or managed options",
+        "concern": "Self-hosting complexity and maintenance deter users with limited technical skills; awareness of challenges and clear options may improve onboarding.",
+        "website_evidence": [
+          {
+            "source_id": "src_f6a63725b97a6848ac99",
+            "quote": "You can self-host n8n on your own infrastructure, on-premises, or in a private cloud, using Docker Compose, one-line setup, or other deployment methods."
+          }
+        ],
+        "rationale": "Current docs describe multiple self-hosting methods and note complexity. Messaging that transparently addresses self-hosting barriers and highlights easier cloud/managed pathways could prevent frustration and help prospective users choose a viable setup path.",
+        "experiment_type": "messaging",
+        "proposed_copy": "Self-hosting n8n gives you full control but requires technical setup and maintenance. Looking for a faster start? Try our cloud-hosted service or follow detailed guides for easy deployment.",
+        "evaluation": "Qualitative task: Present copy to intended users; ask them to describe the difference in options and which they would next try. Optionally, track whether clarified messaging leads to more users choosing hosted plans or reporting fewer setup frustrations, subject to actual traffic and tracking capabilities.",
+        "qualification": "Aligns with acknowledged technical barriers to self-hosting. Actual improvement in self-hosting outcomes requires further study; copy promises should accurately reflect available guidance as verified in docs."
+      }
+    ],
+    "claim_checks": [
+      {
+        "claim": "n8n is difficult for beginners to self-host, especially those without coding experience, due to lack of easy step-by-step hosting guides (2021)",
+        "customer_evidence": [
+          {
+            "source_id": "src_0e9d824a2d5a97196036",
+            "quote": "However, as a person who doesn’t have that much coding experience, I was quite upset by the fact that n8n has a steep learning curve — mainly due to the fact that there are no easy step-by-step guides on how to self-host n8n on the cloud or even local machine (though, I need a cloud-based solution because my laptop doesn’t always have the internet connection!) cheap and easy."
+          }
+        ],
+        "product_evidence": [
+          {
+            "source_id": "src_f6a63725b97a6848ac99",
+            "quote": "You can self-host n8n on your own infrastructure, on-premises, or in a private cloud, using Docker Compose, one-line setup, or other deployment methods."
+          },
+          {
+            "source_id": "src_65224495c7a3b74c3e3e",
+            "quote": "It is one thing to use a no-code/low-code tool, but self-hosting it is something else."
+          }
+        ],
+        "assessment": "supported_by_supplied_product_text",
+        "explanation": "A contributor in 2021 reported no easy guides and high learning curve for self-hosting. Product docs list several methods and acknowledge complexity; founder confirms maintenance overhead. Evidence refers to a single user's 2021 request but is consistent with product documentation."
+      }
+    ],
+    "limitations": [
+      "Feedback about self-hosting difficulty is from 2021; current user experiences may differ as documentation evolves.",
+      "Evidence is from a small set of public forum posts and official docs, not a systematic survey or analytics.",
+      "Homepage excerpt is brief and cannot confirm the prominence or discoverability of beginner messaging for all users."
+    ]
+  },
+  "completed_at": "2026-11-11T22:07:15.929179+00:00",
+  "provider": {
+    "model": "gpt-4.1",
+    "usage": {
+      "total_tokens": 100778
+    }
+  }
+}

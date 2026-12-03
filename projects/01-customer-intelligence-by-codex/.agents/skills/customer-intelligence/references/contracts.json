@@ -1,0 +1,71 @@
+{
+  "description": "Examples of helper input shapes, not an executable JSON Schema. Replace example strings and IDs with actual records. No connector is required. Use helper --help for commands.",
+  "source_import": [
+    {
+      "title": "Descriptive source title",
+      "text": "Original text, including enough context to interpret quotations.",
+      "kind": "sales_call",
+      "role": "customer",
+      "provenance": "User-supplied transcript or named authorized connector; state excerpt limitations.",
+      "synthetic": false,
+      "visibility": "internal",
+      "url": null,
+      "published_at": null,
+      "collected_at": null,
+      "connector": "crm:workspace-name:call",
+      "external_id": "record-123",
+      "deal_id": "deal-456",
+      "account_id": "account-789",
+      "collection_group": "original-call-123",
+      "segment": "Known segment or unknown"
+    }
+  ],
+  "cycle": {
+    "packet_id": "ID returned by packet command",
+    "execution": "Codex-authored analysis of original supplied evidence in the current session; no separate API call",
+    "summary": "What the founder should consider and what changed.",
+    "findings": [
+      {
+        "id": "stable-finding-slug",
+        "status": "tentative",
+        "observation": "Narrow observation attributed to the source collection.",
+        "interpretation": "Qualified interpretation, distinct from the observation.",
+        "qualification": "Coverage, contradictions or uncertainty.",
+        "evidence": [{"source_id": "s_actual-id", "quote": "Exact passage from source"}],
+        "counterevidence": [],
+        "recommendation": {
+          "action": "Proposed specific experiment, not an approved change.",
+          "evaluation": "Define cohort, observation, review window and what would overturn the hypothesis.",
+          "qualification": "No measured commercial benefit; further validation required."
+        }
+      }
+    ],
+    "reassessments": [
+      {
+        "decision_id": "d_actual-id",
+        "verdict": "insufficient_evidence",
+        "reason": "Why the previous choice should be retained, revised, withdrawn or left unresolved.",
+        "evidence": []
+      }
+    ],
+    "questions": ["What missing evidence would change the decision?"],
+    "limitations": ["Bounded collection; no population prevalence or causal impact inferred."]
+  },
+  "decision": {
+    "run_id": "r_actual-id",
+    "finding_id": "stable-finding-slug",
+    "status": "accepted",
+    "reason": "User's stated rationale",
+    "actor": "Person who actually made the choice",
+    "owner": "Person responsible for follow-up",
+    "review_date": "2026-12-01",
+    "synthetic": false,
+    "previous_id": null
+  },
+  "outcome": {
+    "decision_id": "d_actual-id",
+    "observation": "What was actually observed",
+    "qualification": "Alternative explanations; observational result is not causal proof",
+    "evidence": [{"source_id": "s_actual-id", "quote": "Exact supporting passage"}]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Deal F · contradictory follow-up",
+  "kind": "client_review",
+  "text": "Client: Please keep an implementation-only option. We already have an engineer and would not pay for mandatory recurring support.",
+  "deal_id": "deal-f",
+  "segment": "Small B2B services",
+  "published_at": "2026-10-16",
+  "visibility": "internal",
+  "synthetic": true,
+  "unit": "feedback_item",
+  "collection_group": "deal-f",
+  "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result.",
+  "role": "customer",
+  "id": "s_2d06df0d8b5a46b3e39f",
+  "collected_at": "2026-11-12T01:13:01+00:00",
+  "previous_version": null,
+  "possible_duplicate": null,
+  "text_sha256": "568b3eed07941d6c4a969e04fb28afb8e34ce1c8b69c63a7de5f2037333a6729",
+  "at": "2026-11-12T01:13:01+00:00",
+  "seq": 28,
+  "event_type": "source"
+}

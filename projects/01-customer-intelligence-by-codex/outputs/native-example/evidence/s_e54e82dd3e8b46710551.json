@@ -1,0 +1,22 @@
+{
+  "title": "Deal B · follow-up after scope clarification",
+  "kind": "client_review",
+  "text": "Buyer: The ownership section is clear now. We still need someone to monitor failures and respond after launch. A handover workshop does not meet that need.",
+  "deal_id": "deal-b",
+  "segment": "Small B2B services",
+  "published_at": "2026-10-15",
+  "visibility": "internal",
+  "synthetic": true,
+  "unit": "feedback_item",
+  "collection_group": "deal-b",
+  "provenance": "Invented demonstration fixture. No real company, client, call, testimonial or commercial result.",
+  "role": "customer",
+  "id": "s_e54e82dd3e8b46710551",
+  "collected_at": "2026-11-12T01:13:01+00:00",
+  "previous_version": null,
+  "possible_duplicate": null,
+  "text_sha256": "37106eca834e8be79487ab29e87e060fdba58c4b9cd7873a390c1f5b4aaca7f8",
+  "at": "2026-11-12T01:13:01+00:00",
+  "seq": 24,
+  "event_type": "source"
+}

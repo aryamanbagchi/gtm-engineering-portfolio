@@ -1,0 +1,103 @@
+{
+ "_fixture_note": "FIXTURE: extraction written by hand from the anonymised snapshot excerpts (stands in for the model extractor). ANONYMISED for the public repo: company names, domains, posting URLs/IDs and page wording replaced with consistent fictional ones; structure, dates and counts kept so the tests check the same behaviour.",
+ "accounts": [
+  {
+   "domain": "kuvio.example",
+   "snapshot": "evidence/kuvio.md",
+   "source_url": "https://jobs.workable.com/view/FIXTUREposting0000001/remote-sales-development-representative-(sdr)-in-buenos-aires-at-kuvio",
+   "fit": [
+    {
+     "rule": "b2b_seller",
+     "quote": "Investigar y mapear cuentas target (fintechs, bancos, aseguradoras, BPOs) en México, Chile, Perú, y el resto de Latam"
+    },
+    {
+     "rule": "outbound_motion",
+     "quote": "Ejecutar cadencias de outbound por email, LinkedIn y WhatsApp (40-60 cuentas/día)"
+    },
+    {
+     "rule": "multichannel_need",
+     "quote": "Ejecutar cadencias de outbound por email, LinkedIn y WhatsApp (40-60 cuentas/día)"
+    },
+    {
+     "rule": "uses_outbound_tooling",
+     "quote": "Experiencia con herramientas de outreach automatizado (Apollo, Lemlist, Instantly o similar)"
+    }
+   ],
+   "classes": [
+    {
+     "code": "mentions_lemlist",
+     "quote": "Experiencia con herramientas de outreach automatizado (Apollo, Lemlist, Instantly o similar)"
+    }
+   ],
+   "signals": [
+    {
+     "source_url": "https://jobs.workable.com/view/FIXTUREposting0000001/remote-sales-development-representative-(sdr)-in-buenos-aires-at-kuvio",
+     "quote": "Buscamos a la persona que va a liderar la generación de pipeline en Kuvio.",
+     "tools": [
+      "Apollo",
+      "Instantly",
+      "Lemlist"
+     ],
+     "tools_quote": "Experiencia con herramientas de outreach automatizado (Apollo, Lemlist, Instantly o similar)"
+    }
+   ],
+   "hook": "cadencias de outbound por email, LinkedIn y WhatsApp (40-60 cuentas/día)"
+  },
+  {
+   "domain": "clearledger.example",
+   "snapshot": "evidence/clearledger.md",
+   "source_url": "https://jobs.workable.com/view/FIXTUREposting0000003/hybrid-head-of-sales-in-london-at-clearledger",
+   "fit": [
+    {
+     "rule": "b2b_seller",
+     "quote": "ClearLedger helps companies keep their software and AI costs in check."
+    },
+    {
+     "rule": "outbound_motion",
+     "quote": "Our sales team runs a proven outbound motion that delivers a steady, reliable pipeline."
+    }
+   ],
+   "signals": [
+    {
+     "source_url": "https://jobs.workable.com/view/FIXTUREposting0000003/hybrid-head-of-sales-in-london-at-clearledger",
+     "quote": "For our next phase of growth, we are hiring a hands-on, fast-moving Head of Sales."
+    }
+   ],
+   "hook": "Our sales team runs a proven outbound motion"
+  },
+  {
+   "domain": "citadelsec.example",
+   "snapshot": "evidence/citadelsec.md",
+   "source_url": "https://jobs.smartrecruiters.com/CitadelSecuritySystems2/744000000000001-regional-head-of-sales-threat-prevention-east-",
+   "fit": [
+    {
+     "rule": "b2b_seller",
+     "quote": "Grow revenue steadily by selling security software solutions, focusing on B2B sales in key verticals"
+    }
+   ],
+   "signals": [
+    {
+     "source_url": "https://jobs.smartrecruiters.com/CitadelSecuritySystems2/744000000000001-regional-head-of-sales-threat-prevention-east-",
+     "quote": "Act as a hands-on leader, coaching a team of enterprise sellers while personally owning sales in a defined territory."
+    }
+   ]
+  },
+  {
+   "domain": "hustlr.example",
+   "snapshot": "evidence/hustlr.md",
+   "source_url": "https://www.glassdoor.com/job-listing/entry-level-sdr-b2b-tech-sales-hustlr-JV_IC0000001_KO0,30_KE31,37.htm?jl=1000000000001",
+   "classes": [
+    {
+     "code": "staffing_on_behalf",
+     "quote": "Instead of classic outsourcing, you’ll join a client directly as a full member of their team"
+    }
+   ],
+   "signals": [
+    {
+     "source_url": "https://www.glassdoor.com/job-listing/entry-level-sdr-b2b-tech-sales-hustlr-JV_IC0000001_KO0,30_KE31,37.htm?jl=1000000000001",
+     "quote": "You'll contact prospective business buyers on behalf of B2B software clients"
+    }
+   ]
+  }
+ ]
+}

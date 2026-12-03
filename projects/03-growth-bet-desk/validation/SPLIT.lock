@@ -1,0 +1,86 @@
+{
+  "locked_at": "2026-11-18",
+  "development": {
+    "file": "upworthy-archive-exploratory-packages-03.12.2020.csv",
+    "sha256": "8368313b060f4015a0c6fb34e6d788163cee29554144aba9390b14922eb9d8ce"
+  },
+  "final_run": {
+    "file": "upworthy-archive-confirmatory-packages-03.12.2020.csv",
+    "sha256": "b2a88288c88f2b67d40413c9bdbebe79a1c0b5d9a9354180549f59f3bfff685f",
+    "runs_allowed": 1
+  },
+  "unused": {
+    "file": "upworthy-archive-holdout-packages-03.12.2020.csv",
+    "sha256": "93832660b831aca16bbe314c60dba4a6815b0a5f9cdded1217671cfbfa5186ea"
+  },
+  "split_source": "the archive authors' own stratified-by-week split (02.2021-create-research.samples.py); not re-split here",
+  "erratum_exclusion": "drop a test if any package created_at (date part) is between 2013-06-24 and 2014-01-11 inclusive",
+  "confirmatory_access_log": [
+    "2026-11-18 builder: download, byte size, sha256, line count (wc -l). The file was not parsed and no outcome was read.",
+    "2026-11-18 reviewer (interim check): row and test counts, plus an aggregate median CTR (IQR). No pair-level outcomes.",
+    "2026-11-18 CP1: no access (design only).",
+    "2026-11-18T09:13:03+00:00 final run: the single confirmatory run (upworthy.py final)",
+    "2026-11-18 hunch final: hunch-pairs --split final (pair selection from the confirmatory file, after the fake-winner final run) and one pass of model calls"
+  ],
+  "rule": "Until the single final run, the confirmatory file may only be hashed or row-counted. tools/upworthy.py will refuse a second final run (CP2 test).",
+  "protocol": {
+    "file": "validation/PROTOCOL.md",
+    "sha256": "7fcb390a9370ac05d4681a858024591bc09b9067d111a284bad5cecaac772919",
+    "registered_at": "2026-11-18",
+    "note": "registered at CP1, before any study code reads outcomes; amendments are appended to PROTOCOL.md and their new hash added to protocol_amendments"
+  },
+  "protocol_amendments": [
+    {
+      "amendment": 1,
+      "sha256_after": "7441a7fb52c0cc4cd9da248603ba668fd9a4c2ffbf1748dc65dd02f2bcbe2e58",
+      "at": "2026-11-18",
+      "note": "A/A false-STOP, t_cal rule, interim-lead base rate, panel citation rule; written before calibration and before any development run"
+    },
+    {
+      "amendment": 2,
+      "sha256_after": "81f6e8a032c564dc9f26bdce2cbb1e897cc55ad4b1b26b6f29fc8c0aca7e6f14",
+      "at": "2026-11-18",
+      "note": "headline denominators (decisive/decisive, no-clear separately); hunch prompt sha 5a8907b9...; written before the first development run and first hunch call"
+    }
+  ],
+  "calibration": {
+    "file": "validation/calibration.json",
+    "sha256": "8ee562aec103aec6829aae82d8878a369d28b541f4f74174567ab444c1a7bdbe",
+    "t_cal": 0.97,
+    "at": "2026-11-18"
+  },
+  "hunch_prompt": {
+    "file": "validation/hunch_prompt.txt",
+    "sha256": "5a8907b9095153b99274a5a9c347f338bee6b1d8a9ec8a90603fc77dcd530ef3"
+  },
+  "freeze_rules": {
+    "file": "validation/FREEZE_RULES.md",
+    "sha256": "fd30a60888ad7fbd298b7cb47db8e0b45d6b3ce99fe1b7974bba44c97b7f8712",
+    "written_before_final": true
+  },
+  "final_results": {
+    "file": "validation/final/results.json",
+    "sha256": "661624fc453507b1aa90e6c6bd1e4b3aaf8d0b248ff120f5a9e2adb6df9d0de4",
+    "at": "2026-11-18T09:13:03+00:00"
+  },
+  "hunch_final": {
+    "key": {
+      "file": "validation/hunch/final-key.json",
+      "sha256": "ef2c6009e7f6c7a160014e3365d9f98db91aa361ed3ea8cdcaf1c84abbf5de43"
+    },
+    "answers_haiku": {
+      "file": "validation/hunch/final-answers-haiku.txt",
+      "sha256": "e65ccfa1b7f6ae46f0a0c4f0f00bd31accd192211134aa00b92e35fdc5b4778b"
+    },
+    "answers_sonnet": {
+      "file": "validation/hunch/final-answers-sonnet.txt",
+      "sha256": "24f442a48595d0baecc02281144a6be88639b5fd1e21518d1ada68743b490864"
+    },
+    "scores": {
+      "file": "validation/hunch/final-scores.json",
+      "sha256": "6da6bbda16fe2d155741c623b9cd3351f091a4b363e857349a315da4dec39634"
+    },
+    "at": "2026-11-18",
+    "note": "single pass, 4 batches x 50 per model, no call repeated"
+  }
+}

@@ -1,0 +1,60 @@
+You are taking part in a measured test. Do not use any tools: no web search, no file reads, no code. Answer from your own judgement only.
+
+Below are pairs of headlines. In each pair, both headlines were shown, at random, to readers of the same US media website for the same story with the same image, and the site counted how many readers clicked each one.
+
+Which headline got more clicks from website readers? Answer with 1 or 2 for each item.
+
+Reply with one line per item and nothing else, in exactly this format:
+<item>: <1 or 2>
+
+Items:
+101. (1) How Changing One String On A Guitar Can Help Survivors Of Abuse | (2) A Super Easy Way To Tell The World You Are An Ally To Male Survivors
+102. (1) Are Homophobic Soccer Fans Keeping Good Players Down? In The U.S. We Might Be Doing Just That. | (2) They Play Incredible Soccer, So We Don't Care If They're Gay, Do We? Apparently, Yes.
+103. (1) They’re The Best In The World At What They Do, But We Pretend They're 'Amateurs.’ It's A Huge Lie. | (2) These Guys Are The Best In The World At What They Do. It's Time To Stop Calling Them 'Amateurs.'
+104. (1) They're Scooping Up Immigrants Like Baskin-Robbins Scoops Up Ice Cream, Except No One Leaves Happy | (2) The Shameful Truth About The ICE Truck And Why You Shouldn’t Get Excited For A Frosty Beverage
+105. (1) In The '80s We Went To The Movies For This Kind Of Thing. Now We Just Look Out The Window. | (2) Know Someone Who's Unsure About Climate Change? Here's A Graph That Will Give 'Em A Nudge.
+106. (1) Hot, Cold, Ugly, Dangerous, Windy, Lonely. Can We Build These Better? | (2) Next Time You Can't Find Parking Remember What These Guys Told You
+107. (1) Letting Go Is What Got Her Here. Revealing Her Body Is Just One Small Part Of It. | (2) When She Finishes Undressing, She Reveals A Powerful Truth About Being Different
+108. (1) White People Say The Darndest Things To Latinos. Here's How It Sounds When Latinos Do It To Them. | (2) Sh*t White People Say To Latinos? What About The Sh*t Latinos Are Saying To White People? Oh Wait...
+109. (1) Guess How Much More Likely Kids In Preschool Will Get Suspended If They're African-American | (2) SWB: Suspended While Black? Yeah, It’s A Thing. In Preschool.
+110. (1) They Started 25% Of Our Tech Companies And 40% Of Our Fortune 500. Curious? | (2) Ah, So This Is Why Texas Acts Like It's A Whole Separate Country
+111. (1) There's No Denying These Insults Are Awful. But Who They're Coming From Is Heartbreaking. | (2) Hearing The Ways Other Black People Have Described Them, Really Bummed Me Out
+112. (1) You Won't Look At This If I Tell You What It's About. So Either Look At It, Or Embrace The Mystery. | (2) The Only Things Keeping These Families Apart Are Semantics
+113. (1) ​A Congressman Tries To Mansplain His Way Out Of Being Forced To Acknowledge Immigrants Are Humans | (2) ​A Congressman Condescends To And Insults A Woman Who Has The Audacity To Challenge His Bad Ideas
+114. (1) 2 Country Singers Wrote A Feminist Statement As A Debut Single. A Catchy Feminist Statement. | (2) These Two Ladies Were Sick Of Misogynist Country Music. So They Wrote A Song About It.
+115. (1) In Response To Robin Williams' Death, The Most Powerful Description Of Depression I’ve Ever Heard | (2) If Everyone Heard This Powerful Message On Depression, We'd Be In A Much Better Place To Fight It
+116. (1) 10 Women Get Naked, Put Paint On Their Bodies And Deliver Some Meaningful Messages. | (2) We've Been Condition To Believe Certain Things About Our Appearances. Here's A Way To Break Free.
+117. (1) The Best, Most Logical Breakdown Of Why Black People And White People See Cops Differently | (2) The Best Explanation I've Ever Heard Of Why Black People And White People See Cops Differently
+118. (1) The Celebrity Thought His Fans Were So Smart. Then He Learned They Could Be Dumb, Too. | (2) First He Went To The Hospital. Then He Felt The Worst Pain Of His Life. Then Things Got Weird.
+119. (1) His Message May Not Save Many Lives. It'll Just Make Them A Whole Lot Better. | (2) Against All Odds, He Survived. Then He Tried To Kill Himself.
+120. (1) 3 Of The Scariest Words Doctors Ever Have To Hear | (2) Yo Doctors — There's Something This Guy Really, Really Wants To Talk To You About
+121. (1) A Moving Account Of What It's Like To Feel As Though You're Less Than | (2) When A Little Boy Asked His Mom If They Were Still Slaves, She Wasn't Quite Sure How To Respond
+122. (1) If You Cram People And Livestock Together Weird Things Are Going To Happen. And, Boy, They Are. | (2) Diseases Like Ebola Are Taking Off All Around The World. Here’s What’s Behind This Terrifying Trend.
+123. (1) She Wanted To Make Sure Everyone Knew That Her Baby Was A Boy. So She Dressed Him In Pink. | (2) Little Boys Used To Wear Pretty Little Dresses. So Why Are Some Afraid If They Wear Them Now?
+124. (1) Some Are Ignoring A Football Player's Mad Skills And Focusing On Events That Don't Even Happen | (2) A Naked Guy Explains What's Probably Going On In The NFL Locker Rooms
+125. (1) 4 Guys Try To Save The Planet Using Some Old Footage And A Catchy Beat | (2) There's No Way Bill Nye Gave His Permission To Be In This Video. But I Doubt He Cares.
+126. (1) Erotic Art Usually Just Titillates. His Erotic Art, Though? Changed The Minds Of So. Many. People. | (2) Hey Gays: Let's Pay A Little Respect To The Guy That Made Us All Hot And Bothered With His Drawings
+127. (1) I Want To Make This Rooftop A Judgment-Free Zone Because You Should Hear What She Says Up There | (2) She Wasn't Ready To Raise A Kid, But Found Herself Pregnant. I'll Let Her Take It From Here.
+128. (1) This Is What Happens When Little Boys Believe That Anything Is Possible | (2) When Was The Last Time A Banking Commercial Made You Feel This Inspired?
+129. (1) They Tried To Humilate America's Sweetheart, But She's Been Gunning For Them All Along | (2) Jennifer Lawrence Has Some Pretty Great Advice About What To Do With Bullies
+130. (1) A Simple Comparison That Will Open A Lot Of People's Eyes. And Probably Piss A Few People Off. | (2) We Regulate Cars More Than We Regulate Guns. Again: We Regulate CARS More Than We Regulate GUNS.
+131. (1) The Fad Diet That's Sweeping The Country And Why You Probably Don't Need To Be On It | (2) The Last Word On Gluten-Free Diets From A Doctor Will Drown You In Facts
+132. (1) This Disaster Was One Humanity Didn’t Cause, Couldn’t Fix, And Never Solved. Nature Did It All. | (2) Ever Hear About The Time The Government Mistakenly Let Yellowstone Park Burn To The Ground (Almost)?
+133. (1) John Oliver Tears Into The Awful Folks Behind 1 Of The Biggest Con Jobs Being Run On Americans Today | (2) John Oliver Tears Into The Awful Folks Behind 1 Of The Biggest Scams Being Run On Americans Today
+134. (1) The Dark And Dangerous Crud From Under The Sea Is Almost As Gross As The Company Bringing It Back Up | (2) A Group Of Folks Are Trying To Stop One Company From Bringing Some Nasty Sh*t From Under The Sea
+135. (1) They're Going To Spread This Disease Over 133,000 Square Miles, Because There's Money To Be Made | (2) No Matter How Many Dead Fish They Put On Their Desk, This Issue Still Won't Be Funny
+136. (1) Here’s A Beautiful Piece From A Guy Who Thinks The World Should End | (2) At First, What He’s Describing Is A Little … Depressing. But Then, He Brings It Home. With Love.
+137. (1) She Started Off Playing With The Girls. But She Knew Something Just Wasn't Right. | (2) There's Nothing Little About This Girl's Talent. Or Her Dreams. Just Her League.
+138. (1) This Famous Actor Steps Up His Feminism-game In A New Video Release | (2) This Famous Actor Steps Up His Feminism Game In A New Video Release
+139. (1) They Executed A Boy His Age, And He Never Forgot It. So He Figured Out A Way To Help. | (2) They Executed A Boy About His Age Who Kind Of Looked Like Him. So He Figured Out A Way To Help.
+140. (1) Let’s Start Talking About Helping Abuse Victims Regain $$ Control And The Possibility Of Freedom | (2) This ‘Scandal’ Actress Knows Something About Taking Control From Her Show. But This Is Real.
+141. (1) Their Bodies Are Covered In Words And Numbers So We Can See What Women Face | (2) Women Wrote Important Words And Numbers On Their Bodies So We Can All Understand How Dangerous It Is
+142. (1) How Different Life Might Look If Kids Weren't Taught To Act A Certain Way Based On Their Gender | (2) How Your Gender Might Be Affecting More Of Your Life Choices That You Realize
+143. (1) Taylor Swift Just Praised Emma Watson's UN Speech On Canadian TV | (2) Taylor Swift Uses The F-Word On Live TV? *This* I Gotta See.
+144. (1) What Kinds Of Magic Happens When A River Returns To The Sea? | (2) All I Hear Is Bad News From The Border, But These Kids Make Me Hopeful
+145. (1) She Make A Good Point. Then She Makes 7 More. | (2) 8 Daily Show Punchlines, Broken Down By The Amazing Points They Made
+146. (1) When Russia Said She Couldn't Support Gays In Public, Madonna Gave Zero You-Know-Whats | (2) Madonna Is So Popular That She Can Break A Law In Front Of Thousands And Everyone Cheers
+147. (1) It's Time To Celebrate! Aspiring Parents Of Every Kind Have More Options Than Ever. | (2) Oh No! The Gays Are Raising Babies! Wait, That's A Good Thing... A Very Good Thing.
+148. (1) What Hurts More, Child Birth Or Getting Kicked In The Balls? The Age Old Question Answered. | (2) What Hurts More, Child Birth Or Getting Kicked In The Balls?
+149. (1) She Thought He Was Going To Give Her A Ticket. Instead, He Said, 'Meet Me At Walmart In 15 Minutes.' | (2) When He Pulled Her Over, He Knew A Ticket Wouldn't Solve Her Problem. So He Solved It Perfectly.
+150. (1) America's Generations Are More Different Than Ever Before And Why That Makes The Future Brighter | (2) Survey After Survey Show That Age Is A Really Good Indicator Of How Racist A Person Is
